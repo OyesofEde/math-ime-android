@@ -1,0 +1,77 @@
+{
+  "generated_by": "tools/build_inventory.py",
+  "unicode_primary_file": "https://www.unicode.org/Public/UCD/latest/ucd/UnicodeData.txt",
+  "unicode_blocks_file": "https://www.unicode.org/Public/UCD/latest/ucd/Blocks.txt",
+  "unicode_version_from_ReadMe": "18.0.0",
+  "note": "Names, assigned status and decompositions come from UnicodeData.txt. The host Python unicodedata version is not used.",
+  "katex_symbols_source": "https://raw.githubusercontent.com/KaTeX/KaTeX/main/src/symbols.ts",
+  "katex_symbols_commit": "9de4b3de47d33c685a99ce2eee9a643f28ed59bf",
+  "katex_commit_date": "2026-05-08T08:45:29Z",
+  "katex_symbols_url_pinned": "https://raw.githubusercontent.com/KaTeX/KaTeX/9de4b3de47d33c685a99ce2eee9a643f28ed59bf/src/symbols.ts",
+  "katex_macros_url": "https://raw.githubusercontent.com/KaTeX/KaTeX/main/src/macros.ts",
+  "mathml_core_url": "https://www.w3.org/TR/mathml-core/",
+  "mathml_core_status": "W3C Candidate Recommendation Snapshot 24 June 2025",
+  "mathml4_url": "https://www.w3.org/TR/mathml4/",
+  "mathml4_status": "W3C Working Draft 17 December 2026",
+  "noto_sans_math_url": "https://raw.githubusercontent.com/google/fonts/main/ofl/notosansmath/NotoSansMath-Regular.ttf",
+  "noto_sans_url": "https://raw.githubusercontent.com/google/fonts/main/ofl/notosans/NotoSans%5Bwdth%2Cwght%5D.ttf",
+  "files": {
+    "UnicodeData.txt": {
+      "bytes": 2243593,
+      "sha256": "0736451de439ae7baf1425136617da495e09ee5afbe6e394374db7009ea08950"
+    },
+    "Blocks.txt": {
+      "bytes": 11906,
+      "sha256": "a58f8d322f3c5e254f9f97b1cbf76a454a7e02de6ac35619a5e4f27aaabfd553"
+    },
+    "raw.githubusercontent.com_KaTeX_KaTeX_main_src_symbols.ts": {
+      "bytes": 45367,
+      "sha256": "88bf41a79569d9c860292049e897cbd12019dd43f7e3e0044e39ca5deb356b84"
+    },
+    "notosansmath_NotoSansMath-Regular.ttf": {
+      "bytes": 1015396,
+      "sha256": "3f495fe933c06786e4d5f6d86b8ee70b6753a68ee3b9d87528726de0f6e2c47d"
+    },
+    "notosans_NotoSans-Variable.ttf": {
+      "bytes": 2049096,
+      "sha256": "bfb7bb691513f12e734dc346c03a03f784912432d7e3fa8e56efcf906fe86b3d"
+    }
+  },
+  "counts": {
+    "characters": 868,
+    "tokens": 100,
+    "templates": 17,
+    "characters_by_tier": {
+      "mvp": 185,
+      "standard": 164,
+      "extended": 519
+    },
+    "tokens_by_tier": {
+      "mvp": 26,
+      "standard": 54,
+      "extended": 20
+    },
+    "characters_by_category": {
+      "Greek letters": 94,
+      "Logic": 101,
+      "Set theory": 106,
+      "Calculus": 15,
+      "Summations & products": 19,
+      "Operators": 109,
+      "Roots": 3,
+      "Relations": 211,
+      "Geometry": 36,
+      "Integrals": 28,
+      "Linear algebra": 10,
+      "Fractions": 22,
+      "Superscripts & subscripts": 111,
+      "Physics — constants": 3
+    },
+    "tokens_by_category": {
+      "Physics — constants": 24,
+      "Physics — units": 76
+    },
+    "mathml_operator_dictionary_unique_chars": 1138,
+    "inventory_characters_in_mathml_dictionary": 589
+  }
+}

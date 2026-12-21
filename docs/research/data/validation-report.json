@@ -1,0 +1,302 @@
+{
+  "status": "pass",
+  "errors": [],
+  "warnings": [],
+  "checks": {
+    "unicode_glyph_rows": 868,
+    "all_names_and_code_points_match_ucd_18_0_0": true,
+    "exhaustive_operator_blocks": {
+      "U+2200..U+22FF": 256,
+      "U+2A00..U+2AFF": 256
+    },
+    "physics_tokens": 100,
+    "templates": 17,
+    "key_map_reachability": {
+      "mvp_glyphs_reachable": 185,
+      "mvp_glyphs_total": 185,
+      "mvp_tokens_reachable": 26,
+      "mvp_tokens_total": 26
+    },
+    "primary_math_grids": {
+      "basics": {
+        "keys": 24,
+        "columns": 6,
+        "rows": 4
+      },
+      "greek": {
+        "keys": 24,
+        "columns": 6,
+        "rows": 4
+      },
+      "sets_logic": {
+        "keys": 24,
+        "columns": 6,
+        "rows": 4
+      },
+      "calculus": {
+        "keys": 24,
+        "columns": 6,
+        "rows": 4
+      },
+      "physics": {
+        "keys": 24,
+        "columns": 6,
+        "rows": 4
+      }
+    },
+    "primary_math_key_slots": 120,
+    "more_palette_key_counts": {
+      "powers_super": 18,
+      "powers_sub": 15,
+      "linear": 6,
+      "fractions": 6,
+      "number_sets": 7
+    },
+    "latex": {
+      "inventory_commands_valid": 341,
+      "inventory_fail": [],
+      "template_latex_valid": 17,
+      "template_fail": [],
+      "katex_version": "0.19.1"
+    },
+    "mathml_template_elements": {
+      "tpl.fraction": {
+        "fields": 2,
+        "mathml_tags": [
+          "mfrac",
+          "mi"
+        ]
+      },
+      "tpl.power": {
+        "fields": 2,
+        "mathml_tags": [
+          "mi",
+          "msup"
+        ]
+      },
+      "tpl.subscript": {
+        "fields": 2,
+        "mathml_tags": [
+          "mi",
+          "msub"
+        ]
+      },
+      "tpl.sqrt": {
+        "fields": 1,
+        "mathml_tags": [
+          "mi",
+          "mn",
+          "mo",
+          "mrow",
+          "msqrt"
+        ]
+      },
+      "tpl.nthroot": {
+        "fields": 2,
+        "mathml_tags": [
+          "mi",
+          "mroot"
+        ]
+      },
+      "tpl.integral_definite": {
+        "fields": 4,
+        "mathml_tags": [
+          "mi",
+          "mo",
+          "mrow",
+          "mspace",
+          "msubsup"
+        ]
+      },
+      "tpl.integral_indefinite": {
+        "fields": 2,
+        "mathml_tags": [
+          "mi",
+          "mo",
+          "mrow",
+          "mspace"
+        ]
+      },
+      "tpl.sum": {
+        "fields": 4,
+        "mathml_tags": [
+          "mi",
+          "mn",
+          "mo",
+          "mrow",
+          "msub",
+          "munderover"
+        ]
+      },
+      "tpl.product": {
+        "fields": 4,
+        "mathml_tags": [
+          "mi",
+          "mn",
+          "mo",
+          "mrow",
+          "msub",
+          "munderover"
+        ]
+      },
+      "tpl.derivative": {
+        "fields": 2,
+        "mathml_tags": [
+          "mfrac",
+          "mi",
+          "mo",
+          "mrow"
+        ]
+      },
+      "tpl.limit": {
+        "fields": 3,
+        "mathml_tags": [
+          "mi",
+          "mn",
+          "mo",
+          "mrow",
+          "munder"
+        ]
+      },
+      "tpl.matrix2": {
+        "fields": 4,
+        "mathml_tags": [
+          "mi",
+          "mo",
+          "mrow",
+          "mtable",
+          "mtd",
+          "mtr"
+        ]
+      },
+      "tpl.vector_column": {
+        "fields": 3,
+        "mathml_tags": [
+          "mi",
+          "mo",
+          "mrow",
+          "mtable",
+          "mtd",
+          "mtr"
+        ]
+      },
+      "tpl.determinant": {
+        "fields": 4,
+        "mathml_tags": [
+          "mi",
+          "mo",
+          "mrow",
+          "mtable",
+          "mtd",
+          "mtr"
+        ]
+      },
+      "tpl.cases": {
+        "fields": 4,
+        "mathml_tags": [
+          "mi",
+          "mn",
+          "mo",
+          "mrow",
+          "mtable",
+          "mtd",
+          "mtr"
+        ]
+      },
+      "tpl.transpose": {
+        "fields": 1,
+        "mathml_tags": [
+          "mi",
+          "mn",
+          "mo",
+          "mrow",
+          "msup"
+        ]
+      },
+      "tpl.vector_arrow": {
+        "fields": 1,
+        "mathml_tags": [
+          "mi",
+          "mo",
+          "mover"
+        ]
+      }
+    },
+    "font_coverage": {
+      "mvp": {
+        "characters": 185,
+        "in_noto_sans_math": 147,
+        "in_either_tested_font": 185,
+        "missing_from_both": []
+      },
+      "standard": {
+        "characters": 164,
+        "in_noto_sans_math": 136,
+        "in_either_tested_font": 164,
+        "missing_from_both": []
+      },
+      "extended": {
+        "characters": 519,
+        "in_noto_sans_math": 420,
+        "in_either_tested_font": 514,
+        "missing_from_both": [
+          "⌔ U+2314",
+          "₏ U+208F",
+          "₝ U+209D",
+          "₞ U+209E",
+          "₟ U+209F"
+        ]
+      }
+    },
+    "citations_used_in_report": [
+      "A1",
+      "A2",
+      "A3",
+      "A4",
+      "A5",
+      "A6",
+      "A7",
+      "A8",
+      "A9",
+      "B1",
+      "B2",
+      "F1",
+      "F2",
+      "L1",
+      "M1",
+      "M2",
+      "N1",
+      "P1",
+      "P2",
+      "S5",
+      "S9",
+      "U1",
+      "U2"
+    ],
+    "citations_defined_in_ledger": [
+      "A1",
+      "A2",
+      "A3",
+      "A4",
+      "A5",
+      "A6",
+      "A7",
+      "A8",
+      "A9",
+      "B1",
+      "B2",
+      "F1",
+      "F2",
+      "L1",
+      "M1",
+      "M2",
+      "N1",
+      "P1",
+      "P2",
+      "S5",
+      "S9",
+      "U1",
+      "U2"
+    ]
+  }
+}

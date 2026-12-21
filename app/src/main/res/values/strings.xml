@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Math IME</string>
+    <string name="ime_label">Math IME Keyboard</string>
+    <string name="subtype_en_us">English (US) · Math IME</string>
+
+    <!-- Setup screen -->
+    <string name="setup_eyebrow">MATH IME · ANDROID KEYBOARD · PROTOTYPE v0.2.0</string>
+    <string name="setup_title">The whole math\nworkbench is here.</string>
+    <string name="setup_intro">v0.2.0 completes the MVP math layer: Basics, Greek, Sets &amp; Logic, Calculus, Physics and More. Every tab is live, with bundled Noto math fonts and no network permission.</string>
+    <string name="setup_steps_heading">ENABLE IT IN THREE STEPS</string>
+    <string name="setup_step_1_number">1</string>
+    <string name="setup_step_1_title">Open keyboard settings</string>
+    <string name="setup_step_1_body">Tap the button below. On many phones it is under Settings → System → Languages &amp; input → On-screen keyboard → Manage keyboards.</string>
+    <string name="setup_step_2_number">2</string>
+    <string name="setup_step_2_title">Turn on Math IME</string>
+    <string name="setup_step_2_body">Enable “Math IME.” Android may show a standard warning that a third-party keyboard can collect everything you type. This build has no INTERNET permission.</string>
+    <string name="setup_step_3_number">3</string>
+    <string name="setup_step_3_title">Open a text field and type</string>
+    <string name="setup_step_3_body">Type an ordinary sentence, then tap ∑. Visit all six tabs: try λ, ε₀, k_B, ℝ, ∮, x² and ½. Greek still has one-tap Αα capitals; More switches superscripts, subscripts, linear algebra, fractions and number sets.</string>
+    <string name="open_keyboard_settings">Open keyboard settings</string>
+    <string name="choose_keyboard">Choose keyboard</string>
+    <string name="open_settings_unavailable">Could not open keyboard settings on this device. Open Settings manually and look for Languages &amp; input or On-screen keyboard.</string>
+    <string name="choose_keyboard_unavailable">Could not open the keyboard picker. Open any text field and use the keyboard switcher in the navigation bar.</string>
+    <string name="setup_included_heading">IN THIS BUILD</string>
+    <string name="setup_included_body">✓ Ordinary typing still works: QWERTY, Shift, numbers, ASCII punctuation\n✓ Six live math tabs: Basics · Greek · Sets &amp; Logic · Calculus · Physics · More\n✓ 185 MVP glyph entries and 26 physics/unit shortcuts wired from the reviewed catalog\n✓ Greek case toggle · superscripts · subscripts · linear algebra · fractions · number sets\n✓ Noto Sans Math + Noto Sans bundled for keycaps · no INTERNET permission · no history</string>
+    <string name="setup_next_heading">NEXT: v0.3.0 HARDENING</string>
+    <string name="setup_next_body">Input-type and password safety, accessibility and screen-size tuning, then a privacy/app matrix. LaTeX output and interactive templates stay post-MVP.</string>
+    <string name="setup_footer">Prototype · Unicode 18.0.0 inventory ready · Android API 26+</string>
+</resources>

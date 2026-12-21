@@ -1,0 +1,26 @@
+# Android / Gradle local state
+.gradle/
+.kotlin/
+local.properties
+**/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Local release material — never commit signing keys
+*.jks
+*.keystore
+keystore.properties
+
+# Local test artifacts (CI uploads APKs as workflow artifacts / releases)
+/artifacts/
+/build-*.log
+
+# OS
+.DS_Store
+Thumbs.db

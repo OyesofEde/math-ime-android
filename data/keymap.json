@@ -1,0 +1,207 @@
+{
+  "meta": {
+    "name": "Recommended MVP key map — math & physics IME concept",
+    "status": "design specification, not implemented application code",
+    "unicode_version": "18.0.0",
+    "primary_grid": "6 columns × up to 4 rows on phones ≥360 dp wide; 48 dp minimum key height; never auto-shrink below a 48 dp hit target",
+    "actions_legend": "insert = commit this exact string through InputConnection.commitText; mode = switch local layout; action = editor operation"
+  },
+  "ordinary_layers": {
+    "letters_lower": {
+      "rows": [
+        ["q", "w", "e", "r", "t", "y", "u", "i", "o", "p"],
+        ["a", "s", "d", "f", "g", "h", "j", "k", "l"],
+        [{"action": "shift", "label": "⇧", "name": "Shift"}, "z", "x", "c", "v", "b", "n", "m", {"action": "backspace", "label": "⌫", "name": "Backspace"}]
+      ],
+      "bottom": [
+        {"action": "mode:math", "label": "∑", "name": "Math symbols", "emphasis": true},
+        {"action": "mode:numbers", "label": "?123", "name": "Numbers and punctuation"},
+        {"insert": ",", "label": ",", "name": "Comma"},
+        {"action": "space", "label": "space", "width": 4, "name": "Space"},
+        {"insert": ".", "label": ".", "name": "Full stop"},
+        {"action": "return", "label": "↵", "name": "Return"}
+      ]
+    },
+    "letters_upper": {
+      "rows": [
+        ["Q", "W", "E", "R", "T", "Y", "U", "I", "O", "P"],
+        ["A", "S", "D", "F", "G", "H", "J", "K", "L"],
+        [{"action": "shift", "label": "⇧", "name": "Shift (latched/caps state)"}, "Z", "X", "C", "V", "B", "N", "M", {"action": "backspace", "label": "⌫", "name": "Backspace"}]
+      ],
+      "bottom": "same as letters_lower"
+    },
+    "numbers": {
+      "rows": [
+        ["1", "2", "3", "4", "5", "6", "7", "8", "9", "0"],
+        ["-", "/", ":", ";", "(", ")", "$", "&", "@", "\""],
+        [".", ",", "?", "!", "'", "#", "%", "+", "=", "*"]
+      ],
+      "bottom": [
+        {"action": "mode:letters", "label": "ABC", "name": "Letters"},
+        {"action": "mode:ascii_extra", "label": "=\\<", "name": "More ASCII punctuation"},
+        {"action": "space", "label": "space", "width": 4, "name": "Space"},
+        {"action": "backspace", "label": "⌫", "name": "Backspace"},
+        {"action": "return", "label": "↵", "name": "Return"}
+      ]
+    },
+    "ascii_extra": {
+      "rows": [
+        ["~", "\\", "|", "<", ">", "^", "_", "[", "]", "{"],
+        ["}", "`"]
+      ],
+      "bottom": [
+        {"action": "mode:letters", "label": "ABC", "name": "Letters"},
+        {"action": "mode:numbers", "label": "?123", "name": "Numbers"},
+        {"action": "space", "label": "space", "width": 4, "name": "Space"},
+        {"action": "backspace", "label": "⌫", "name": "Backspace"},
+        {"action": "return", "label": "↵", "name": "Return"}
+      ]
+    }
+  },
+  "math": {
+    "order": ["basics", "greek", "sets_logic", "calculus", "physics", "more"],
+    "tabs": [
+      {"id": "basics", "glyph": "±", "label": "Basics", "accessible_name": "Basics: arithmetic, comparison and common geometry"},
+      {"id": "greek", "glyph": "α", "label": "Greek", "accessible_name": "Greek letters"},
+      {"id": "sets_logic", "glyph": "∈", "label": "Sets & Logic", "accessible_name": "Sets and logic"},
+      {"id": "calculus", "glyph": "∫", "label": "Calculus", "accessible_name": "Calculus and analysis"},
+      {"id": "physics", "glyph": "φ", "label": "Physics", "accessible_name": "Physics constants and units"},
+      {"id": "more", "glyph": "⋯", "label": "More", "accessible_name": "More symbol and script palettes"}
+    ],
+    "bottom_default": [
+      {"action": "mode:letters", "label": "ABC", "name": "Return to letters"},
+      {"action": "mode:numbers", "label": "?123", "name": "Numbers and punctuation"},
+      {"insert": ",", "label": ",", "name": "Comma"},
+      {"action": "space", "label": "space", "width": 3, "name": "Space"},
+      {"action": "backspace", "label": "⌫", "name": "Backspace"},
+      {"action": "return", "label": "↵", "name": "Return or editor action"}
+    ],
+    "bottom_greek_lower": [
+      {"action": "mode:letters", "label": "ABC", "name": "Return to letters"},
+      {"action": "mode:numbers", "label": "?123", "name": "Numbers and punctuation"},
+      {"action": "greek_case", "label": "Αα", "name": "Switch Greek to uppercase"},
+      {"action": "space", "label": "space", "width": 3, "name": "Space"},
+      {"action": "backspace", "label": "⌫", "name": "Backspace"},
+      {"action": "return", "label": "↵", "name": "Return or editor action"}
+    ],
+    "bottom_greek_upper": [
+      {"action": "mode:letters", "label": "ABC", "name": "Return to letters"},
+      {"action": "mode:numbers", "label": "?123", "name": "Numbers and punctuation"},
+      {"action": "greek_case", "label": "αΑ", "name": "Switch Greek to lowercase", "active": true},
+      {"action": "space", "label": "space", "width": 3, "name": "Space"},
+      {"action": "backspace", "label": "⌫", "name": "Backspace"},
+      {"action": "return", "label": "↵", "name": "Return or editor action"}
+    ],
+    "screens": {
+      "basics": {
+        "rows": [
+          ["+", "−", "×", "÷", "±", "·"],
+          ["=", "≠", "≈", "≤", "≥", "∝"],
+          ["≪", "≫", "≡", "≅", "∼", "∞"],
+          ["√", "△", "°", "∠", "⊥", "∥"]
+        ],
+        "note": "Immediate signs, not an expression evaluator. π is one tap away on Greek. Brackets and ASCII signs are on the ordinary ?123/=/< layers."
+      },
+      "greek": {
+        "rows": [
+          ["α", "β", "γ", "δ", "ε", "ζ"],
+          ["η", "θ", "ι", "κ", "λ", "μ"],
+          ["ν", "ξ", "ο", "π", "ρ", "σ"],
+          ["τ", "υ", "φ", "χ", "ψ", "ω"]
+        ],
+        "shift_rows": [
+          ["Α", "Β", "Γ", "Δ", "Ε", "Ζ"],
+          ["Η", "Θ", "Ι", "Κ", "Λ", "Μ"],
+          ["Ν", "Ξ", "Ο", "Π", "Ρ", "Σ"],
+          ["Τ", "Υ", "Φ", "Χ", "Ψ", "Ω"]
+        ],
+        "note": "The Αα key is a persistent one-tap case toggle, not a long-press secret. Position of every letter is identical in both cases. Variant glyphs (ϵ, ϑ, ϕ, ϖ, ϰ, ϱ, ς) are Standard/long-press accelerators later."
+      },
+      "sets_logic": {
+        "rows": [
+          ["∈", "∉", "∋", "∅", "∖", "∩"],
+          ["∪", "⊂", "⊃", "⊆", "⊇", "⊄"],
+          ["⊅", "¬", "∀", "∃", "∄", "∧"],
+          ["∨", "∴", "∵", "⇒", "⇔", "⊕"]
+        ],
+        "note": "Set operators, quantifiers, connectives and truth-preserving implication arrows share one semantic page. ⊕ is a deliberate cross-link to linear algebra/XOR."
+      },
+      "calculus": {
+        "rows": [
+          ["∂", "∇", "∆", "′", "∞", "ℓ"],
+          ["∑", "∏", "∐", "∫", "∮", "∬"],
+          ["∭", "∯", "∰", "→", "←", "↑"],
+          ["↓", "↔", "↦", "↕", "↺", "↻"]
+        ],
+        "note": "Difference between ∆ U+2206 INCREMENT and Greek Δ U+0394: both exist and are not silently substituted. Rotation arrows are mapping/orientation symbols, not part of every calculus course."
+      },
+      "physics": {
+        "rows": [
+          ["ℏ", "ε₀", "μ₀", "mₑ", "mₚ", "a₀"],
+          ["k_B", "N_A", "R", "G", "h", "e"],
+          ["Ω", "Å", "μ", "°C", "Hz", "eV"],
+          ["N", "Pa", "J", "W", "V", "°"]
+        ],
+        "note": "Keys may insert strings, not only one code point. k_B and N_A are explicit readable fallbacks because Unicode lacks subscript capital B and A. Plain c, α and other single letters remain available on letters/Greek pages; no key pretends to typeset subscripts."
+      }
+    },
+    "more": {
+      "glyph": "⋯",
+      "label": "More",
+      "palettes": [
+        {
+          "id": "powers_super",
+          "label": "xⁿ",
+          "title": "Superscripts",
+          "toggle_to": "powers_sub",
+          "rows": [
+            ["⁰", "¹", "²", "³", "⁴", "⁵"],
+            ["⁶", "⁷", "⁸", "⁹", "⁺", "⁻"],
+            ["⁼", "⁽", "⁾", "ⁿ", "ⁱ", "ᵀ"]
+          ],
+          "note": "ᵀ is a modifier letter, not a combining accent; it follows A for Aᵀ. Not every letter has a Unicode superscript."
+        },
+        {
+          "id": "powers_sub",
+          "label": "xₙ",
+          "title": "Subscripts",
+          "toggle_to": "powers_super",
+          "rows": [
+            ["₀", "₁", "₂", "₃", "₄", "₅"],
+            ["₆", "₇", "₈", "₉", "₊", "₋"],
+            ["₌", "₍", "₎"]
+          ],
+          "note": "Only 15 subscripts are in the MVP. Letters such as ₐ ₑ ₙ ₚ ᵢ ⱼ exist but are Standard-tier extras; arbitrary letters/capital subscripts are not available as Unicode subscript characters."
+        },
+        {
+          "id": "linear",
+          "label": "Linear algebra",
+          "title": "Linear algebra",
+          "rows": [
+            ["‖", "⟨", "⟩", "†", "⊗", "⊕"]
+          ],
+          "note": "MVP gives the inner-product/norm/adjoint/tensor signs only. Matrices, determinants, inverse and generic indices are Standard templates and are not faked with plain text."
+        },
+        {
+          "id": "fractions",
+          "label": "Fractions",
+          "title": "Fractions",
+          "rows": [
+            ["¼", "½", "¾", "⅓", "⅔", "⁄"]
+          ],
+          "note": "Precomposed fractions are single semantic values. ⁄ is fraction slash; use ASCII / or (a)/(b) for general fractions in plain-text mode."
+        },
+        {
+          "id": "number_sets",
+          "label": "Number sets",
+          "title": "Number sets & subset variants",
+          "rows": [
+            ["ℂ", "ℕ", "ℚ", "ℝ", "ℤ"],
+            ["⊊", "⊋"]
+          ],
+          "note": "Blackboard-bold number sets and strict subset variants that did not fit the first Sets & Logic page."
+        }
+      ]
+    }
+  }
+}

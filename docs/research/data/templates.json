@@ -1,0 +1,251 @@
+[
+  {
+    "id": "tpl.fraction",
+    "name": "Fraction",
+    "group": "Fractions",
+    "fields": [
+      "numerator",
+      "denominator"
+    ],
+    "unicode_linear": "(a)/(b)",
+    "latex": "\\frac{a}{b}",
+    "mathml": "<mfrac><mi>a</mi><mi>b</mi></mfrac>",
+    "tier": "standard",
+    "ime_note": "Unicode plain text cannot stack arbitrary fractions; a/b or (a)/(b) is the honest linear fallback. LaTeX mode can insert \\frac{}{} and place the caret in the first field, but placeholder-to-placeholder navigation needs an IME composing-state design or a LaTeX-aware host."
+  },
+  {
+    "id": "tpl.power",
+    "name": "Power / superscript",
+    "group": "Powers & indices",
+    "fields": [
+      "base",
+      "exponent"
+    ],
+    "unicode_linear": "x² or xⁿ (single-character exponents); x^(n+1) otherwise",
+    "latex": "x^{n}",
+    "mathml": "<msup><mi>x</mi><mi>n</mi></msup>",
+    "tier": "mvp",
+    "ime_note": "MVP inserts single precomposed superscript digits/letters. General exponent uses linear ^(...) in Unicode mode; full placeholder navigation is deferred."
+  },
+  {
+    "id": "tpl.subscript",
+    "name": "Subscript",
+    "group": "Powers & indices",
+    "fields": [
+      "base",
+      "index"
+    ],
+    "unicode_linear": "xᵢ or x₁ (available index glyphs); x_(i+1) otherwise",
+    "latex": "x_{i}",
+    "mathml": "<msub><mi>x</mi><mi>i</mi></msub>",
+    "tier": "mvp",
+    "ime_note": "MVP inserts single precomposed subscript digits and available letters. Missing subscripts (for example capital B in k_B) are not faked."
+  },
+  {
+    "id": "tpl.sqrt",
+    "name": "Square root",
+    "group": "Roots",
+    "fields": [
+      "radicand"
+    ],
+    "unicode_linear": "√(x+1)",
+    "latex": "\\sqrt{x+1}",
+    "mathml": "<msqrt><mrow><mi>x</mi><mo>+</mo><mn>1</mn></mrow></msqrt>",
+    "tier": "mvp",
+    "ime_note": "MVP key inserts √( as an opening scaffold; the user types the radicand and closes ). No structural placeholder tracking is claimed."
+  },
+  {
+    "id": "tpl.nthroot",
+    "name": "nth root",
+    "group": "Roots",
+    "fields": [
+      "index",
+      "radicand"
+    ],
+    "unicode_linear": "ⁿ√x or root_n(x) when the index is not superscriptable",
+    "latex": "\\sqrt[n]{x}",
+    "mathml": "<mroot><mi>x</mi><mi>n</mi></mroot>",
+    "tier": "standard",
+    "ime_note": "In MathML mroot the first child is the radicand and the second is the index. Plain text is linear only."
+  },
+  {
+    "id": "tpl.integral_definite",
+    "name": "Definite integral",
+    "group": "Integrals",
+    "fields": [
+      "lower",
+      "upper",
+      "integrand",
+      "variable"
+    ],
+    "unicode_linear": "∫ₐᵇ f(x) dx",
+    "latex": "\\int_{a}^{b} f(x)\\,dx",
+    "mathml": "<mrow><msubsup><mo>∫</mo><mi>a</mi><mi>b</mi></msubsup><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mspace width=\"0.167em\"/><mi>d</mi><mi>x</mi></mrow>",
+    "tier": "standard",
+    "ime_note": "Plain-text limits are attached linearly with Unicode sub/superscripts where available. Limit boxes and tall integral signs need LaTeX or MathML rendering."
+  },
+  {
+    "id": "tpl.integral_indefinite",
+    "name": "Indefinite integral",
+    "group": "Integrals",
+    "fields": [
+      "integrand",
+      "variable"
+    ],
+    "unicode_linear": "∫ f(x) dx",
+    "latex": "\\int f(x)\\,dx",
+    "mathml": "<mrow><mo>∫</mo><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mspace width=\"0.167em\"/><mi>d</mi><mi>x</mi></mrow>",
+    "tier": "mvp",
+    "ime_note": "MVP key inserts ∫; dx is ordinary typing plus multiplication dot if desired."
+  },
+  {
+    "id": "tpl.sum",
+    "name": "Summation with limits",
+    "group": "Summations & products",
+    "fields": [
+      "index",
+      "lower",
+      "upper",
+      "summand"
+    ],
+    "unicode_linear": "∑ᵢ₌₁ⁿ aᵢ",
+    "latex": "\\sum_{i=1}^{n} a_i",
+    "mathml": "<munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>n</mi></munderover><msub><mi>a</mi><mi>i</mi></msub>",
+    "tier": "standard",
+    "ime_note": "MVP provides ∑ and superscript/subscript glyphs; automatic alignment under/above is not possible in general plain text."
+  },
+  {
+    "id": "tpl.product",
+    "name": "Product with limits",
+    "group": "Summations & products",
+    "fields": [
+      "index",
+      "lower",
+      "upper",
+      "factor"
+    ],
+    "unicode_linear": "∏ᵢ₌₁ⁿ aᵢ",
+    "latex": "\\prod_{i=1}^{n} a_i",
+    "mathml": "<munderover><mo>∏</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>n</mi></munderover><msub><mi>a</mi><mi>i</mi></msub>",
+    "tier": "standard",
+    "ime_note": ""
+  },
+  {
+    "id": "tpl.derivative",
+    "name": "Ordinary and partial derivatives",
+    "group": "Calculus",
+    "fields": [
+      "numerator",
+      "denominator"
+    ],
+    "unicode_linear": "df/dx and ∂f/∂x",
+    "latex": "\\frac{df}{dx},\\quad \\frac{\\partial f}{\\partial x}",
+    "mathml": "<mrow><mfrac><mrow><mi>d</mi><mi>f</mi></mrow><mrow><mi>d</mi><mi>x</mi></mrow></mfrac><mo>,</mo><mfrac><mrow><mo>∂</mo><mi>f</mi></mrow><mrow><mo>∂</mo><mi>x</mi></mrow></mfrac></mrow>",
+    "tier": "standard",
+    "ime_note": "MVP provides ∂ and prime marks; stacked Leibniz notation is a template."
+  },
+  {
+    "id": "tpl.limit",
+    "name": "Limit",
+    "group": "Calculus",
+    "fields": [
+      "variable",
+      "approach",
+      "expression"
+    ],
+    "unicode_linear": "lim(x→0) f(x) or lim_{x→0} f(x)",
+    "latex": "\\lim_{x \\to 0} f(x)",
+    "mathml": "<mrow><munder><mo>lim</mo><mrow><mi>x</mi><mo>→</mo><mn>0</mn></mrow></munder><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow></mrow>",
+    "tier": "standard",
+    "ime_note": "Unicode has no subscript arrow, so a typeset limit is not a single-line Unicode construct. The underscore-brace form is readable plain-text notation, not rendered layout."
+  },
+  {
+    "id": "tpl.matrix2",
+    "name": "2×2 matrix",
+    "group": "Linear algebra",
+    "fields": [
+      "a11",
+      "a12",
+      "a21",
+      "a22"
+    ],
+    "unicode_linear": "[a b; c d]  (row separator ;)",
+    "latex": "\\begin{pmatrix} a & b \\\\ c & d \\end{pmatrix}",
+    "mathml": "<mrow><mo>[</mo><mtable><mtr><mtd><mi>a</mi></mtd><mtd><mi>b</mi></mtd></mtr><mtr><mtd><mi>c</mi></mtd><mtd><mi>d</mi></mtd></mtr></mtable><mo>]</mo></mrow>",
+    "tier": "standard",
+    "ime_note": "No 2-D layout in plain text; bracket-semicolon is standard linear notation. LaTeX/MathML preserve structure only for renderers that understand them."
+  },
+  {
+    "id": "tpl.vector_column",
+    "name": "Column vector",
+    "group": "Linear algebra",
+    "fields": [
+      "x",
+      "y",
+      "z"
+    ],
+    "unicode_linear": "[x; y; z]",
+    "latex": "\\begin{pmatrix} x \\\\ y \\\\ z \\end{pmatrix}",
+    "mathml": "<mrow><mo>[</mo><mtable><mtr><mtd><mi>x</mi></mtd></mtr><mtr><mtd><mi>y</mi></mtd></mtr><mtr><mtd><mi>z</mi></mtd></mtr></mtable><mo>]</mo></mrow>",
+    "tier": "standard",
+    "ime_note": "Column vector in linear row notation."
+  },
+  {
+    "id": "tpl.determinant",
+    "name": "2×2 determinant",
+    "group": "Linear algebra",
+    "fields": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "unicode_linear": "det [a b; c d]",
+    "latex": "\\begin{vmatrix} a & b \\\\ c & d \\end{vmatrix}",
+    "mathml": "<mrow><mo>|</mo><mtable><mtr><mtd><mi>a</mi></mtd><mtd><mi>b</mi></mtd></mtr><mtr><mtd><mi>c</mi></mtd><mtd><mi>d</mi></mtd></mtr></mtable><mo>|</mo></mrow>",
+    "tier": "standard",
+    "ime_note": ""
+  },
+  {
+    "id": "tpl.cases",
+    "name": "Piecewise cases",
+    "group": "Templates",
+    "fields": [
+      "value1",
+      "condition1",
+      "value2",
+      "condition2"
+    ],
+    "unicode_linear": "{ a if x ≥ 0; b if x < 0 }",
+    "latex": "\\begin{cases} a & x \\ge 0 \\\\ b & x < 0 \\end{cases}",
+    "mathml": "<mrow><mo>{</mo><mtable><mtr><mtd><mi>a</mi></mtd><mtd><mrow><mi>x</mi><mo>≥</mo><mn>0</mn></mrow></mtd></mtr><mtr><mtd><mi>b</mi></mtd><mtd><mrow><mi>x</mi><mo>&lt;</mo><mn>0</mn></mrow></mtd></mtr></mtable></mrow>",
+    "tier": "standard",
+    "ime_note": "2-D brace layout requires LaTeX or MathML."
+  },
+  {
+    "id": "tpl.transpose",
+    "name": "Matrix transpose / inverse",
+    "group": "Linear algebra",
+    "fields": [
+      "matrix"
+    ],
+    "unicode_linear": "Aᵀ; A⁻¹; A†",
+    "latex": "A^{T};\\quad A^{-1};\\quad A^{\\dagger}",
+    "mathml": "<mrow><msup><mi>A</mi><mi>T</mi></msup><mo>;</mo><msup><mi>A</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup><mo>;</mo><msup><mi>A</mi><mo>†</mo></msup></mrow>",
+    "tier": "standard",
+    "ime_note": "Available as single Unicode modifier/subscript glyphs; these are linear text, not stretchy matrix operators."
+  },
+  {
+    "id": "tpl.vector_arrow",
+    "name": "Vector arrow accent",
+    "group": "Linear algebra",
+    "fields": [
+      "v"
+    ],
+    "unicode_linear": "x⃗ (x + combining U+20D7)",
+    "latex": "\\vec{x}",
+    "mathml": "<mover accent=\"true\"><mi>x</mi><mo>→</mo></mover>",
+    "tier": "extended",
+    "ime_note": "Combining-mark placement depends on target shaping and font. Defer until device tests; use bold/arrow-free notation or LaTeX \\vec where supported."
+  }
+]

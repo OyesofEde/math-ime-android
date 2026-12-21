@@ -1,0 +1,969 @@
+﻿id,kind,category,subcategory,symbol,codepoints,unicode_name,unicode_version,tier,latex,latex_alternatives,mathml_operator_forms,mathml_operator_properties,render_noto_sans_math,render_noto_sans,note,sources
+greek-letters.U03B1,character,Greek letters,Lowercase (standard),α,U+03B1,GREEK SMALL LETTER ALPHA,18.0.0,mvp,\alpha,,,,yes,yes,,UCD18;KATEX_SYMBOLS
+greek-letters.U03B2,character,Greek letters,Lowercase (standard),β,U+03B2,GREEK SMALL LETTER BETA,18.0.0,mvp,\beta,,,,yes,yes,,UCD18;KATEX_SYMBOLS
+greek-letters.U03B3,character,Greek letters,Lowercase (standard),γ,U+03B3,GREEK SMALL LETTER GAMMA,18.0.0,mvp,\gamma,,,,yes,yes,,UCD18;KATEX_SYMBOLS
+greek-letters.U03B4,character,Greek letters,Lowercase (standard),δ,U+03B4,GREEK SMALL LETTER DELTA,18.0.0,mvp,\delta,,,,yes,yes,,UCD18;KATEX_SYMBOLS
+greek-letters.U03B5,character,Greek letters,Lowercase (standard),ε,U+03B5,GREEK SMALL LETTER EPSILON,18.0.0,mvp,\varepsilon,,,,yes,yes,,UCD18;KATEX_SYMBOLS
+greek-letters.U03B6,character,Greek letters,Lowercase (standard),ζ,U+03B6,GREEK SMALL LETTER ZETA,18.0.0,mvp,\zeta,,,,yes,yes,,UCD18;KATEX_SYMBOLS
+greek-letters.U03B7,character,Greek letters,Lowercase (standard),η,U+03B7,GREEK SMALL LETTER ETA,18.0.0,mvp,\eta,,,,yes,yes,,UCD18;KATEX_SYMBOLS
+greek-letters.U03B8,character,Greek letters,Lowercase (standard),θ,U+03B8,GREEK SMALL LETTER THETA,18.0.0,mvp,\theta,,,,yes,yes,,UCD18;KATEX_SYMBOLS
+greek-letters.U03B9,character,Greek letters,Lowercase (standard),ι,U+03B9,GREEK SMALL LETTER IOTA,18.0.0,mvp,\iota,,,,yes,yes,,UCD18;KATEX_SYMBOLS
+greek-letters.U03BA,character,Greek letters,Lowercase (standard),κ,U+03BA,GREEK SMALL LETTER KAPPA,18.0.0,mvp,\kappa,,,,yes,yes,,UCD18;KATEX_SYMBOLS
+greek-letters.U03BB,character,Greek letters,Lowercase (standard),λ,U+03BB,GREEK SMALL LETTER LAMDA,18.0.0,mvp,\lambda,,,,yes,yes,,UCD18;KATEX_SYMBOLS
+greek-letters.U03BC,character,Greek letters,Lowercase (standard),μ,U+03BC,GREEK SMALL LETTER MU,18.0.0,mvp,\mu,,,,yes,yes,,UCD18;KATEX_SYMBOLS
+greek-letters.U03BD,character,Greek letters,Lowercase (standard),ν,U+03BD,GREEK SMALL LETTER NU,18.0.0,mvp,\nu,,,,yes,yes,,UCD18;KATEX_SYMBOLS
+greek-letters.U03BE,character,Greek letters,Lowercase (standard),ξ,U+03BE,GREEK SMALL LETTER XI,18.0.0,mvp,\xi,,,,yes,yes,,UCD18;KATEX_SYMBOLS
+greek-letters.U03BF,character,Greek letters,Lowercase (standard),ο,U+03BF,GREEK SMALL LETTER OMICRON,18.0.0,mvp,\omicron,,,,yes,yes,,UCD18;KATEX_SYMBOLS
+greek-letters.U03C0,character,Greek letters,Lowercase (standard),π,U+03C0,GREEK SMALL LETTER PI,18.0.0,mvp,\pi,,,,yes,yes,,UCD18;KATEX_SYMBOLS
+greek-letters.U03C1,character,Greek letters,Lowercase (standard),ρ,U+03C1,GREEK SMALL LETTER RHO,18.0.0,mvp,\rho,,,,yes,yes,,UCD18;KATEX_SYMBOLS
+greek-letters.U03C3,character,Greek letters,Lowercase (standard),σ,U+03C3,GREEK SMALL LETTER SIGMA,18.0.0,mvp,\sigma,,,,yes,yes,,UCD18;KATEX_SYMBOLS
+greek-letters.U03C4,character,Greek letters,Lowercase (standard),τ,U+03C4,GREEK SMALL LETTER TAU,18.0.0,mvp,\tau,,,,yes,yes,,UCD18;KATEX_SYMBOLS
+greek-letters.U03C5,character,Greek letters,Lowercase (standard),υ,U+03C5,GREEK SMALL LETTER UPSILON,18.0.0,mvp,\upsilon,,,,yes,yes,,UCD18;KATEX_SYMBOLS
+greek-letters.U03C6,character,Greek letters,Lowercase (standard),φ,U+03C6,GREEK SMALL LETTER PHI,18.0.0,mvp,\varphi,,,,yes,yes,,UCD18;KATEX_SYMBOLS
+greek-letters.U03C7,character,Greek letters,Lowercase (standard),χ,U+03C7,GREEK SMALL LETTER CHI,18.0.0,mvp,\chi,,,,yes,yes,,UCD18;KATEX_SYMBOLS
+greek-letters.U03C8,character,Greek letters,Lowercase (standard),ψ,U+03C8,GREEK SMALL LETTER PSI,18.0.0,mvp,\psi,,,,yes,yes,,UCD18;KATEX_SYMBOLS
+greek-letters.U03C9,character,Greek letters,Lowercase (standard),ω,U+03C9,GREEK SMALL LETTER OMEGA,18.0.0,mvp,\omega,,,,yes,yes,,UCD18;KATEX_SYMBOLS
+greek-letters.U0391,character,Greek letters,Uppercase (standard),Α,U+0391,GREEK CAPITAL LETTER ALPHA,18.0.0,mvp,,,,,yes,yes,,UCD18
+greek-letters.U0392,character,Greek letters,Uppercase (standard),Β,U+0392,GREEK CAPITAL LETTER BETA,18.0.0,mvp,,,,,yes,yes,,UCD18
+greek-letters.U0393,character,Greek letters,Uppercase (standard),Γ,U+0393,GREEK CAPITAL LETTER GAMMA,18.0.0,mvp,\Gamma,,,,yes,yes,,UCD18;KATEX_SYMBOLS
+greek-letters.U0394,character,Greek letters,Uppercase (standard),Δ,U+0394,GREEK CAPITAL LETTER DELTA,18.0.0,mvp,\Delta,,,,yes,yes,,UCD18;KATEX_SYMBOLS
+greek-letters.U0395,character,Greek letters,Uppercase (standard),Ε,U+0395,GREEK CAPITAL LETTER EPSILON,18.0.0,mvp,,,,,yes,yes,,UCD18
+greek-letters.U0396,character,Greek letters,Uppercase (standard),Ζ,U+0396,GREEK CAPITAL LETTER ZETA,18.0.0,mvp,,,,,yes,yes,,UCD18
+greek-letters.U0397,character,Greek letters,Uppercase (standard),Η,U+0397,GREEK CAPITAL LETTER ETA,18.0.0,mvp,,,,,yes,yes,,UCD18
+greek-letters.U0398,character,Greek letters,Uppercase (standard),Θ,U+0398,GREEK CAPITAL LETTER THETA,18.0.0,mvp,\Theta,,,,yes,yes,,UCD18;KATEX_SYMBOLS
+greek-letters.U0399,character,Greek letters,Uppercase (standard),Ι,U+0399,GREEK CAPITAL LETTER IOTA,18.0.0,mvp,,,,,yes,yes,,UCD18
+greek-letters.U039A,character,Greek letters,Uppercase (standard),Κ,U+039A,GREEK CAPITAL LETTER KAPPA,18.0.0,mvp,,,,,yes,yes,,UCD18
+greek-letters.U039B,character,Greek letters,Uppercase (standard),Λ,U+039B,GREEK CAPITAL LETTER LAMDA,18.0.0,mvp,\Lambda,,,,yes,yes,,UCD18;KATEX_SYMBOLS
+greek-letters.U039C,character,Greek letters,Uppercase (standard),Μ,U+039C,GREEK CAPITAL LETTER MU,18.0.0,mvp,,,,,yes,yes,,UCD18
+greek-letters.U039D,character,Greek letters,Uppercase (standard),Ν,U+039D,GREEK CAPITAL LETTER NU,18.0.0,mvp,,,,,yes,yes,,UCD18
+greek-letters.U039E,character,Greek letters,Uppercase (standard),Ξ,U+039E,GREEK CAPITAL LETTER XI,18.0.0,mvp,\Xi,,,,yes,yes,,UCD18;KATEX_SYMBOLS
+greek-letters.U039F,character,Greek letters,Uppercase (standard),Ο,U+039F,GREEK CAPITAL LETTER OMICRON,18.0.0,mvp,,,,,yes,yes,,UCD18
+greek-letters.U03A0,character,Greek letters,Uppercase (standard),Π,U+03A0,GREEK CAPITAL LETTER PI,18.0.0,mvp,\Pi,,,,yes,yes,,UCD18;KATEX_SYMBOLS
+greek-letters.U03A1,character,Greek letters,Uppercase (standard),Ρ,U+03A1,GREEK CAPITAL LETTER RHO,18.0.0,mvp,,,,,yes,yes,,UCD18
+greek-letters.U03A3,character,Greek letters,Uppercase (standard),Σ,U+03A3,GREEK CAPITAL LETTER SIGMA,18.0.0,mvp,\Sigma,,,,yes,yes,,UCD18;KATEX_SYMBOLS
+greek-letters.U03A4,character,Greek letters,Uppercase (standard),Τ,U+03A4,GREEK CAPITAL LETTER TAU,18.0.0,mvp,,,,,yes,yes,,UCD18
+greek-letters.U03A5,character,Greek letters,Uppercase (standard),Υ,U+03A5,GREEK CAPITAL LETTER UPSILON,18.0.0,mvp,\Upsilon,,,,yes,yes,,UCD18;KATEX_SYMBOLS
+greek-letters.U03A6,character,Greek letters,Uppercase (standard),Φ,U+03A6,GREEK CAPITAL LETTER PHI,18.0.0,mvp,\Phi,,,,yes,yes,,UCD18;KATEX_SYMBOLS
+greek-letters.U03A7,character,Greek letters,Uppercase (standard),Χ,U+03A7,GREEK CAPITAL LETTER CHI,18.0.0,mvp,,,,,yes,yes,,UCD18
+greek-letters.U03A8,character,Greek letters,Uppercase (standard),Ψ,U+03A8,GREEK CAPITAL LETTER PSI,18.0.0,mvp,\Psi,,,,yes,yes,,UCD18;KATEX_SYMBOLS
+greek-letters.U03A9,character,Greek letters,Uppercase (standard),Ω,U+03A9,GREEK CAPITAL LETTER OMEGA,18.0.0,mvp,\Omega,,,,yes,yes,,UCD18;KATEX_SYMBOLS
+logic.U00AC,character,Logic,Negation,¬,U+00AC,NOT SIGN,18.0.0,mvp,\neg,\lnot,prefix,,yes,yes,NOT SIGN; also used in set-builder notation.,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+greek-letters.U03C2,character,Greek letters,Final sigma,ς,U+03C2,GREEK SMALL LETTER FINAL SIGMA,18.0.0,standard,\varsigma,,,,yes,yes,Word-final lowercase sigma; not a second form of ordinary σ.,UCD18;KATEX_SYMBOLS
+greek-letters.U03D1,character,Greek letters,Variant lowercase,ϑ,U+03D1,GREEK THETA SYMBOL,18.0.0,standard,\vartheta,,,,yes,yes,GREEK THETA SYMBOL; KaTeX maps \vartheta here.,UCD18;KATEX_SYMBOLS
+greek-letters.U03D5,character,Greek letters,Variant lowercase,ϕ,U+03D5,GREEK PHI SYMBOL,18.0.0,standard,\phi,,,,yes,yes,GREEK PHI SYMBOL; KaTeX maps \phi here.,UCD18;KATEX_SYMBOLS
+greek-letters.U03D6,character,Greek letters,Variant lowercase,ϖ,U+03D6,GREEK PI SYMBOL,18.0.0,standard,\varpi,,,,yes,yes,GREEK PI SYMBOL (varpi).,UCD18;KATEX_SYMBOLS
+greek-letters.U03F0,character,Greek letters,Variant lowercase,ϰ,U+03F0,GREEK KAPPA SYMBOL,18.0.0,standard,\varkappa,,,,yes,yes,GREEK KAPPA SYMBOL (varkappa).,UCD18;KATEX_SYMBOLS
+greek-letters.U03F1,character,Greek letters,Variant lowercase,ϱ,U+03F1,GREEK RHO SYMBOL,18.0.0,standard,\varrho,,,,yes,yes,GREEK RHO SYMBOL (varrho).,UCD18;KATEX_SYMBOLS
+greek-letters.U03F5,character,Greek letters,Variant lowercase,ϵ,U+03F5,GREEK LUNATE EPSILON SYMBOL,18.0.0,standard,\epsilon,,,,yes,yes,GREEK LUNATE EPSILON SYMBOL; KaTeX maps \epsilon here.,UCD18;KATEX_SYMBOLS
+greek-letters.U03D0,character,Greek letters,Extended symbol variants,ϐ,U+03D0,GREEK BETA SYMBOL,18.0.0,extended,,,,,no,yes,GREEK BETA SYMBOL,UCD18
+greek-letters.U03D2,character,Greek letters,Extended symbol variants,ϒ,U+03D2,GREEK UPSILON WITH HOOK SYMBOL,18.0.0,extended,,,,,no,yes,GREEK UPSILON WITH HOOK SYMBOL,UCD18
+greek-letters.U03D7,character,Greek letters,Extended symbol variants,ϗ,U+03D7,GREEK KAI SYMBOL,18.0.0,extended,,,,,no,yes,GREEK KAI SYMBOL,UCD18
+greek-letters.U03F4,character,Greek letters,Extended symbol variants,ϴ,U+03F4,GREEK CAPITAL THETA SYMBOL,18.0.0,extended,,,,,yes,yes,GREEK CAPITAL THETA SYMBOL,UCD18
+greek-letters.U03F6,character,Greek letters,Extended symbol variants,϶,U+03F6,GREEK REVERSED LUNATE EPSILON SYMBOL,18.0.0,extended,,,,,yes,yes,GREEK REVERSED LUNATE EPSILON SYMBOL,UCD18
+greek-letters.U0370,character,Greek letters,Archaic / epigraphic (long tail),Ͱ,U+0370,GREEK CAPITAL LETTER HETA,18.0.0,extended,,,,,no,yes,,UCD18
+greek-letters.U0371,character,Greek letters,Archaic / epigraphic (long tail),ͱ,U+0371,GREEK SMALL LETTER HETA,18.0.0,extended,,,,,no,yes,,UCD18
+greek-letters.U0372,character,Greek letters,Archaic / epigraphic (long tail),Ͳ,U+0372,GREEK CAPITAL LETTER ARCHAIC SAMPI,18.0.0,extended,,,,,no,yes,,UCD18
+greek-letters.U0373,character,Greek letters,Archaic / epigraphic (long tail),ͳ,U+0373,GREEK SMALL LETTER ARCHAIC SAMPI,18.0.0,extended,,,,,no,yes,,UCD18
+greek-letters.U0376,character,Greek letters,Archaic / epigraphic (long tail),Ͷ,U+0376,GREEK CAPITAL LETTER PAMPHYLIAN DIGAMMA,18.0.0,extended,,,,,no,yes,,UCD18
+greek-letters.U0377,character,Greek letters,Archaic / epigraphic (long tail),ͷ,U+0377,GREEK SMALL LETTER PAMPHYLIAN DIGAMMA,18.0.0,extended,,,,,no,yes,,UCD18
+greek-letters.U037B,character,Greek letters,Archaic / epigraphic (long tail),ͻ,U+037B,GREEK SMALL REVERSED LUNATE SIGMA SYMBOL,18.0.0,extended,,,,,no,yes,,UCD18
+greek-letters.U037C,character,Greek letters,Archaic / epigraphic (long tail),ͼ,U+037C,GREEK SMALL DOTTED LUNATE SIGMA SYMBOL,18.0.0,extended,,,,,no,yes,,UCD18
+greek-letters.U037D,character,Greek letters,Archaic / epigraphic (long tail),ͽ,U+037D,GREEK SMALL REVERSED DOTTED LUNATE SIGMA SYMBOL,18.0.0,extended,,,,,no,yes,,UCD18
+greek-letters.U037F,character,Greek letters,Archaic / epigraphic (long tail),Ϳ,U+037F,GREEK CAPITAL LETTER YOT,18.0.0,extended,,,,,no,yes,,UCD18
+greek-letters.U03CF,character,Greek letters,Archaic / epigraphic (long tail),Ϗ,U+03CF,GREEK CAPITAL KAI SYMBOL,18.0.0,extended,,,,,no,yes,,UCD18
+greek-letters.U03D3,character,Greek letters,Archaic / epigraphic (long tail),ϓ,U+03D3,GREEK UPSILON WITH ACUTE AND HOOK SYMBOL,18.0.0,extended,,,,,no,yes,,UCD18
+greek-letters.U03D4,character,Greek letters,Archaic / epigraphic (long tail),ϔ,U+03D4,GREEK UPSILON WITH DIAERESIS AND HOOK SYMBOL,18.0.0,extended,,,,,no,yes,,UCD18
+greek-letters.U03D8,character,Greek letters,Archaic / epigraphic (long tail),Ϙ,U+03D8,GREEK LETTER ARCHAIC KOPPA,18.0.0,extended,,,,,no,yes,,UCD18
+greek-letters.U03D9,character,Greek letters,Archaic / epigraphic (long tail),ϙ,U+03D9,GREEK SMALL LETTER ARCHAIC KOPPA,18.0.0,extended,,,,,no,yes,,UCD18
+greek-letters.U03DA,character,Greek letters,Archaic / epigraphic (long tail),Ϛ,U+03DA,GREEK LETTER STIGMA,18.0.0,extended,,,,,no,yes,,UCD18
+greek-letters.U03DB,character,Greek letters,Archaic / epigraphic (long tail),ϛ,U+03DB,GREEK SMALL LETTER STIGMA,18.0.0,extended,,,,,no,yes,,UCD18
+greek-letters.U03DC,character,Greek letters,Archaic / epigraphic (long tail),Ϝ,U+03DC,GREEK LETTER DIGAMMA,18.0.0,extended,,,,,yes,yes,,UCD18
+greek-letters.U03DD,character,Greek letters,Archaic / epigraphic (long tail),ϝ,U+03DD,GREEK SMALL LETTER DIGAMMA,18.0.0,extended,\digamma,,,,yes,yes,,UCD18;KATEX_SYMBOLS
+greek-letters.U03DE,character,Greek letters,Archaic / epigraphic (long tail),Ϟ,U+03DE,GREEK LETTER KOPPA,18.0.0,extended,,,,,no,yes,,UCD18
+greek-letters.U03DF,character,Greek letters,Archaic / epigraphic (long tail),ϟ,U+03DF,GREEK SMALL LETTER KOPPA,18.0.0,extended,,,,,no,yes,,UCD18
+greek-letters.U03E0,character,Greek letters,Archaic / epigraphic (long tail),Ϡ,U+03E0,GREEK LETTER SAMPI,18.0.0,extended,,,,,no,yes,,UCD18
+greek-letters.U03E1,character,Greek letters,Archaic / epigraphic (long tail),ϡ,U+03E1,GREEK SMALL LETTER SAMPI,18.0.0,extended,,,,,no,yes,,UCD18
+greek-letters.U03F2,character,Greek letters,Archaic / epigraphic (long tail),ϲ,U+03F2,GREEK LUNATE SIGMA SYMBOL,18.0.0,extended,,,,,no,yes,,UCD18
+greek-letters.U03F3,character,Greek letters,Archaic / epigraphic (long tail),ϳ,U+03F3,GREEK LETTER YOT,18.0.0,extended,,,,,no,yes,,UCD18
+greek-letters.U03F7,character,Greek letters,Archaic / epigraphic (long tail),Ϸ,U+03F7,GREEK CAPITAL LETTER SHO,18.0.0,extended,,,,,no,yes,,UCD18
+greek-letters.U03F8,character,Greek letters,Archaic / epigraphic (long tail),ϸ,U+03F8,GREEK SMALL LETTER SHO,18.0.0,extended,,,,,no,yes,,UCD18
+greek-letters.U03F9,character,Greek letters,Archaic / epigraphic (long tail),Ϲ,U+03F9,GREEK CAPITAL LUNATE SIGMA SYMBOL,18.0.0,extended,,,,,no,yes,,UCD18
+greek-letters.U03FA,character,Greek letters,Archaic / epigraphic (long tail),Ϻ,U+03FA,GREEK CAPITAL LETTER SAN,18.0.0,extended,,,,,no,yes,,UCD18
+greek-letters.U03FB,character,Greek letters,Archaic / epigraphic (long tail),ϻ,U+03FB,GREEK SMALL LETTER SAN,18.0.0,extended,,,,,no,yes,,UCD18
+greek-letters.U03FC,character,Greek letters,Archaic / epigraphic (long tail),ϼ,U+03FC,GREEK RHO WITH STROKE SYMBOL,18.0.0,extended,,,,,no,yes,,UCD18
+greek-letters.U03FD,character,Greek letters,Archaic / epigraphic (long tail),Ͻ,U+03FD,GREEK CAPITAL REVERSED LUNATE SIGMA SYMBOL,18.0.0,extended,,,,,no,yes,,UCD18
+greek-letters.U03FE,character,Greek letters,Archaic / epigraphic (long tail),Ͼ,U+03FE,GREEK CAPITAL DOTTED LUNATE SIGMA SYMBOL,18.0.0,extended,,,,,no,yes,,UCD18
+greek-letters.U03FF,character,Greek letters,Archaic / epigraphic (long tail),Ͽ,U+03FF,GREEK CAPITAL REVERSED DOTTED LUNATE SIGMA SYMBOL,18.0.0,extended,,,,,no,yes,,UCD18
+logic.U2200,character,Logic,"Quantifiers, connectives, proof",∀,U+2200,FOR ALL,18.0.0,mvp,\forall,,prefix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+set-theory.U2201,character,Set theory,"Sets, membership, union/intersection",∁,U+2201,COMPLEMENT,18.0.0,standard,\complement,,prefix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+calculus.U2202,character,Calculus,Differential / vector operators,∂,U+2202,PARTIAL DIFFERENTIAL,18.0.0,mvp,\partial,,prefix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+logic.U2203,character,Logic,"Quantifiers, connectives, proof",∃,U+2203,THERE EXISTS,18.0.0,mvp,\exists,,prefix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+logic.U2204,character,Logic,"Quantifiers, connectives, proof",∄,U+2204,THERE DOES NOT EXIST,18.0.0,mvp,\nexists,,prefix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+set-theory.U2205,character,Set theory,"Sets, membership, union/intersection",∅,U+2205,EMPTY SET,18.0.0,mvp,\emptyset,\varnothing,,,yes,no,,UCD18;KATEX_SYMBOLS
+calculus.U2206,character,Calculus,Difference / increment operator,∆,U+2206,INCREMENT,18.0.0,mvp,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+calculus.U2207,character,Calculus,Differential / vector operators,∇,U+2207,NABLA,18.0.0,mvp,\nabla,,prefix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+set-theory.U2208,character,Set theory,"Sets, membership, union/intersection",∈,U+2208,ELEMENT OF,18.0.0,mvp,\in,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+set-theory.U2209,character,Set theory,"Sets, membership, union/intersection",∉,U+2209,NOT AN ELEMENT OF,18.0.0,mvp,\notin,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+set-theory.U220A,character,Set theory,"Sets, membership, union/intersection",∊,U+220A,SMALL ELEMENT OF,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+set-theory.U220B,character,Set theory,"Sets, membership, union/intersection",∋,U+220B,CONTAINS AS MEMBER,18.0.0,mvp,\ni,\owns,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+set-theory.U220C,character,Set theory,"Sets, membership, union/intersection",∌,U+220C,DOES NOT CONTAIN AS MEMBER,18.0.0,standard,\notni,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+set-theory.U220D,character,Set theory,"Sets, membership, union/intersection",∍,U+220D,SMALL CONTAINS AS MEMBER,18.0.0,extended,\backepsilon,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+logic.U220E,character,Logic,"Quantifiers, connectives, proof",∎,U+220E,END OF PROOF,18.0.0,standard,,,,,yes,no,,UCD18
+summations-products.U220F,character,Summations & products,Large n-ary operators,∏,U+220F,N-ARY PRODUCT,18.0.0,mvp,\prod,,prefix,symmetric largeop movablelimits,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+summations-products.U2210,character,Summations & products,Large n-ary operators,∐,U+2210,N-ARY COPRODUCT,18.0.0,mvp,\coprod,,prefix,symmetric largeop movablelimits,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+summations-products.U2211,character,Summations & products,Large n-ary operators,∑,U+2211,N-ARY SUMMATION,18.0.0,mvp,\sum,,prefix,symmetric largeop movablelimits,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+operators.U2212,character,Operators,Arithmetic,−,U+2212,MINUS SIGN,18.0.0,mvp,,,infix prefix,,yes,yes,,UCD18;MATHML_CORE_DICT
+operators.U2213,character,Operators,"Arithmetic, products, circles and ellipses",∓,U+2213,MINUS-OR-PLUS SIGN,18.0.0,standard,\mp,,infix prefix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+operators.U2214,character,Operators,"Arithmetic, products, circles and ellipses",∔,U+2214,DOT PLUS,18.0.0,extended,\dotplus,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+operators.U2215,character,Operators,"Arithmetic, products, circles and ellipses",∕,U+2215,DIVISION SLASH,18.0.0,standard,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+set-theory.U2216,character,Set theory,"Sets, membership, union/intersection",∖,U+2216,SET MINUS,18.0.0,mvp,\setminus,\smallsetminus,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+operators.U2217,character,Operators,"Arithmetic, products, circles and ellipses",∗,U+2217,ASTERISK OPERATOR,18.0.0,standard,\ast,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+operators.U2218,character,Operators,"Arithmetic, products, circles and ellipses",∘,U+2218,RING OPERATOR,18.0.0,standard,\circ,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+operators.U2219,character,Operators,"Arithmetic, products, circles and ellipses",∙,U+2219,BULLET OPERATOR,18.0.0,extended,\bullet,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+roots.U221A,character,Roots,Radical signs,√,U+221A,SQUARE ROOT,18.0.0,mvp,\sqrt{x},\surd,prefix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+roots.U221B,character,Roots,Radical signs,∛,U+221B,CUBE ROOT,18.0.0,standard,,,prefix,,yes,no,,UCD18;MATHML_CORE_DICT
+roots.U221C,character,Roots,Radical signs,∜,U+221C,FOURTH ROOT,18.0.0,standard,,,prefix,,yes,no,,UCD18;MATHML_CORE_DICT
+relations.U221D,character,Relations,Proportionality and equality variants,∝,U+221D,PROPORTIONAL TO,18.0.0,mvp,\propto,\varpropto,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+calculus.U221E,character,Calculus,Constants and limits,∞,U+221E,INFINITY,18.0.0,mvp,\infty,,,,yes,no,,UCD18;KATEX_SYMBOLS
+geometry.U221F,character,Geometry,"Angles, parallel/perpendicular, shapes",∟,U+221F,RIGHT ANGLE,18.0.0,standard,,,prefix,,yes,no,,UCD18;MATHML_CORE_DICT
+geometry.U2220,character,Geometry,"Angles, parallel/perpendicular, shapes",∠,U+2220,ANGLE,18.0.0,mvp,\angle,,prefix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+geometry.U2221,character,Geometry,"Angles, parallel/perpendicular, shapes",∡,U+2221,MEASURED ANGLE,18.0.0,standard,\measuredangle,,prefix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+geometry.U2222,character,Geometry,"Angles, parallel/perpendicular, shapes",∢,U+2222,SPHERICAL ANGLE,18.0.0,extended,\sphericalangle,,prefix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U2223,character,Relations,Divisibility and order,∣,U+2223,DIVIDES,18.0.0,standard,\mid,\shortmid; \lvert; \rvert; \vert,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U2224,character,Relations,Divisibility and order,∤,U+2224,DOES NOT DIVIDE,18.0.0,standard,\nmid,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+geometry.U2225,character,Geometry,"Angles, parallel/perpendicular, shapes",∥,U+2225,PARALLEL TO,18.0.0,mvp,\parallel,\shortparallel; \lVert; \rVert; \|; \Vert,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+geometry.U2226,character,Geometry,"Angles, parallel/perpendicular, shapes",∦,U+2226,NOT PARALLEL TO,18.0.0,standard,\nparallel,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+logic.U2227,character,Logic,"Quantifiers, connectives, proof",∧,U+2227,LOGICAL AND,18.0.0,mvp,\wedge,\land,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+logic.U2228,character,Logic,"Quantifiers, connectives, proof",∨,U+2228,LOGICAL OR,18.0.0,mvp,\vee,\lor,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+set-theory.U2229,character,Set theory,"Sets, membership, union/intersection",∩,U+2229,INTERSECTION,18.0.0,mvp,\cap,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+set-theory.U222A,character,Set theory,"Sets, membership, union/intersection",∪,U+222A,UNION,18.0.0,mvp,\cup,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+integrals.U222B,character,Integrals,Integral signs,∫,U+222B,INTEGRAL,18.0.0,mvp,\int,\intop; \smallint,prefix,symmetric largeop,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+integrals.U222C,character,Integrals,Integral signs,∬,U+222C,DOUBLE INTEGRAL,18.0.0,mvp,\iint,,prefix,symmetric largeop,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+integrals.U222D,character,Integrals,Integral signs,∭,U+222D,TRIPLE INTEGRAL,18.0.0,mvp,\iiint,,prefix,symmetric largeop,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+integrals.U222E,character,Integrals,Integral signs,∮,U+222E,CONTOUR INTEGRAL,18.0.0,mvp,\oint,,prefix,symmetric largeop,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+integrals.U222F,character,Integrals,Integral signs,∯,U+222F,SURFACE INTEGRAL,18.0.0,mvp,\oiint,,prefix,symmetric largeop,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+integrals.U2230,character,Integrals,Integral signs,∰,U+2230,VOLUME INTEGRAL,18.0.0,mvp,\oiiint,,prefix,symmetric largeop,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+integrals.U2231,character,Integrals,Integral signs,∱,U+2231,CLOCKWISE INTEGRAL,18.0.0,extended,,,prefix,symmetric largeop,yes,no,,UCD18;MATHML_CORE_DICT
+integrals.U2232,character,Integrals,Integral signs,∲,U+2232,CLOCKWISE CONTOUR INTEGRAL,18.0.0,extended,,,prefix,symmetric largeop,yes,no,,UCD18;MATHML_CORE_DICT
+integrals.U2233,character,Integrals,Integral signs,∳,U+2233,ANTICLOCKWISE CONTOUR INTEGRAL,18.0.0,extended,,,prefix,symmetric largeop,yes,no,,UCD18;MATHML_CORE_DICT
+logic.U2234,character,Logic,"Quantifiers, connectives, proof",∴,U+2234,THEREFORE,18.0.0,mvp,\therefore,,prefix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+logic.U2235,character,Logic,"Quantifiers, connectives, proof",∵,U+2235,BECAUSE,18.0.0,mvp,\because,,prefix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U2236,character,Relations,"Equality, order, similarity and relation variants",∶,U+2236,RATIO,18.0.0,standard,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+relations.U2237,character,Relations,"Equality, order, similarity and relation variants",∷,U+2237,PROPORTION,18.0.0,standard,\dblcolon,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+operators.U2238,character,Operators,"Arithmetic, products, circles and ellipses",∸,U+2238,DOT MINUS,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+relations.U2239,character,Relations,"Equality, order, similarity and relation variants",∹,U+2239,EXCESS,18.0.0,extended,\eqcolon,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U223A,character,Relations,"Equality, order, similarity and relation variants",∺,U+223A,GEOMETRIC PROPORTION,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+relations.U223B,character,Relations,"Equality, order, similarity and relation variants",∻,U+223B,HOMOTHETIC,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+relations.U223C,character,Relations,"Equality, order, similarity and relation variants",∼,U+223C,TILDE OPERATOR,18.0.0,mvp,\sim,\thicksim,infix prefix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U223D,character,Relations,"Equality, order, similarity and relation variants",∽,U+223D,REVERSED TILDE,18.0.0,extended,\backsim,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+operators.U223E,character,Operators,"Arithmetic, products, circles and ellipses",∾,U+223E,INVERTED LAZY S,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+calculus.U223F,character,Calculus,Special function symbols,∿,U+223F,SINE WAVE,18.0.0,extended,,,,,yes,no,,UCD18
+operators.U2240,character,Operators,"Arithmetic, products, circles and ellipses",≀,U+2240,WREATH PRODUCT,18.0.0,extended,\wr,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U2241,character,Relations,"Equality, order, similarity and relation variants",≁,U+2241,NOT TILDE,18.0.0,extended,\nsim,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U2242,character,Relations,"Equality, order, similarity and relation variants",≂,U+2242,MINUS TILDE,18.0.0,extended,\eqsim,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U2243,character,Relations,"Equality, order, similarity and relation variants",≃,U+2243,ASYMPTOTICALLY EQUAL TO,18.0.0,standard,\simeq,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U2244,character,Relations,"Equality, order, similarity and relation variants",≄,U+2244,NOT ASYMPTOTICALLY EQUAL TO,18.0.0,standard,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+relations.U2245,character,Relations,"Equality, order, similarity and relation variants",≅,U+2245,APPROXIMATELY EQUAL TO,18.0.0,mvp,\cong,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U2246,character,Relations,"Equality, order, similarity and relation variants",≆,U+2246,APPROXIMATELY BUT NOT ACTUALLY EQUAL TO,18.0.0,standard,\ncong,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U2247,character,Relations,"Equality, order, similarity and relation variants",≇,U+2247,NEITHER APPROXIMATELY NOR ACTUALLY EQUAL TO,18.0.0,standard,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+relations.U2248,character,Relations,"Equality, order, similarity and relation variants",≈,U+2248,ALMOST EQUAL TO,18.0.0,mvp,\approx,\thickapprox,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U2249,character,Relations,"Equality, order, similarity and relation variants",≉,U+2249,NOT ALMOST EQUAL TO,18.0.0,standard,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+relations.U224A,character,Relations,"Equality, order, similarity and relation variants",≊,U+224A,ALMOST EQUAL OR EQUAL TO,18.0.0,standard,\approxeq,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U224B,character,Relations,"Equality, order, similarity and relation variants",≋,U+224B,TRIPLE TILDE,18.0.0,standard,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+relations.U224C,character,Relations,"Equality, order, similarity and relation variants",≌,U+224C,ALL EQUAL TO,18.0.0,standard,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+relations.U224D,character,Relations,"Equality, order, similarity and relation variants",≍,U+224D,EQUIVALENT TO,18.0.0,standard,\asymp,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U224E,character,Relations,"Equality, order, similarity and relation variants",≎,U+224E,GEOMETRICALLY EQUIVALENT TO,18.0.0,extended,\Bumpeq,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U224F,character,Relations,"Equality, order, similarity and relation variants",≏,U+224F,DIFFERENCE BETWEEN,18.0.0,extended,\bumpeq,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U2250,character,Relations,"Equality, order, similarity and relation variants",≐,U+2250,APPROACHES THE LIMIT,18.0.0,standard,\doteq,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U2251,character,Relations,"Equality, order, similarity and relation variants",≑,U+2251,GEOMETRICALLY EQUAL TO,18.0.0,standard,\doteqdot,\Doteq,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U2252,character,Relations,"Equality, order, similarity and relation variants",≒,U+2252,APPROXIMATELY EQUAL TO OR THE IMAGE OF,18.0.0,standard,\fallingdotseq,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U2253,character,Relations,"Equality, order, similarity and relation variants",≓,U+2253,IMAGE OF OR APPROXIMATELY EQUAL TO,18.0.0,standard,\risingdotseq,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U2254,character,Relations,"Equality, order, similarity and relation variants",≔,U+2254,COLON EQUALS,18.0.0,standard,\coloneqq,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U2255,character,Relations,"Equality, order, similarity and relation variants",≕,U+2255,EQUALS COLON,18.0.0,standard,\eqqcolon,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U2256,character,Relations,"Equality, order, similarity and relation variants",≖,U+2256,RING IN EQUAL TO,18.0.0,standard,\eqcirc,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U2257,character,Relations,"Equality, order, similarity and relation variants",≗,U+2257,RING EQUAL TO,18.0.0,standard,\circeq,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U2258,character,Relations,"Equality, order, similarity and relation variants",≘,U+2258,CORRESPONDS TO,18.0.0,standard,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+relations.U2259,character,Relations,"Equality, order, similarity and relation variants",≙,U+2259,ESTIMATES,18.0.0,standard,\html@mathml{\stackrel{\tiny\wedge}{=}}{\mathrel{\char`≘}},,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U225A,character,Relations,"Equality, order, similarity and relation variants",≚,U+225A,EQUIANGULAR TO,18.0.0,standard,\html@mathml{\stackrel{\tiny\vee}{=}}{\mathrel{\char`≚}},,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U225B,character,Relations,"Equality, order, similarity and relation variants",≛,U+225B,STAR EQUALS,18.0.0,standard,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+relations.U225C,character,Relations,"Equality, order, similarity and relation variants",≜,U+225C,DELTA EQUAL TO,18.0.0,standard,\triangleq,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U225D,character,Relations,"Equality, order, similarity and relation variants",≝,U+225D,EQUAL TO BY DEFINITION,18.0.0,standard,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+relations.U225E,character,Relations,"Equality, order, similarity and relation variants",≞,U+225E,MEASURED BY,18.0.0,standard,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+relations.U225F,character,Relations,"Equality, order, similarity and relation variants",≟,U+225F,QUESTIONED EQUAL TO,18.0.0,standard,\html@mathml{\stackrel{\tiny?}{=}}{\mathrel{\char`≟}},,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U2260,character,Relations,"Equality, order, similarity and relation variants",≠,U+2260,NOT EQUAL TO,18.0.0,mvp,\neq,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U2261,character,Relations,"Equality, order, similarity and relation variants",≡,U+2261,IDENTICAL TO,18.0.0,mvp,\equiv,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U2262,character,Relations,"Equality, order, similarity and relation variants",≢,U+2262,NOT IDENTICAL TO,18.0.0,standard,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+relations.U2263,character,Relations,"Equality, order, similarity and relation variants",≣,U+2263,STRICTLY EQUIVALENT TO,18.0.0,standard,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+relations.U2264,character,Relations,"Equality, order, similarity and relation variants",≤,U+2264,LESS-THAN OR EQUAL TO,18.0.0,mvp,\leq,\le,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U2265,character,Relations,"Equality, order, similarity and relation variants",≥,U+2265,GREATER-THAN OR EQUAL TO,18.0.0,mvp,\geq,\ge,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U2266,character,Relations,"Equality, order, similarity and relation variants",≦,U+2266,LESS-THAN OVER EQUAL TO,18.0.0,standard,\leqq,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U2267,character,Relations,"Equality, order, similarity and relation variants",≧,U+2267,GREATER-THAN OVER EQUAL TO,18.0.0,standard,\geqq,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U2268,character,Relations,"Equality, order, similarity and relation variants",≨,U+2268,LESS-THAN BUT NOT EQUAL TO,18.0.0,standard,\lneqq,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U2269,character,Relations,"Equality, order, similarity and relation variants",≩,U+2269,GREATER-THAN BUT NOT EQUAL TO,18.0.0,standard,\gneqq,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U226A,character,Relations,"Equality, order, similarity and relation variants",≪,U+226A,MUCH LESS-THAN,18.0.0,mvp,\ll,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U226B,character,Relations,"Equality, order, similarity and relation variants",≫,U+226B,MUCH GREATER-THAN,18.0.0,mvp,\gg,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U226C,character,Relations,"Equality, order, similarity and relation variants",≬,U+226C,BETWEEN,18.0.0,standard,\between,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U226D,character,Relations,"Equality, order, similarity and relation variants",≭,U+226D,NOT EQUIVALENT TO,18.0.0,standard,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+relations.U226E,character,Relations,"Equality, order, similarity and relation variants",≮,U+226E,NOT LESS-THAN,18.0.0,standard,\nless,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U226F,character,Relations,"Equality, order, similarity and relation variants",≯,U+226F,NOT GREATER-THAN,18.0.0,standard,\ngtr,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U2270,character,Relations,"Equality, order, similarity and relation variants",≰,U+2270,NEITHER LESS-THAN NOR EQUAL TO,18.0.0,standard,\nleq,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U2271,character,Relations,"Equality, order, similarity and relation variants",≱,U+2271,NEITHER GREATER-THAN NOR EQUAL TO,18.0.0,standard,\ngeq,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U2272,character,Relations,"Equality, order, similarity and relation variants",≲,U+2272,LESS-THAN OR EQUIVALENT TO,18.0.0,standard,\lesssim,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U2273,character,Relations,"Equality, order, similarity and relation variants",≳,U+2273,GREATER-THAN OR EQUIVALENT TO,18.0.0,standard,\gtrsim,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U2274,character,Relations,"Equality, order, similarity and relation variants",≴,U+2274,NEITHER LESS-THAN NOR EQUIVALENT TO,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+relations.U2275,character,Relations,"Equality, order, similarity and relation variants",≵,U+2275,NEITHER GREATER-THAN NOR EQUIVALENT TO,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+relations.U2276,character,Relations,"Equality, order, similarity and relation variants",≶,U+2276,LESS-THAN OR GREATER-THAN,18.0.0,standard,\lessgtr,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U2277,character,Relations,"Equality, order, similarity and relation variants",≷,U+2277,GREATER-THAN OR LESS-THAN,18.0.0,standard,\gtrless,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U2278,character,Relations,"Equality, order, similarity and relation variants",≸,U+2278,NEITHER LESS-THAN NOR GREATER-THAN,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+relations.U2279,character,Relations,"Equality, order, similarity and relation variants",≹,U+2279,NEITHER GREATER-THAN NOR LESS-THAN,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+relations.U227A,character,Relations,"Equality, order, similarity and relation variants",≺,U+227A,PRECEDES,18.0.0,standard,\prec,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U227B,character,Relations,"Equality, order, similarity and relation variants",≻,U+227B,SUCCEEDS,18.0.0,standard,\succ,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U227C,character,Relations,"Equality, order, similarity and relation variants",≼,U+227C,PRECEDES OR EQUAL TO,18.0.0,standard,\preccurlyeq,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U227D,character,Relations,"Equality, order, similarity and relation variants",≽,U+227D,SUCCEEDS OR EQUAL TO,18.0.0,standard,\succcurlyeq,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U227E,character,Relations,"Equality, order, similarity and relation variants",≾,U+227E,PRECEDES OR EQUIVALENT TO,18.0.0,standard,\precsim,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U227F,character,Relations,"Equality, order, similarity and relation variants",≿,U+227F,SUCCEEDS OR EQUIVALENT TO,18.0.0,standard,\succsim,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U2280,character,Relations,"Equality, order, similarity and relation variants",⊀,U+2280,DOES NOT PRECEDE,18.0.0,standard,\nprec,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U2281,character,Relations,"Equality, order, similarity and relation variants",⊁,U+2281,DOES NOT SUCCEED,18.0.0,standard,\nsucc,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+set-theory.U2282,character,Set theory,"Sets, membership, union/intersection",⊂,U+2282,SUBSET OF,18.0.0,mvp,\subset,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+set-theory.U2283,character,Set theory,"Sets, membership, union/intersection",⊃,U+2283,SUPERSET OF,18.0.0,mvp,\supset,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+set-theory.U2284,character,Set theory,"Sets, membership, union/intersection",⊄,U+2284,NOT A SUBSET OF,18.0.0,mvp,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+set-theory.U2285,character,Set theory,"Sets, membership, union/intersection",⊅,U+2285,NOT A SUPERSET OF,18.0.0,mvp,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+set-theory.U2286,character,Set theory,"Sets, membership, union/intersection",⊆,U+2286,SUBSET OF OR EQUAL TO,18.0.0,mvp,\subseteq,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+set-theory.U2287,character,Set theory,"Sets, membership, union/intersection",⊇,U+2287,SUPERSET OF OR EQUAL TO,18.0.0,mvp,\supseteq,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+set-theory.U2288,character,Set theory,"Sets, membership, union/intersection",⊈,U+2288,NEITHER A SUBSET OF NOR EQUAL TO,18.0.0,extended,\nsubseteq,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+set-theory.U2289,character,Set theory,"Sets, membership, union/intersection",⊉,U+2289,NEITHER A SUPERSET OF NOR EQUAL TO,18.0.0,extended,\nsupseteq,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+set-theory.U228A,character,Set theory,"Sets, membership, union/intersection",⊊,U+228A,SUBSET OF WITH NOT EQUAL TO,18.0.0,mvp,\subsetneq,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+set-theory.U228B,character,Set theory,"Sets, membership, union/intersection",⊋,U+228B,SUPERSET OF WITH NOT EQUAL TO,18.0.0,mvp,\supsetneq,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+set-theory.U228C,character,Set theory,"Sets, membership, union/intersection",⊌,U+228C,MULTISET,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+set-theory.U228D,character,Set theory,"Sets, membership, union/intersection",⊍,U+228D,MULTISET MULTIPLICATION,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+set-theory.U228E,character,Set theory,"Sets, membership, union/intersection",⊎,U+228E,MULTISET UNION,18.0.0,extended,\uplus,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U228F,character,Relations,"Equality, order, similarity and relation variants",⊏,U+228F,SQUARE IMAGE OF,18.0.0,standard,\sqsubset,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U2290,character,Relations,"Equality, order, similarity and relation variants",⊐,U+2290,SQUARE ORIGINAL OF,18.0.0,standard,\sqsupset,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U2291,character,Relations,"Equality, order, similarity and relation variants",⊑,U+2291,SQUARE IMAGE OF OR EQUAL TO,18.0.0,standard,\sqsubseteq,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U2292,character,Relations,"Equality, order, similarity and relation variants",⊒,U+2292,SQUARE ORIGINAL OF OR EQUAL TO,18.0.0,standard,\sqsupseteq,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+operators.U2293,character,Operators,"Arithmetic, products, circles and ellipses",⊓,U+2293,SQUARE CAP,18.0.0,extended,\sqcap,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+operators.U2294,character,Operators,"Arithmetic, products, circles and ellipses",⊔,U+2294,SQUARE CUP,18.0.0,extended,\sqcup,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+operators.U2295,character,Operators,"Arithmetic, products, circles and ellipses",⊕,U+2295,CIRCLED PLUS,18.0.0,mvp,\oplus,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+operators.U2296,character,Operators,"Arithmetic, products, circles and ellipses",⊖,U+2296,CIRCLED MINUS,18.0.0,extended,\ominus,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+operators.U2297,character,Operators,"Tensor, direct-sum and circle operators",⊗,U+2297,CIRCLED TIMES,18.0.0,mvp,\otimes,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+operators.U2298,character,Operators,"Arithmetic, products, circles and ellipses",⊘,U+2298,CIRCLED DIVISION SLASH,18.0.0,extended,\oslash,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+operators.U2299,character,Operators,"Arithmetic, products, circles and ellipses",⊙,U+2299,CIRCLED DOT OPERATOR,18.0.0,standard,\odot,,infix,,yes,no,Hadamard/entrywise product usage varies by author.,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+operators.U229A,character,Operators,"Arithmetic, products, circles and ellipses",⊚,U+229A,CIRCLED RING OPERATOR,18.0.0,extended,\circledcirc,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+operators.U229B,character,Operators,"Arithmetic, products, circles and ellipses",⊛,U+229B,CIRCLED ASTERISK OPERATOR,18.0.0,extended,\circledast,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+operators.U229C,character,Operators,"Arithmetic, products, circles and ellipses",⊜,U+229C,CIRCLED EQUALS,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+operators.U229D,character,Operators,"Arithmetic, products, circles and ellipses",⊝,U+229D,CIRCLED DASH,18.0.0,extended,\circleddash,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+operators.U229E,character,Operators,"Arithmetic, products, circles and ellipses",⊞,U+229E,SQUARED PLUS,18.0.0,extended,\boxplus,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+operators.U229F,character,Operators,"Arithmetic, products, circles and ellipses",⊟,U+229F,SQUARED MINUS,18.0.0,extended,\boxminus,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+operators.U22A0,character,Operators,"Arithmetic, products, circles and ellipses",⊠,U+22A0,SQUARED TIMES,18.0.0,extended,\boxtimes,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+operators.U22A1,character,Operators,"Arithmetic, products, circles and ellipses",⊡,U+22A1,SQUARED DOT OPERATOR,18.0.0,extended,\boxdot,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+logic.U22A2,character,Logic,"Proof, entailment, modal and connective variants",⊢,U+22A2,RIGHT TACK,18.0.0,standard,\vdash,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+logic.U22A3,character,Logic,"Proof, entailment, modal and connective variants",⊣,U+22A3,LEFT TACK,18.0.0,extended,\dashv,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+logic.U22A4,character,Logic,"Proof, entailment, modal and connective variants",⊤,U+22A4,DOWN TACK,18.0.0,standard,\top,,,,yes,no,,UCD18;KATEX_SYMBOLS
+geometry.U22A5,character,Geometry,"Angles, parallel/perpendicular, shapes",⊥,U+22A5,UP TACK,18.0.0,mvp,\perp,\bot,,,yes,no,,UCD18;KATEX_SYMBOLS
+logic.U22A6,character,Logic,"Proof, entailment, modal and connective variants",⊦,U+22A6,ASSERTION,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+logic.U22A7,character,Logic,"Proof, entailment, modal and connective variants",⊧,U+22A7,MODELS,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+logic.U22A8,character,Logic,"Proof, entailment, modal and connective variants",⊨,U+22A8,TRUE,18.0.0,standard,\vDash,\models,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+logic.U22A9,character,Logic,"Proof, entailment, modal and connective variants",⊩,U+22A9,FORCES,18.0.0,extended,\Vdash,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+logic.U22AA,character,Logic,"Proof, entailment, modal and connective variants",⊪,U+22AA,TRIPLE VERTICAL BAR RIGHT TURNSTILE,18.0.0,extended,\Vvdash,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+logic.U22AB,character,Logic,"Proof, entailment, modal and connective variants",⊫,U+22AB,DOUBLE VERTICAL BAR DOUBLE RIGHT TURNSTILE,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+logic.U22AC,character,Logic,"Proof, entailment, modal and connective variants",⊬,U+22AC,DOES NOT PROVE,18.0.0,extended,\nvdash,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+logic.U22AD,character,Logic,"Proof, entailment, modal and connective variants",⊭,U+22AD,NOT TRUE,18.0.0,extended,\nvDash,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+logic.U22AE,character,Logic,"Proof, entailment, modal and connective variants",⊮,U+22AE,DOES NOT FORCE,18.0.0,extended,\nVdash,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+logic.U22AF,character,Logic,"Proof, entailment, modal and connective variants",⊯,U+22AF,NEGATED DOUBLE VERTICAL BAR DOUBLE RIGHT TURNSTILE,18.0.0,extended,\nVDash,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U22B0,character,Relations,"Equality, order, similarity and relation variants",⊰,U+22B0,PRECEDES UNDER RELATION,18.0.0,standard,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+relations.U22B1,character,Relations,"Equality, order, similarity and relation variants",⊱,U+22B1,SUCCEEDS UNDER RELATION,18.0.0,standard,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+relations.U22B2,character,Relations,"Equality, order, similarity and relation variants",⊲,U+22B2,NORMAL SUBGROUP OF,18.0.0,standard,\vartriangleleft,\lhd,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U22B3,character,Relations,"Equality, order, similarity and relation variants",⊳,U+22B3,CONTAINS AS NORMAL SUBGROUP,18.0.0,standard,\vartriangleright,\rhd,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U22B4,character,Relations,"Equality, order, similarity and relation variants",⊴,U+22B4,NORMAL SUBGROUP OF OR EQUAL TO,18.0.0,standard,\unlhd,\trianglelefteq,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U22B5,character,Relations,"Equality, order, similarity and relation variants",⊵,U+22B5,CONTAINS AS NORMAL SUBGROUP OR EQUAL TO,18.0.0,standard,\unrhd,\trianglerighteq,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U22B6,character,Relations,"Equality, order, similarity and relation variants",⊶,U+22B6,ORIGINAL OF,18.0.0,extended,\origof,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U22B7,character,Relations,"Equality, order, similarity and relation variants",⊷,U+22B7,IMAGE OF,18.0.0,extended,\imageof,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U22B8,character,Relations,"Equality, order, similarity and relation variants",⊸,U+22B8,MULTIMAP,18.0.0,extended,\multimap,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+linear-algebra.U22B9,character,Linear algebra,Matrix and operator symbols,⊹,U+22B9,HERMITIAN CONJUGATE MATRIX,18.0.0,extended,,,,,yes,no,HERMITIAN CONJUGATE MATRIX.,UCD18
+linear-algebra.U22BA,character,Linear algebra,Matrix and operator symbols,⊺,U+22BA,INTERCALATE,18.0.0,extended,\intercal,,infix,,yes,no,INTERCALATE.,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+logic.U22BB,character,Logic,"Proof, entailment, modal and connective variants",⊻,U+22BB,XOR,18.0.0,extended,\veebar,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+logic.U22BC,character,Logic,"Proof, entailment, modal and connective variants",⊼,U+22BC,NAND,18.0.0,extended,\barwedge,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+logic.U22BD,character,Logic,"Proof, entailment, modal and connective variants",⊽,U+22BD,NOR,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+geometry.U22BE,character,Geometry,"Angles, parallel/perpendicular, shapes",⊾,U+22BE,RIGHT ANGLE WITH ARC,18.0.0,extended,,,prefix,,yes,no,,UCD18;MATHML_CORE_DICT
+geometry.U22BF,character,Geometry,"Angles, parallel/perpendicular, shapes",⊿,U+22BF,RIGHT TRIANGLE,18.0.0,standard,,,prefix,,yes,no,,UCD18;MATHML_CORE_DICT
+relations.U22C0,character,Relations,"Equality, order, similarity and relation variants",⋀,U+22C0,N-ARY LOGICAL AND,18.0.0,standard,\bigwedge,,prefix,symmetric largeop movablelimits,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U22C1,character,Relations,"Equality, order, similarity and relation variants",⋁,U+22C1,N-ARY LOGICAL OR,18.0.0,standard,\bigvee,,prefix,symmetric largeop movablelimits,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+set-theory.U22C2,character,Set theory,"Sets, membership, union/intersection",⋂,U+22C2,N-ARY INTERSECTION,18.0.0,standard,\bigcap,,prefix,symmetric largeop movablelimits,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+set-theory.U22C3,character,Set theory,"Sets, membership, union/intersection",⋃,U+22C3,N-ARY UNION,18.0.0,standard,\bigcup,,prefix,symmetric largeop movablelimits,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+operators.U22C4,character,Operators,"Arithmetic, products, circles and ellipses",⋄,U+22C4,DIAMOND OPERATOR,18.0.0,extended,\diamond,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+operators.U22C5,character,Operators,"Arithmetic, products, circles and ellipses",⋅,U+22C5,DOT OPERATOR,18.0.0,extended,\cdotp,\centerdot; \cdot,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+operators.U22C6,character,Operators,"Arithmetic, products, circles and ellipses",⋆,U+22C6,STAR OPERATOR,18.0.0,standard,\star,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+operators.U22C7,character,Operators,"Arithmetic, products, circles and ellipses",⋇,U+22C7,DIVISION TIMES,18.0.0,extended,\divideontimes,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+operators.U22C8,character,Operators,"Arithmetic, products, circles and ellipses",⋈,U+22C8,BOWTIE,18.0.0,extended,\bowtie,\Join,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+operators.U22C9,character,Operators,"Arithmetic, products, circles and ellipses",⋉,U+22C9,LEFT NORMAL FACTOR SEMIDIRECT PRODUCT,18.0.0,extended,\ltimes,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+operators.U22CA,character,Operators,"Arithmetic, products, circles and ellipses",⋊,U+22CA,RIGHT NORMAL FACTOR SEMIDIRECT PRODUCT,18.0.0,extended,\rtimes,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+operators.U22CB,character,Operators,"Arithmetic, products, circles and ellipses",⋋,U+22CB,LEFT SEMIDIRECT PRODUCT,18.0.0,extended,\leftthreetimes,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+operators.U22CC,character,Operators,"Arithmetic, products, circles and ellipses",⋌,U+22CC,RIGHT SEMIDIRECT PRODUCT,18.0.0,extended,\rightthreetimes,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U22CD,character,Relations,"Equality, order, similarity and relation variants",⋍,U+22CD,REVERSED TILDE EQUALS,18.0.0,extended,\backsimeq,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+logic.U22CE,character,Logic,"Proof, entailment, modal and connective variants",⋎,U+22CE,CURLY LOGICAL OR,18.0.0,extended,\curlyvee,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+logic.U22CF,character,Logic,"Proof, entailment, modal and connective variants",⋏,U+22CF,CURLY LOGICAL AND,18.0.0,extended,\curlywedge,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+set-theory.U22D0,character,Set theory,"Sets, membership, union/intersection",⋐,U+22D0,DOUBLE SUBSET,18.0.0,standard,\Subset,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+set-theory.U22D1,character,Set theory,"Sets, membership, union/intersection",⋑,U+22D1,DOUBLE SUPERSET,18.0.0,standard,\Supset,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+set-theory.U22D2,character,Set theory,"Sets, membership, union/intersection",⋒,U+22D2,DOUBLE INTERSECTION,18.0.0,extended,\Cap,\doublecap,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+set-theory.U22D3,character,Set theory,"Sets, membership, union/intersection",⋓,U+22D3,DOUBLE UNION,18.0.0,extended,\Cup,\doublecup,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U22D4,character,Relations,"Equality, order, similarity and relation variants",⋔,U+22D4,PITCHFORK,18.0.0,extended,\pitchfork,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U22D5,character,Relations,"Equality, order, similarity and relation variants",⋕,U+22D5,EQUAL AND PARALLEL TO,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+relations.U22D6,character,Relations,"Equality, order, similarity and relation variants",⋖,U+22D6,LESS-THAN WITH DOT,18.0.0,standard,\lessdot,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U22D7,character,Relations,"Equality, order, similarity and relation variants",⋗,U+22D7,GREATER-THAN WITH DOT,18.0.0,standard,\gtrdot,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U22D8,character,Relations,"Equality, order, similarity and relation variants",⋘,U+22D8,VERY MUCH LESS-THAN,18.0.0,standard,\lll,\llless,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U22D9,character,Relations,"Equality, order, similarity and relation variants",⋙,U+22D9,VERY MUCH GREATER-THAN,18.0.0,standard,\ggg,\gggtr,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U22DA,character,Relations,"Equality, order, similarity and relation variants",⋚,U+22DA,LESS-THAN EQUAL TO OR GREATER-THAN,18.0.0,standard,\lesseqgtr,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U22DB,character,Relations,"Equality, order, similarity and relation variants",⋛,U+22DB,GREATER-THAN EQUAL TO OR LESS-THAN,18.0.0,standard,\gtreqless,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U22DC,character,Relations,"Equality, order, similarity and relation variants",⋜,U+22DC,EQUAL TO OR LESS-THAN,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+relations.U22DD,character,Relations,"Equality, order, similarity and relation variants",⋝,U+22DD,EQUAL TO OR GREATER-THAN,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+relations.U22DE,character,Relations,"Equality, order, similarity and relation variants",⋞,U+22DE,EQUAL TO OR PRECEDES,18.0.0,extended,\curlyeqprec,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U22DF,character,Relations,"Equality, order, similarity and relation variants",⋟,U+22DF,EQUAL TO OR SUCCEEDS,18.0.0,extended,\curlyeqsucc,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U22E0,character,Relations,"Equality, order, similarity and relation variants",⋠,U+22E0,DOES NOT PRECEDE OR EQUAL,18.0.0,extended,\npreceq,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U22E1,character,Relations,"Equality, order, similarity and relation variants",⋡,U+22E1,DOES NOT SUCCEED OR EQUAL,18.0.0,extended,\nsucceq,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U22E2,character,Relations,"Equality, order, similarity and relation variants",⋢,U+22E2,NOT SQUARE IMAGE OF OR EQUAL TO,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+relations.U22E3,character,Relations,"Equality, order, similarity and relation variants",⋣,U+22E3,NOT SQUARE ORIGINAL OF OR EQUAL TO,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+relations.U22E4,character,Relations,"Equality, order, similarity and relation variants",⋤,U+22E4,SQUARE IMAGE OF OR NOT EQUAL TO,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+relations.U22E5,character,Relations,"Equality, order, similarity and relation variants",⋥,U+22E5,SQUARE ORIGINAL OF OR NOT EQUAL TO,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+relations.U22E6,character,Relations,"Equality, order, similarity and relation variants",⋦,U+22E6,LESS-THAN BUT NOT EQUIVALENT TO,18.0.0,extended,\lnsim,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U22E7,character,Relations,"Equality, order, similarity and relation variants",⋧,U+22E7,GREATER-THAN BUT NOT EQUIVALENT TO,18.0.0,extended,\gnsim,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U22E8,character,Relations,"Equality, order, similarity and relation variants",⋨,U+22E8,PRECEDES BUT NOT EQUIVALENT TO,18.0.0,extended,\precnsim,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U22E9,character,Relations,"Equality, order, similarity and relation variants",⋩,U+22E9,SUCCEEDS BUT NOT EQUIVALENT TO,18.0.0,extended,\succnsim,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U22EA,character,Relations,"Equality, order, similarity and relation variants",⋪,U+22EA,NOT NORMAL SUBGROUP OF,18.0.0,extended,\ntriangleleft,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U22EB,character,Relations,"Equality, order, similarity and relation variants",⋫,U+22EB,DOES NOT CONTAIN AS NORMAL SUBGROUP,18.0.0,extended,\ntriangleright,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U22EC,character,Relations,"Equality, order, similarity and relation variants",⋬,U+22EC,NOT NORMAL SUBGROUP OF OR EQUAL TO,18.0.0,extended,\ntrianglelefteq,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U22ED,character,Relations,"Equality, order, similarity and relation variants",⋭,U+22ED,DOES NOT CONTAIN AS NORMAL SUBGROUP OR EQUAL,18.0.0,extended,\ntrianglerighteq,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+operators.U22EE,character,Operators,"Arithmetic, products, circles and ellipses",⋮,U+22EE,VERTICAL ELLIPSIS,18.0.0,standard,\vdots,\varvdots,,,yes,no,,UCD18;KATEX_SYMBOLS
+operators.U22EF,character,Operators,"Arithmetic, products, circles and ellipses",⋯,U+22EF,MIDLINE HORIZONTAL ELLIPSIS,18.0.0,standard,\cdots,\@cdots,,,yes,no,,UCD18;KATEX_SYMBOLS
+operators.U22F0,character,Operators,"Arithmetic, products, circles and ellipses",⋰,U+22F0,UP RIGHT DIAGONAL ELLIPSIS,18.0.0,extended,,,,,yes,no,,UCD18
+operators.U22F1,character,Operators,"Arithmetic, products, circles and ellipses",⋱,U+22F1,DOWN RIGHT DIAGONAL ELLIPSIS,18.0.0,extended,\ddots,,,,yes,no,,UCD18;KATEX_SYMBOLS
+set-theory.U22F2,character,Set theory,"Sets, membership, union/intersection",⋲,U+22F2,ELEMENT OF WITH LONG HORIZONTAL STROKE,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+set-theory.U22F3,character,Set theory,"Sets, membership, union/intersection",⋳,U+22F3,ELEMENT OF WITH VERTICAL BAR AT END OF HORIZONTAL STROKE,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+set-theory.U22F4,character,Set theory,"Sets, membership, union/intersection",⋴,U+22F4,SMALL ELEMENT OF WITH VERTICAL BAR AT END OF HORIZONTAL STROKE,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+set-theory.U22F5,character,Set theory,"Sets, membership, union/intersection",⋵,U+22F5,ELEMENT OF WITH DOT ABOVE,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+set-theory.U22F6,character,Set theory,"Sets, membership, union/intersection",⋶,U+22F6,ELEMENT OF WITH OVERBAR,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+set-theory.U22F7,character,Set theory,"Sets, membership, union/intersection",⋷,U+22F7,SMALL ELEMENT OF WITH OVERBAR,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+set-theory.U22F8,character,Set theory,"Sets, membership, union/intersection",⋸,U+22F8,ELEMENT OF WITH UNDERBAR,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+set-theory.U22F9,character,Set theory,"Sets, membership, union/intersection",⋹,U+22F9,ELEMENT OF WITH TWO HORIZONTAL STROKES,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+set-theory.U22FA,character,Set theory,"Sets, membership, union/intersection",⋺,U+22FA,CONTAINS WITH LONG HORIZONTAL STROKE,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+set-theory.U22FB,character,Set theory,"Sets, membership, union/intersection",⋻,U+22FB,CONTAINS WITH VERTICAL BAR AT END OF HORIZONTAL STROKE,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+set-theory.U22FC,character,Set theory,"Sets, membership, union/intersection",⋼,U+22FC,SMALL CONTAINS WITH VERTICAL BAR AT END OF HORIZONTAL STROKE,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+set-theory.U22FD,character,Set theory,"Sets, membership, union/intersection",⋽,U+22FD,CONTAINS WITH OVERBAR,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+set-theory.U22FE,character,Set theory,"Sets, membership, union/intersection",⋾,U+22FE,SMALL CONTAINS WITH OVERBAR,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+set-theory.U22FF,character,Set theory,"Sets, membership, union/intersection",⋿,U+22FF,Z NOTATION BAG MEMBERSHIP,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+operators.U002B,character,Operators,ASCII arithmetic fallback,+,U+002B,PLUS SIGN,18.0.0,mvp,+,,infix prefix,,yes,yes,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+operators.U002D,character,Operators,"ASCII hyphen-minus (fallback, not the typographic minus)",-,U+002D,HYPHEN-MINUS,18.0.0,mvp,-,,infix prefix,,yes,yes,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+operators.U002A,character,Operators,ASCII asterisk (fallback),*,U+002A,ASTERISK,18.0.0,mvp,*,,infix,,yes,yes,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+fractions.U002F,character,Fractions,ASCII solidus (linear fraction),/,U+002F,SOLIDUS,18.0.0,mvp,/,,infix,,yes,yes,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+operators.U005E,character,Operators,ASCII caret (linear exponentiation),^,U+005E,CIRCUMFLEX ACCENT,18.0.0,mvp,,\hat,infix postfix,stretchy,yes,yes,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+superscripts-subscripts.U005F,character,Superscripts & subscripts,ASCII underscore (linear subscript fallback),_,U+005F,LOW LINE,18.0.0,mvp,,\_,postfix infix,stretchy,yes,yes,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U003D,character,Relations,ASCII equals sign (fallback),=,U+003D,EQUALS SIGN,18.0.0,mvp,=,,infix,,yes,yes,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U003C,character,Relations,ASCII less-than sign (fallback),<,U+003C,LESS-THAN SIGN,18.0.0,mvp,<,\lt,infix,,yes,yes,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U003E,character,Relations,ASCII greater-than sign (fallback),>,U+003E,GREATER-THAN SIGN,18.0.0,mvp,>,\gt,infix,,yes,yes,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+operators.U00B1,character,Operators,Arithmetic,±,U+00B1,PLUS-MINUS SIGN,18.0.0,mvp,\pm,,infix prefix,,yes,yes,Plus-or-minus sign.,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+operators.U00B7,character,Operators,Multiplication / unit dot,·,U+00B7,MIDDLE DOT,18.0.0,mvp,\cdot,,infix,,yes,yes,MIDDLE DOT; commonly used between unit symbols.,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+operators.U00D7,character,Operators,Arithmetic,×,U+00D7,MULTIPLICATION SIGN,18.0.0,mvp,\times,,infix,,yes,yes,"Multiplication sign, not the letter x.",UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+operators.U00F7,character,Operators,Arithmetic,÷,U+00F7,DIVISION SIGN,18.0.0,mvp,\div,,infix,,yes,yes,Division sign / obelus.,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+fractions.U2044,character,Fractions,Fraction slash,⁄,U+2044,FRACTION SLASH,18.0.0,mvp,,,infix,,yes,yes,FRACTION SLASH for typographic fractions.,UCD18;MATHML_CORE_DICT
+summations-products.U2140,character,Summations & products,Letterlike n-ary summation,⅀,U+2140,DOUBLE-STRUCK N-ARY SUMMATION,18.0.0,extended,,,,,yes,yes,"Double-struck n-ary summation, not ordinary ∑.",UCD18
+integrals.U2320,character,Integrals,Integral pieces,⌠,U+2320,TOP HALF INTEGRAL,18.0.0,extended,,,,,yes,no,"Top half integral; layout piece, not recommended as a typed operator.",UCD18
+integrals.U2321,character,Integrals,Integral pieces,⌡,U+2321,BOTTOM HALF INTEGRAL,18.0.0,extended,,,,,yes,no,"Bottom half integral; layout piece, not recommended as a typed operator.",UCD18
+operators.U0028,character,Operators,Delimiters — Parentheses,(,U+0028,LEFT PARENTHESIS,18.0.0,mvp,(,\lparen,prefix,stretchy symmetric fence,yes,yes,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+operators.U0029,character,Operators,Delimiters — Parentheses,),U+0029,RIGHT PARENTHESIS,18.0.0,mvp,),\rparen,postfix,stretchy symmetric fence,yes,yes,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+operators.U005B,character,Operators,Delimiters — Square brackets,[,U+005B,LEFT SQUARE BRACKET,18.0.0,mvp,[,\lbrack,prefix,stretchy symmetric fence,yes,yes,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+operators.U005D,character,Operators,Delimiters — Square brackets,],U+005D,RIGHT SQUARE BRACKET,18.0.0,mvp,],\rbrack,postfix,stretchy symmetric fence,yes,yes,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+operators.U007B,character,Operators,Delimiters — Braces,{,U+007B,LEFT CURLY BRACKET,18.0.0,mvp,,\{; \lbrace,prefix,stretchy symmetric fence,yes,yes,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+operators.U007D,character,Operators,Delimiters — Braces,},U+007D,RIGHT CURLY BRACKET,18.0.0,mvp,,\}; \rbrace,postfix,stretchy symmetric fence,yes,yes,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+operators.U007C,character,Operators,Delimiters — Vertical bar,|,U+007C,VERTICAL LINE,18.0.0,mvp,|,,infix prefix postfix,fence stretchy symmetric fence,yes,yes,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+linear-algebra.U2016,character,Linear algebra,Norms / double bar,‖,U+2016,DOUBLE VERTICAL LINE,18.0.0,mvp,,,prefix postfix,stretchy symmetric fence,yes,yes,DOUBLE VERTICAL LINE; norm or parallel bars.,UCD18;MATHML_CORE_DICT
+linear-algebra.U27E8,character,Linear algebra,Angle brackets (inner product),⟨,U+27E8,MATHEMATICAL LEFT ANGLE BRACKET,18.0.0,mvp,\langle,,prefix,stretchy symmetric fence,yes,no,Mathematical left angle bracket.,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+linear-algebra.U27E9,character,Linear algebra,Angle brackets (inner product),⟩,U+27E9,MATHEMATICAL RIGHT ANGLE BRACKET,18.0.0,mvp,\rangle,,postfix,stretchy symmetric fence,yes,no,Mathematical right angle bracket.,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+operators.U27E6,character,Operators,Delimiters — White square brackets,⟦,U+27E6,MATHEMATICAL LEFT WHITE SQUARE BRACKET,18.0.0,extended,\llbracket,,prefix,stretchy symmetric fence,yes,no,Mathematical left white square bracket.,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+operators.U27E7,character,Operators,Delimiters — White square brackets,⟧,U+27E7,MATHEMATICAL RIGHT WHITE SQUARE BRACKET,18.0.0,extended,\rrbracket,,postfix,stretchy symmetric fence,yes,no,Mathematical right white square bracket.,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+operators.U27EA,character,Operators,Delimiters — Double angle brackets,⟪,U+27EA,MATHEMATICAL LEFT DOUBLE ANGLE BRACKET,18.0.0,extended,,,prefix,stretchy symmetric fence,yes,no,,UCD18;MATHML_CORE_DICT
+operators.U27EB,character,Operators,Delimiters — Double angle brackets,⟫,U+27EB,MATHEMATICAL RIGHT DOUBLE ANGLE BRACKET,18.0.0,extended,,,postfix,stretchy symmetric fence,yes,no,,UCD18;MATHML_CORE_DICT
+operators.U2308,character,Operators,Delimiters — Ceiling,⌈,U+2308,LEFT CEILING,18.0.0,standard,\lceil,,prefix,stretchy symmetric fence,yes,no,LEFT CEILING.,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+operators.U2309,character,Operators,Delimiters — Ceiling,⌉,U+2309,RIGHT CEILING,18.0.0,standard,\rceil,,postfix,stretchy symmetric fence,yes,no,RIGHT CEILING.,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+operators.U230A,character,Operators,Delimiters — Floor,⌊,U+230A,LEFT FLOOR,18.0.0,standard,\lfloor,,prefix,stretchy symmetric fence,yes,no,LEFT FLOOR.,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+operators.U230B,character,Operators,Delimiters — Floor,⌋,U+230B,RIGHT FLOOR,18.0.0,standard,\rfloor,,postfix,stretchy symmetric fence,yes,no,RIGHT FLOOR.,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+geometry.U27C2,character,Geometry,Perpendicular variant,⟂,U+27C2,PERPENDICULAR,18.0.0,standard,\perp,,infix,,yes,no,PERPENDICULAR; distinct from ⊥ U+22A5.,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+calculus.U2032,character,Calculus,Primes / derivatives,′,U+2032,PRIME,18.0.0,mvp,\prime,,postfix,,yes,yes,PRIME; also angular minute.,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+calculus.U2033,character,Calculus,Primes / derivatives,″,U+2033,DOUBLE PRIME,18.0.0,standard,,,postfix,,yes,yes,DOUBLE PRIME; also angular second.,UCD18;MATHML_CORE_DICT
+calculus.U2034,character,Calculus,Primes / derivatives,‴,U+2034,TRIPLE PRIME,18.0.0,standard,,,postfix,,yes,yes,TRIPLE PRIME.,UCD18;MATHML_CORE_DICT
+calculus.U2035,character,Calculus,Primes / derivatives,‵,U+2035,REVERSED PRIME,18.0.0,extended,\backprime,,postfix,,yes,yes,REVERSED PRIME.,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+calculus.U2036,character,Calculus,Primes / derivatives,‶,U+2036,REVERSED DOUBLE PRIME,18.0.0,extended,,,postfix,,yes,yes,REVERSED DOUBLE PRIME.,UCD18;MATHML_CORE_DICT
+calculus.U2037,character,Calculus,Primes / derivatives,‷,U+2037,REVERSED TRIPLE PRIME,18.0.0,extended,,,postfix,,yes,yes,REVERSED TRIPLE PRIME.,UCD18;MATHML_CORE_DICT
+calculus.U2057,character,Calculus,Primes / derivatives,⁗,U+2057,QUADRUPLE PRIME,18.0.0,extended,,,postfix,,yes,yes,QUADRUPLE PRIME.,UCD18;MATHML_CORE_DICT
+physics-constants.U210E,character,Physics — constants,Named constants in letterlike block,ℎ,U+210E,PLANCK CONSTANT,18.0.0,standard,,,,,yes,yes,PLANCK CONSTANT glyph; usually plain italic h is enough.,UCD18
+physics-constants.U210F,character,Physics — constants,Named constants in letterlike block,ℏ,U+210F,PLANCK CONSTANT OVER TWO PI,18.0.0,mvp,\hbar,\hslash,,,yes,yes,"PLANCK CONSTANT OVER TWO PI (reduced Planck constant, h-bar).",UCD18;KATEX_SYMBOLS
+calculus.U2113,character,Calculus,Letterlike symbols used in analysis,ℓ,U+2113,SCRIPT SMALL L,18.0.0,mvp,\ell,,,,yes,yes,SCRIPT SMALL L; often a length or Lagrangian density symbol.,UCD18;KATEX_SYMBOLS
+calculus.U2118,character,Calculus,Letterlike symbols used in analysis,℘,U+2118,SCRIPT CAPITAL P,18.0.0,extended,\wp,,,,yes,yes,SCRIPT CAPITAL P; Weierstrass elliptic function / power-set usage.,UCD18;KATEX_SYMBOLS
+calculus.U212F,character,Calculus,Letterlike symbols used in analysis,ℯ,U+212F,SCRIPT SMALL E,18.0.0,extended,,,,,yes,yes,SCRIPT SMALL E; sometimes Euler's number.,UCD18
+physics-constants.U2107,character,Physics — constants,Named constants in letterlike block,ℇ,U+2107,EULER CONSTANT,18.0.0,extended,,,,,yes,yes,EULER CONSTANT glyph; not a replacement for ordinary e.,UCD18
+set-theory.U2135,character,Set theory,Transfinite / cardinal symbols,ℵ,U+2135,ALEF SYMBOL,18.0.0,standard,\aleph,,,,yes,yes,ALEF SYMBOL.,UCD18;KATEX_SYMBOLS
+set-theory.U2136,character,Set theory,Transfinite / cardinal symbols,ℶ,U+2136,BET SYMBOL,18.0.0,extended,\beth,,,,yes,yes,BET SYMBOL.,UCD18;KATEX_SYMBOLS
+set-theory.U2137,character,Set theory,Transfinite / cardinal symbols,ℷ,U+2137,GIMEL SYMBOL,18.0.0,extended,\gimel,,,,yes,yes,GIMEL SYMBOL.,UCD18;KATEX_SYMBOLS
+set-theory.U2138,character,Set theory,Transfinite / cardinal symbols,ℸ,U+2138,DALET SYMBOL,18.0.0,extended,\daleth,,,,yes,yes,DALET SYMBOL.,UCD18;KATEX_SYMBOLS
+set-theory.U2102,character,Set theory,Number sets (blackboard bold),ℂ,U+2102,DOUBLE-STRUCK CAPITAL C,18.0.0,mvp,\mathbb{C},,,,yes,yes,DOUBLE-STRUCK CAPITAL C.,UCD18;KATEX_SYMBOLS
+set-theory.U210D,character,Set theory,Number sets (blackboard bold),ℍ,U+210D,DOUBLE-STRUCK CAPITAL H,18.0.0,standard,\mathbb{H},,,,yes,yes,DOUBLE-STRUCK CAPITAL H.,UCD18;KATEX_SYMBOLS
+set-theory.U2115,character,Set theory,Number sets (blackboard bold),ℕ,U+2115,DOUBLE-STRUCK CAPITAL N,18.0.0,mvp,\mathbb{N},,,,yes,yes,DOUBLE-STRUCK CAPITAL N.,UCD18;KATEX_SYMBOLS
+set-theory.U2119,character,Set theory,Number sets (blackboard bold),ℙ,U+2119,DOUBLE-STRUCK CAPITAL P,18.0.0,standard,\mathbb{P},,,,yes,yes,DOUBLE-STRUCK CAPITAL P.,UCD18;KATEX_SYMBOLS
+set-theory.U211A,character,Set theory,Number sets (blackboard bold),ℚ,U+211A,DOUBLE-STRUCK CAPITAL Q,18.0.0,mvp,\mathbb{Q},,,,yes,yes,DOUBLE-STRUCK CAPITAL Q.,UCD18;KATEX_SYMBOLS
+set-theory.U211D,character,Set theory,Number sets (blackboard bold),ℝ,U+211D,DOUBLE-STRUCK CAPITAL R,18.0.0,mvp,\mathbb{R},,,,yes,yes,DOUBLE-STRUCK CAPITAL R.,UCD18;KATEX_SYMBOLS
+set-theory.U2124,character,Set theory,Number sets (blackboard bold),ℤ,U+2124,DOUBLE-STRUCK CAPITAL Z,18.0.0,mvp,\mathbb{Z},,,,yes,yes,DOUBLE-STRUCK CAPITAL Z.,UCD18;KATEX_SYMBOLS
+linear-algebra.U2111,character,Linear algebra,Re / Im operator glyphs,ℑ,U+2111,BLACK-LETTER CAPITAL I,18.0.0,standard,\Im,,,,yes,yes,BLACK-LETTER CAPITAL I; real/imaginary-part usage. BLACK-LETTER CAPITAL I.,UCD18;KATEX_SYMBOLS
+linear-algebra.U211C,character,Linear algebra,Re / Im operator glyphs,ℜ,U+211C,BLACK-LETTER CAPITAL R,18.0.0,standard,\Re,,,,yes,yes,BLACK-LETTER CAPITAL R. BLACK-LETTER CAPITAL R.,UCD18;KATEX_SYMBOLS
+relations.U2190,character,Relations,Arrows — Basic and variant arrows,←,U+2190,LEFTWARDS ARROW,18.0.0,mvp,\leftarrow,\gets,infix,stretchy,yes,no,"Arrow category; used for mappings, limits, implications and logic.",UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U2191,character,Relations,Arrows — Basic and variant arrows,↑,U+2191,UPWARDS ARROW,18.0.0,mvp,\uparrow,,infix,stretchy,yes,no,"Arrow category; used for mappings, limits, implications and logic.",UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U2192,character,Relations,Arrows — Basic and variant arrows,→,U+2192,RIGHTWARDS ARROW,18.0.0,mvp,\to,\rightarrow,infix,stretchy,yes,no,"Arrow category; used for mappings, limits, implications and logic.",UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U2193,character,Relations,Arrows — Basic and variant arrows,↓,U+2193,DOWNWARDS ARROW,18.0.0,mvp,\downarrow,,infix,stretchy,yes,no,"Arrow category; used for mappings, limits, implications and logic.",UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U2194,character,Relations,Arrows — Basic and variant arrows,↔,U+2194,LEFT RIGHT ARROW,18.0.0,mvp,\leftrightarrow,,infix,stretchy,yes,no,"Arrow category; used for mappings, limits, implications and logic.",UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U219A,character,Relations,Arrows — Basic and variant arrows,↚,U+219A,LEFTWARDS ARROW WITH STROKE,18.0.0,standard,\nleftarrow,,infix,stretchy,yes,no,"Arrow category; used for mappings, limits, implications and logic.",UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U219B,character,Relations,Arrows — Basic and variant arrows,↛,U+219B,RIGHTWARDS ARROW WITH STROKE,18.0.0,standard,\nrightarrow,,infix,stretchy,yes,no,"Arrow category; used for mappings, limits, implications and logic.",UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U21A0,character,Relations,Arrows — Basic and variant arrows,↠,U+21A0,RIGHTWARDS TWO HEADED ARROW,18.0.0,extended,\twoheadrightarrow,,infix,stretchy,yes,no,"Arrow category; used for mappings, limits, implications and logic.",UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U21A3,character,Relations,Arrows — Basic and variant arrows,↣,U+21A3,RIGHTWARDS ARROW WITH TAIL,18.0.0,extended,\rightarrowtail,,infix,stretchy,yes,no,"Arrow category; used for mappings, limits, implications and logic.",UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U21A6,character,Relations,Arrows — Basic and variant arrows,↦,U+21A6,RIGHTWARDS ARROW FROM BAR,18.0.0,mvp,\mapsto,,infix,stretchy,yes,no,"Arrow category; used for mappings, limits, implications and logic.",UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U21AE,character,Relations,Arrows — Basic and variant arrows,↮,U+21AE,LEFT RIGHT ARROW WITH STROKE,18.0.0,extended,\nleftrightarrow,,infix,stretchy,yes,no,"Arrow category; used for mappings, limits, implications and logic.",UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U21CE,character,Relations,Arrows — Basic and variant arrows,⇎,U+21CE,LEFT RIGHT DOUBLE ARROW WITH STROKE,18.0.0,standard,\nLeftrightarrow,,infix,stretchy,yes,no,"Arrow category; used for mappings, limits, implications and logic.",UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U21CF,character,Relations,Arrows — Basic and variant arrows,⇏,U+21CF,RIGHTWARDS DOUBLE ARROW WITH STROKE,18.0.0,standard,\nRightarrow,,infix,stretchy,yes,no,"Arrow category; used for mappings, limits, implications and logic.",UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U21D2,character,Relations,Arrows — Basic and variant arrows,⇒,U+21D2,RIGHTWARDS DOUBLE ARROW,18.0.0,mvp,\Rightarrow,,infix,stretchy,yes,no,"Arrow category; used for mappings, limits, implications and logic.",UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U21D4,character,Relations,Arrows — Basic and variant arrows,⇔,U+21D4,LEFT RIGHT DOUBLE ARROW,18.0.0,mvp,\Leftrightarrow,,infix,stretchy,yes,no,"Arrow category; used for mappings, limits, implications and logic.",UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U21F4,character,Relations,Arrows — Basic and variant arrows,⇴,U+21F4,RIGHT ARROW WITH SMALL CIRCLE,18.0.0,extended,,,infix,stretchy,yes,no,"Arrow category; used for mappings, limits, implications and logic.",UCD18;MATHML_CORE_DICT
+relations.U21F5,character,Relations,Arrows — Basic and variant arrows,⇵,U+21F5,DOWNWARDS ARROW LEFTWARDS OF UPWARDS ARROW,18.0.0,extended,,,infix,stretchy,yes,no,"Arrow category; used for mappings, limits, implications and logic.",UCD18;MATHML_CORE_DICT
+relations.U21F6,character,Relations,Arrows — Basic and variant arrows,⇶,U+21F6,THREE RIGHTWARDS ARROWS,18.0.0,extended,,,infix,stretchy,yes,no,"Arrow category; used for mappings, limits, implications and logic.",UCD18;MATHML_CORE_DICT
+relations.U21F7,character,Relations,Arrows — Basic and variant arrows,⇷,U+21F7,LEFTWARDS ARROW WITH VERTICAL STROKE,18.0.0,extended,,,infix,stretchy,yes,no,"Arrow category; used for mappings, limits, implications and logic.",UCD18;MATHML_CORE_DICT
+relations.U21F8,character,Relations,Arrows — Basic and variant arrows,⇸,U+21F8,RIGHTWARDS ARROW WITH VERTICAL STROKE,18.0.0,extended,,,infix,stretchy,yes,no,"Arrow category; used for mappings, limits, implications and logic.",UCD18;MATHML_CORE_DICT
+relations.U21F9,character,Relations,Arrows — Basic and variant arrows,⇹,U+21F9,LEFT RIGHT ARROW WITH VERTICAL STROKE,18.0.0,extended,,,infix,stretchy,yes,no,"Arrow category; used for mappings, limits, implications and logic.",UCD18;MATHML_CORE_DICT
+relations.U21FA,character,Relations,Arrows — Basic and variant arrows,⇺,U+21FA,LEFTWARDS ARROW WITH DOUBLE VERTICAL STROKE,18.0.0,extended,,,infix,stretchy,yes,no,"Arrow category; used for mappings, limits, implications and logic.",UCD18;MATHML_CORE_DICT
+relations.U21FB,character,Relations,Arrows — Basic and variant arrows,⇻,U+21FB,RIGHTWARDS ARROW WITH DOUBLE VERTICAL STROKE,18.0.0,extended,,,infix,stretchy,yes,no,"Arrow category; used for mappings, limits, implications and logic.",UCD18;MATHML_CORE_DICT
+relations.U21FC,character,Relations,Arrows — Basic and variant arrows,⇼,U+21FC,LEFT RIGHT ARROW WITH DOUBLE VERTICAL STROKE,18.0.0,extended,,,infix,stretchy,yes,no,"Arrow category; used for mappings, limits, implications and logic.",UCD18;MATHML_CORE_DICT
+relations.U21FD,character,Relations,Arrows — Basic and variant arrows,⇽,U+21FD,LEFTWARDS OPEN-HEADED ARROW,18.0.0,extended,,,infix,stretchy,yes,no,"Arrow category; used for mappings, limits, implications and logic.",UCD18;MATHML_CORE_DICT
+relations.U21FE,character,Relations,Arrows — Basic and variant arrows,⇾,U+21FE,RIGHTWARDS OPEN-HEADED ARROW,18.0.0,extended,,,infix,stretchy,yes,no,"Arrow category; used for mappings, limits, implications and logic.",UCD18;MATHML_CORE_DICT
+relations.U21FF,character,Relations,Arrows — Basic and variant arrows,⇿,U+21FF,LEFT RIGHT OPEN-HEADED ARROW,18.0.0,extended,,,infix,stretchy,yes,no,"Arrow category; used for mappings, limits, implications and logic.",UCD18;MATHML_CORE_DICT
+relations.U27F0,character,Relations,Arrows — Long arrows,⟰,U+27F0,UPWARDS QUADRUPLE ARROW,18.0.0,standard,,,infix,stretchy,yes,no,"Arrow category; used for mappings, limits, implications and logic.",UCD18;MATHML_CORE_DICT
+relations.U27F1,character,Relations,Arrows — Long arrows,⟱,U+27F1,DOWNWARDS QUADRUPLE ARROW,18.0.0,standard,,,infix,stretchy,yes,no,"Arrow category; used for mappings, limits, implications and logic.",UCD18;MATHML_CORE_DICT
+relations.U27F2,character,Relations,Arrows — Long arrows,⟲,U+27F2,ANTICLOCKWISE GAPPED CIRCLE ARROW,18.0.0,standard,,,infix,,yes,no,"Arrow category; used for mappings, limits, implications and logic.",UCD18;MATHML_CORE_DICT
+relations.U27F3,character,Relations,Arrows — Long arrows,⟳,U+27F3,CLOCKWISE GAPPED CIRCLE ARROW,18.0.0,standard,,,infix,,yes,no,"Arrow category; used for mappings, limits, implications and logic.",UCD18;MATHML_CORE_DICT
+relations.U27F4,character,Relations,Arrows — Long arrows,⟴,U+27F4,RIGHT ARROW WITH CIRCLED PLUS,18.0.0,extended,,,infix,stretchy,yes,no,"Arrow category; used for mappings, limits, implications and logic.",UCD18;MATHML_CORE_DICT
+relations.U27F5,character,Relations,Arrows — Long arrows,⟵,U+27F5,LONG LEFTWARDS ARROW,18.0.0,standard,\longleftarrow,,infix,stretchy,yes,no,"Arrow category; used for mappings, limits, implications and logic.",UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U27F6,character,Relations,Arrows — Long arrows,⟶,U+27F6,LONG RIGHTWARDS ARROW,18.0.0,standard,\longrightarrow,,infix,stretchy,yes,no,"Arrow category; used for mappings, limits, implications and logic.",UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U27F7,character,Relations,Arrows — Long arrows,⟷,U+27F7,LONG LEFT RIGHT ARROW,18.0.0,standard,\longleftrightarrow,,infix,stretchy,yes,no,"Arrow category; used for mappings, limits, implications and logic.",UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U27F8,character,Relations,Arrows — Long arrows,⟸,U+27F8,LONG LEFTWARDS DOUBLE ARROW,18.0.0,standard,\Longleftarrow,,infix,stretchy,yes,no,"Arrow category; used for mappings, limits, implications and logic.",UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U27F9,character,Relations,Arrows — Long arrows,⟹,U+27F9,LONG RIGHTWARDS DOUBLE ARROW,18.0.0,standard,\Longrightarrow,,infix,stretchy,yes,no,"Arrow category; used for mappings, limits, implications and logic.",UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U27FA,character,Relations,Arrows — Long arrows,⟺,U+27FA,LONG LEFT RIGHT DOUBLE ARROW,18.0.0,standard,\Longleftrightarrow,,infix,stretchy,yes,no,"Arrow category; used for mappings, limits, implications and logic.",UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U27FB,character,Relations,Arrows — Long arrows,⟻,U+27FB,LONG LEFTWARDS ARROW FROM BAR,18.0.0,extended,,,infix,stretchy,yes,no,"Arrow category; used for mappings, limits, implications and logic.",UCD18;MATHML_CORE_DICT
+relations.U27FC,character,Relations,Arrows — Long arrows,⟼,U+27FC,LONG RIGHTWARDS ARROW FROM BAR,18.0.0,standard,\longmapsto,,infix,stretchy,yes,no,"Arrow category; used for mappings, limits, implications and logic.",UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U27FD,character,Relations,Arrows — Long arrows,⟽,U+27FD,LONG LEFTWARDS DOUBLE ARROW FROM BAR,18.0.0,extended,,,infix,stretchy,yes,no,"Arrow category; used for mappings, limits, implications and logic.",UCD18;MATHML_CORE_DICT
+relations.U27FE,character,Relations,Arrows — Long arrows,⟾,U+27FE,LONG RIGHTWARDS DOUBLE ARROW FROM BAR,18.0.0,extended,,,infix,stretchy,yes,no,"Arrow category; used for mappings, limits, implications and logic.",UCD18;MATHML_CORE_DICT
+relations.U27FF,character,Relations,Arrows — Long arrows,⟿,U+27FF,LONG RIGHTWARDS SQUIGGLE ARROW,18.0.0,extended,,,infix,stretchy,yes,no,"Arrow category; used for mappings, limits, implications and logic.",UCD18;MATHML_CORE_DICT
+relations.U2195,character,Relations,Arrows — Basic and variant arrows,↕,U+2195,UP DOWN ARROW,18.0.0,mvp,\updownarrow,,infix,stretchy,yes,no,UP DOWN ARROW; used for vertical mappings and swings.,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U21BA,character,Relations,Arrows — Rotation arrows,↺,U+21BA,ANTICLOCKWISE OPEN CIRCLE ARROW,18.0.0,mvp,\circlearrowleft,,infix,,yes,no,Rotation / orientation arrow; General Category So.,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U21BB,character,Relations,Arrows — Rotation arrows,↻,U+21BB,CLOCKWISE OPEN CIRCLE ARROW,18.0.0,mvp,\circlearrowright,,infix,,yes,no,Rotation / orientation arrow; General Category So.,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+geometry.U00B0,character,Geometry,Angle / degree,°,U+00B0,DEGREE SIGN,18.0.0,mvp,\degree,,postfix,,yes,yes,DEGREE SIGN.,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+geometry.U2300,character,Geometry,Circle measures,⌀,U+2300,DIAMETER SIGN,18.0.0,standard,,,,,yes,no,DIAMETER SIGN.,UCD18
+geometry.U2312,character,Geometry,Circle measures,⌒,U+2312,ARC,18.0.0,standard,,,,,yes,no,ARC.,UCD18
+geometry.U2313,character,Geometry,Circle measures,⌓,U+2313,SEGMENT,18.0.0,extended,,,,,yes,no,SEGMENT.,UCD18
+geometry.U2314,character,Geometry,Circle measures,⌔,U+2314,SECTOR,18.0.0,extended,,,,,no,no,SECTOR.,UCD18
+geometry.U25B3,character,Geometry,Triangles and quadrilaterals,△,U+25B3,WHITE UP-POINTING TRIANGLE,18.0.0,mvp,\triangle,\vartriangle; \bigtriangleup,,,yes,no,WHITE UP-POINTING TRIANGLE; triangle notation.,UCD18;KATEX_SYMBOLS
+geometry.U25A1,character,Geometry,Triangles and quadrilaterals,□,U+25A1,WHITE SQUARE,18.0.0,standard,\square,\Box,,,yes,no,WHITE SQUARE; quadrilateral/square notation. WHITE SQUARE; box/modal necessity in logic.,UCD18;KATEX_SYMBOLS
+geometry.U25AD,character,Geometry,Triangles and quadrilaterals,▭,U+25AD,WHITE RECTANGLE,18.0.0,extended,,,,,yes,no,WHITE RECTANGLE.,UCD18
+geometry.U25B1,character,Geometry,Triangles and quadrilaterals,▱,U+25B1,WHITE PARALLELOGRAM,18.0.0,extended,,,,,yes,no,WHITE PARALLELOGRAM.,UCD18
+geometry.U25C7,character,Geometry,Triangles and quadrilaterals,◇,U+25C7,WHITE DIAMOND,18.0.0,standard,,,,,yes,no,WHITE DIAMOND; also modal possibility. WHITE DIAMOND; modal possibility.,UCD18
+geometry.U25BD,character,Geometry,Triangles and quadrilaterals,▽,U+25BD,WHITE DOWN-POINTING TRIANGLE,18.0.0,extended,\triangledown,\bigtriangledown,,,yes,no,WHITE DOWN-POINTING TRIANGLE.,UCD18;KATEX_SYMBOLS
+geometry.U25B7,character,Geometry,Triangles and quadrilaterals,▷,U+25B7,WHITE RIGHT-POINTING TRIANGLE,18.0.0,extended,,,,,yes,no,WHITE RIGHT-POINTING TRIANGLE.,UCD18
+geometry.U25C1,character,Geometry,Triangles and quadrilaterals,◁,U+25C1,WHITE LEFT-POINTING TRIANGLE,18.0.0,extended,,,,,yes,no,WHITE LEFT-POINTING TRIANGLE.,UCD18
+geometry.U25CB,character,Geometry,Circles and polygons,○,U+25CB,WHITE CIRCLE,18.0.0,standard,,,,,yes,no,WHITE CIRCLE; circle notation.,UCD18
+geometry.U25CF,character,Geometry,Circles and polygons,●,U+25CF,BLACK CIRCLE,18.0.0,extended,,,,,yes,no,BLACK CIRCLE.,UCD18
+geometry.U25EF,character,Geometry,Circles and polygons,◯,U+25EF,LARGE CIRCLE,18.0.0,extended,\bigcirc,,,,yes,no,LARGE CIRCLE.,UCD18;KATEX_SYMBOLS
+geometry.U25CA,character,Geometry,Circles and polygons,◊,U+25CA,LOZENGE,18.0.0,extended,\lozenge,\Diamond,,,yes,no,LOZENGE.,UCD18;KATEX_SYMBOLS
+geometry.U25B2,character,Geometry,Triangles and quadrilaterals,▲,U+25B2,BLACK UP-POINTING TRIANGLE,18.0.0,extended,\blacktriangle,,,,yes,no,BLACK UP-POINTING TRIANGLE.,UCD18;KATEX_SYMBOLS
+geometry.U25A0,character,Geometry,Triangles and quadrilaterals,■,U+25A0,BLACK SQUARE,18.0.0,extended,\blacksquare,,,,yes,no,BLACK SQUARE.,UCD18;KATEX_SYMBOLS
+geometry.U25C6,character,Geometry,Triangles and quadrilaterals,◆,U+25C6,BLACK DIAMOND,18.0.0,extended,,,,,yes,no,BLACK DIAMOND.,UCD18
+geometry.U25E6,character,Geometry,Miscellaneous geometry,◦,U+25E6,WHITE BULLET,18.0.0,extended,,,,,yes,no,WHITE BULLET.,UCD18
+fractions.U00BC,character,Fractions,Precomposed vulgar fractions,¼,U+00BC,VULGAR FRACTION ONE QUARTER,18.0.0,mvp,,,,,no,yes,Single glyph with only the encoded numeric value; not a general fraction template.,UCD18
+fractions.U00BD,character,Fractions,Precomposed vulgar fractions,½,U+00BD,VULGAR FRACTION ONE HALF,18.0.0,mvp,,,,,no,yes,Single glyph with only the encoded numeric value; not a general fraction template.,UCD18
+fractions.U00BE,character,Fractions,Precomposed vulgar fractions,¾,U+00BE,VULGAR FRACTION THREE QUARTERS,18.0.0,mvp,,,,,no,yes,Single glyph with only the encoded numeric value; not a general fraction template.,UCD18
+fractions.U2150,character,Fractions,Precomposed vulgar fractions,⅐,U+2150,VULGAR FRACTION ONE SEVENTH,18.0.0,extended,,,,,no,yes,Single glyph with only the encoded numeric value; not a general fraction template.,UCD18
+fractions.U2151,character,Fractions,Precomposed vulgar fractions,⅑,U+2151,VULGAR FRACTION ONE NINTH,18.0.0,extended,,,,,no,yes,Single glyph with only the encoded numeric value; not a general fraction template.,UCD18
+fractions.U2152,character,Fractions,Precomposed vulgar fractions,⅒,U+2152,VULGAR FRACTION ONE TENTH,18.0.0,extended,,,,,no,yes,Single glyph with only the encoded numeric value; not a general fraction template.,UCD18
+fractions.U2153,character,Fractions,Precomposed vulgar fractions,⅓,U+2153,VULGAR FRACTION ONE THIRD,18.0.0,mvp,,,,,no,yes,Single glyph with only the encoded numeric value; not a general fraction template.,UCD18
+fractions.U2154,character,Fractions,Precomposed vulgar fractions,⅔,U+2154,VULGAR FRACTION TWO THIRDS,18.0.0,mvp,,,,,no,yes,Single glyph with only the encoded numeric value; not a general fraction template.,UCD18
+fractions.U2155,character,Fractions,Precomposed vulgar fractions,⅕,U+2155,VULGAR FRACTION ONE FIFTH,18.0.0,standard,,,,,no,yes,Single glyph with only the encoded numeric value; not a general fraction template.,UCD18
+fractions.U2156,character,Fractions,Precomposed vulgar fractions,⅖,U+2156,VULGAR FRACTION TWO FIFTHS,18.0.0,standard,,,,,no,yes,Single glyph with only the encoded numeric value; not a general fraction template.,UCD18
+fractions.U2157,character,Fractions,Precomposed vulgar fractions,⅗,U+2157,VULGAR FRACTION THREE FIFTHS,18.0.0,standard,,,,,no,yes,Single glyph with only the encoded numeric value; not a general fraction template.,UCD18
+fractions.U2158,character,Fractions,Precomposed vulgar fractions,⅘,U+2158,VULGAR FRACTION FOUR FIFTHS,18.0.0,standard,,,,,no,yes,Single glyph with only the encoded numeric value; not a general fraction template.,UCD18
+fractions.U2159,character,Fractions,Precomposed vulgar fractions,⅙,U+2159,VULGAR FRACTION ONE SIXTH,18.0.0,standard,,,,,no,yes,Single glyph with only the encoded numeric value; not a general fraction template.,UCD18
+fractions.U215A,character,Fractions,Precomposed vulgar fractions,⅚,U+215A,VULGAR FRACTION FIVE SIXTHS,18.0.0,standard,,,,,no,yes,Single glyph with only the encoded numeric value; not a general fraction template.,UCD18
+fractions.U215B,character,Fractions,Precomposed vulgar fractions,⅛,U+215B,VULGAR FRACTION ONE EIGHTH,18.0.0,standard,,,,,no,yes,Single glyph with only the encoded numeric value; not a general fraction template.,UCD18
+fractions.U215C,character,Fractions,Precomposed vulgar fractions,⅜,U+215C,VULGAR FRACTION THREE EIGHTHS,18.0.0,standard,,,,,no,yes,Single glyph with only the encoded numeric value; not a general fraction template.,UCD18
+fractions.U215D,character,Fractions,Precomposed vulgar fractions,⅝,U+215D,VULGAR FRACTION FIVE EIGHTHS,18.0.0,standard,,,,,no,yes,Single glyph with only the encoded numeric value; not a general fraction template.,UCD18
+fractions.U215E,character,Fractions,Precomposed vulgar fractions,⅞,U+215E,VULGAR FRACTION SEVEN EIGHTHS,18.0.0,standard,,,,,no,yes,Single glyph with only the encoded numeric value; not a general fraction template.,UCD18
+fractions.U215F,character,Fractions,Precomposed vulgar fractions,⅟,U+215F,FRACTION NUMERATOR ONE,18.0.0,extended,,,,,no,yes,Single glyph with only the encoded numeric value; not a general fraction template.,UCD18
+fractions.U2189,character,Fractions,Precomposed vulgar fractions,↉,U+2189,VULGAR FRACTION ZERO THIRDS,18.0.0,extended,,,,,no,yes,Single glyph with only the encoded numeric value; not a general fraction template.,UCD18
+superscripts-subscripts.U00B2,character,Superscripts & subscripts,Superscript digits and operators,²,U+00B2,SUPERSCRIPT TWO,18.0.0,mvp,,,postfix,,no,yes,,UCD18;MATHML_CORE_DICT
+superscripts-subscripts.U00B3,character,Superscripts & subscripts,Superscript digits and operators,³,U+00B3,SUPERSCRIPT THREE,18.0.0,mvp,,,postfix,,no,yes,,UCD18;MATHML_CORE_DICT
+superscripts-subscripts.U00B9,character,Superscripts & subscripts,Superscript digits and operators,¹,U+00B9,SUPERSCRIPT ONE,18.0.0,mvp,,,postfix,,no,yes,,UCD18;MATHML_CORE_DICT
+superscripts-subscripts.U2070,character,Superscripts & subscripts,Superscript digits and operators,⁰,U+2070,SUPERSCRIPT ZERO,18.0.0,mvp,,,,,no,yes,,UCD18
+superscripts-subscripts.U2071,character,Superscripts & subscripts,Superscript digits and operators,ⁱ,U+2071,SUPERSCRIPT LATIN SMALL LETTER I,18.0.0,mvp,,,,,no,yes,,UCD18
+superscripts-subscripts.U2074,character,Superscripts & subscripts,Superscript digits and operators,⁴,U+2074,SUPERSCRIPT FOUR,18.0.0,mvp,,,,,no,yes,,UCD18
+superscripts-subscripts.U2075,character,Superscripts & subscripts,Superscript digits and operators,⁵,U+2075,SUPERSCRIPT FIVE,18.0.0,mvp,,,,,no,yes,,UCD18
+superscripts-subscripts.U2076,character,Superscripts & subscripts,Superscript digits and operators,⁶,U+2076,SUPERSCRIPT SIX,18.0.0,mvp,,,,,no,yes,,UCD18
+superscripts-subscripts.U2077,character,Superscripts & subscripts,Superscript digits and operators,⁷,U+2077,SUPERSCRIPT SEVEN,18.0.0,mvp,,,,,no,yes,,UCD18
+superscripts-subscripts.U2078,character,Superscripts & subscripts,Superscript digits and operators,⁸,U+2078,SUPERSCRIPT EIGHT,18.0.0,mvp,,,,,no,yes,,UCD18
+superscripts-subscripts.U2079,character,Superscripts & subscripts,Superscript digits and operators,⁹,U+2079,SUPERSCRIPT NINE,18.0.0,mvp,,,,,no,yes,,UCD18
+superscripts-subscripts.U207A,character,Superscripts & subscripts,Superscript digits and operators,⁺,U+207A,SUPERSCRIPT PLUS SIGN,18.0.0,mvp,,,,,no,yes,,UCD18
+superscripts-subscripts.U207B,character,Superscripts & subscripts,Superscript digits and operators,⁻,U+207B,SUPERSCRIPT MINUS,18.0.0,mvp,,,,,no,yes,,UCD18
+superscripts-subscripts.U207C,character,Superscripts & subscripts,Superscript digits and operators,⁼,U+207C,SUPERSCRIPT EQUALS SIGN,18.0.0,mvp,,,,,no,yes,,UCD18
+superscripts-subscripts.U207D,character,Superscripts & subscripts,Superscript digits and operators,⁽,U+207D,SUPERSCRIPT LEFT PARENTHESIS,18.0.0,mvp,,,,,no,yes,,UCD18
+superscripts-subscripts.U207E,character,Superscripts & subscripts,Superscript digits and operators,⁾,U+207E,SUPERSCRIPT RIGHT PARENTHESIS,18.0.0,mvp,,,,,no,yes,,UCD18
+superscripts-subscripts.U207F,character,Superscripts & subscripts,Superscript digits and operators,ⁿ,U+207F,SUPERSCRIPT LATIN SMALL LETTER N,18.0.0,mvp,,,,,no,yes,,UCD18
+superscripts-subscripts.U2080,character,Superscripts & subscripts,Subscript digits and operators,₀,U+2080,SUBSCRIPT ZERO,18.0.0,mvp,,,,,no,yes,,UCD18
+superscripts-subscripts.U2081,character,Superscripts & subscripts,Subscript digits and operators,₁,U+2081,SUBSCRIPT ONE,18.0.0,mvp,,,,,no,yes,,UCD18
+superscripts-subscripts.U2082,character,Superscripts & subscripts,Subscript digits and operators,₂,U+2082,SUBSCRIPT TWO,18.0.0,mvp,,,,,no,yes,,UCD18
+superscripts-subscripts.U2083,character,Superscripts & subscripts,Subscript digits and operators,₃,U+2083,SUBSCRIPT THREE,18.0.0,mvp,,,,,no,yes,,UCD18
+superscripts-subscripts.U2084,character,Superscripts & subscripts,Subscript digits and operators,₄,U+2084,SUBSCRIPT FOUR,18.0.0,mvp,,,,,no,yes,,UCD18
+superscripts-subscripts.U2085,character,Superscripts & subscripts,Subscript digits and operators,₅,U+2085,SUBSCRIPT FIVE,18.0.0,mvp,,,,,no,yes,,UCD18
+superscripts-subscripts.U2086,character,Superscripts & subscripts,Subscript digits and operators,₆,U+2086,SUBSCRIPT SIX,18.0.0,mvp,,,,,no,yes,,UCD18
+superscripts-subscripts.U2087,character,Superscripts & subscripts,Subscript digits and operators,₇,U+2087,SUBSCRIPT SEVEN,18.0.0,mvp,,,,,no,yes,,UCD18
+superscripts-subscripts.U2088,character,Superscripts & subscripts,Subscript digits and operators,₈,U+2088,SUBSCRIPT EIGHT,18.0.0,mvp,,,,,no,yes,,UCD18
+superscripts-subscripts.U2089,character,Superscripts & subscripts,Subscript digits and operators,₉,U+2089,SUBSCRIPT NINE,18.0.0,mvp,,,,,no,yes,,UCD18
+superscripts-subscripts.U208A,character,Superscripts & subscripts,Subscript digits and operators,₊,U+208A,SUBSCRIPT PLUS SIGN,18.0.0,mvp,,,,,no,yes,,UCD18
+superscripts-subscripts.U208B,character,Superscripts & subscripts,Subscript digits and operators,₋,U+208B,SUBSCRIPT MINUS,18.0.0,mvp,,,,,no,yes,,UCD18
+superscripts-subscripts.U208C,character,Superscripts & subscripts,Subscript digits and operators,₌,U+208C,SUBSCRIPT EQUALS SIGN,18.0.0,mvp,,,,,no,yes,,UCD18
+superscripts-subscripts.U208D,character,Superscripts & subscripts,Subscript digits and operators,₍,U+208D,SUBSCRIPT LEFT PARENTHESIS,18.0.0,mvp,,,,,no,yes,,UCD18
+superscripts-subscripts.U208E,character,Superscripts & subscripts,Subscript digits and operators,₎,U+208E,SUBSCRIPT RIGHT PARENTHESIS,18.0.0,mvp,,,,,no,yes,,UCD18
+superscripts-subscripts.U208F,character,Superscripts & subscripts,Modifier letter outside the ordinary subscript series,₏,U+208F,MODIFIER LETTER HIGH AND LOW VERTICAL LINE,18.0.0,extended,,,,,no,no,"MODIFIER LETTER HIGH AND LOW VERTICAL LINE; in the block but not a subscript digit, sign, or letter.",UCD18
+superscripts-subscripts.U2090,character,Superscripts & subscripts,Subscript Latin letters,ₐ,U+2090,LATIN SUBSCRIPT SMALL LETTER A,18.0.0,standard,,,,,no,yes,Useful for indices and some physics symbols; not every capital letter has a subscript form.,UCD18
+superscripts-subscripts.U2091,character,Superscripts & subscripts,Subscript Latin letters,ₑ,U+2091,LATIN SUBSCRIPT SMALL LETTER E,18.0.0,standard,,,,,no,yes,Useful for indices and some physics symbols; not every capital letter has a subscript form.,UCD18
+superscripts-subscripts.U2092,character,Superscripts & subscripts,Subscript Latin letters,ₒ,U+2092,LATIN SUBSCRIPT SMALL LETTER O,18.0.0,standard,,,,,no,yes,Useful for indices and some physics symbols; not every capital letter has a subscript form.,UCD18
+superscripts-subscripts.U2093,character,Superscripts & subscripts,Subscript Latin letters,ₓ,U+2093,LATIN SUBSCRIPT SMALL LETTER X,18.0.0,standard,,,,,no,yes,Useful for indices and some physics symbols; not every capital letter has a subscript form.,UCD18
+superscripts-subscripts.U2095,character,Superscripts & subscripts,Subscript Latin letters,ₕ,U+2095,LATIN SUBSCRIPT SMALL LETTER H,18.0.0,standard,,,,,no,yes,Useful for indices and some physics symbols; not every capital letter has a subscript form.,UCD18
+superscripts-subscripts.U2096,character,Superscripts & subscripts,Subscript Latin letters,ₖ,U+2096,LATIN SUBSCRIPT SMALL LETTER K,18.0.0,standard,,,,,no,yes,Useful for indices and some physics symbols; not every capital letter has a subscript form.,UCD18
+superscripts-subscripts.U2097,character,Superscripts & subscripts,Subscript Latin letters,ₗ,U+2097,LATIN SUBSCRIPT SMALL LETTER L,18.0.0,standard,,,,,no,yes,Useful for indices and some physics symbols; not every capital letter has a subscript form.,UCD18
+superscripts-subscripts.U2098,character,Superscripts & subscripts,Subscript Latin letters,ₘ,U+2098,LATIN SUBSCRIPT SMALL LETTER M,18.0.0,standard,,,,,no,yes,Useful for indices and some physics symbols; not every capital letter has a subscript form.,UCD18
+superscripts-subscripts.U2099,character,Superscripts & subscripts,Subscript Latin letters,ₙ,U+2099,LATIN SUBSCRIPT SMALL LETTER N,18.0.0,standard,,,,,no,yes,Useful for indices and some physics symbols; not every capital letter has a subscript form.,UCD18
+superscripts-subscripts.U209A,character,Superscripts & subscripts,Subscript Latin letters,ₚ,U+209A,LATIN SUBSCRIPT SMALL LETTER P,18.0.0,standard,,,,,no,yes,Useful for indices and some physics symbols; not every capital letter has a subscript form.,UCD18
+superscripts-subscripts.U209B,character,Superscripts & subscripts,Subscript Latin letters,ₛ,U+209B,LATIN SUBSCRIPT SMALL LETTER S,18.0.0,standard,,,,,no,yes,Useful for indices and some physics symbols; not every capital letter has a subscript form.,UCD18
+superscripts-subscripts.U209C,character,Superscripts & subscripts,Subscript Latin letters,ₜ,U+209C,LATIN SUBSCRIPT SMALL LETTER T,18.0.0,standard,,,,,no,yes,Useful for indices and some physics symbols; not every capital letter has a subscript form.,UCD18
+superscripts-subscripts.U209D,character,Superscripts & subscripts,Newer / phonetic subscript letters,₝,U+209D,LATIN SUBSCRIPT SMALL LETTER W,18.0.0,extended,,,,,no,no,Unicode 18.0.0 names come from the downloaded UCD; not covered by the current Noto fonts tested here.,UCD18
+superscripts-subscripts.U209E,character,Superscripts & subscripts,Newer / phonetic subscript letters,₞,U+209E,LATIN SUBSCRIPT SMALL LETTER Y,18.0.0,extended,,,,,no,no,Unicode 18.0.0 names come from the downloaded UCD; not covered by the current Noto fonts tested here.,UCD18
+superscripts-subscripts.U209F,character,Superscripts & subscripts,Newer / phonetic subscript letters,₟,U+209F,LATIN SUBSCRIPT SMALL LETTER Z,18.0.0,extended,,,,,no,no,Unicode 18.0.0 names come from the downloaded UCD; not covered by the current Noto fonts tested here.,UCD18
+superscripts-subscripts.U2094,character,Superscripts & subscripts,Newer / phonetic subscript letters,ₔ,U+2094,LATIN SUBSCRIPT SMALL LETTER SCHWA,18.0.0,extended,,,,,no,yes,Unicode 18.0.0 names come from the downloaded UCD; not covered by the current Noto fonts tested here.,UCD18
+superscripts-subscripts.U1D62,character,Superscripts & subscripts,Subscript Latin letters,ᵢ,U+1D62,LATIN SUBSCRIPT SMALL LETTER I,18.0.0,standard,,,,,no,yes,Located outside the Superscripts and Subscripts block (Phonetic Extensions / Latin Extended-C).,UCD18
+superscripts-subscripts.U1D63,character,Superscripts & subscripts,Subscript Latin letters,ᵣ,U+1D63,LATIN SUBSCRIPT SMALL LETTER R,18.0.0,standard,,,,,no,yes,Located outside the Superscripts and Subscripts block (Phonetic Extensions / Latin Extended-C).,UCD18
+superscripts-subscripts.U1D64,character,Superscripts & subscripts,Subscript Latin letters,ᵤ,U+1D64,LATIN SUBSCRIPT SMALL LETTER U,18.0.0,standard,,,,,no,yes,Located outside the Superscripts and Subscripts block (Phonetic Extensions / Latin Extended-C).,UCD18
+superscripts-subscripts.U1D65,character,Superscripts & subscripts,Subscript Latin letters,ᵥ,U+1D65,LATIN SUBSCRIPT SMALL LETTER V,18.0.0,standard,,,,,no,yes,Located outside the Superscripts and Subscripts block (Phonetic Extensions / Latin Extended-C).,UCD18
+superscripts-subscripts.U2C7C,character,Superscripts & subscripts,Subscript Latin letters,ⱼ,U+2C7C,LATIN SUBSCRIPT SMALL LETTER J,18.0.0,standard,,,,,no,yes,Located outside the Superscripts and Subscripts block (Phonetic Extensions / Latin Extended-C).,UCD18
+superscripts-subscripts.U1D66,character,Superscripts & subscripts,Subscript Greek letters,ᵦ,U+1D66,GREEK SUBSCRIPT SMALL LETTER BETA,18.0.0,extended,,,,,no,yes,Located in Phonetic Extensions; sparse and font-dependent.,UCD18
+superscripts-subscripts.U1D67,character,Superscripts & subscripts,Subscript Greek letters,ᵧ,U+1D67,GREEK SUBSCRIPT SMALL LETTER GAMMA,18.0.0,extended,,,,,no,yes,Located in Phonetic Extensions; sparse and font-dependent.,UCD18
+superscripts-subscripts.U1D68,character,Superscripts & subscripts,Subscript Greek letters,ᵨ,U+1D68,GREEK SUBSCRIPT SMALL LETTER RHO,18.0.0,extended,,,,,no,yes,Located in Phonetic Extensions; sparse and font-dependent.,UCD18
+superscripts-subscripts.U1D69,character,Superscripts & subscripts,Subscript Greek letters,ᵩ,U+1D69,GREEK SUBSCRIPT SMALL LETTER PHI,18.0.0,extended,,,,,no,yes,Located in Phonetic Extensions; sparse and font-dependent.,UCD18
+superscripts-subscripts.U1D6A,character,Superscripts & subscripts,Subscript Greek letters,ᵪ,U+1D6A,GREEK SUBSCRIPT SMALL LETTER CHI,18.0.0,extended,,,,,no,yes,Located in Phonetic Extensions; sparse and font-dependent.,UCD18
+superscripts-subscripts.U1D2C,character,Superscripts & subscripts,Superscript Latin/Greek modifier letters,ᴬ,U+1D2C,MODIFIER LETTER CAPITAL A,18.0.0,extended,,,,,no,yes,Modifier letter with <super> compatibility mapping; rendering varies.,UCD18
+superscripts-subscripts.U1D2D,character,Superscripts & subscripts,Superscript Latin/Greek modifier letters,ᴭ,U+1D2D,MODIFIER LETTER CAPITAL AE,18.0.0,extended,,,,,no,yes,Modifier letter with <super> compatibility mapping; rendering varies.,UCD18
+superscripts-subscripts.U1D2E,character,Superscripts & subscripts,Superscript Latin/Greek modifier letters,ᴮ,U+1D2E,MODIFIER LETTER CAPITAL B,18.0.0,extended,,,,,no,yes,Modifier letter with <super> compatibility mapping; rendering varies.,UCD18
+superscripts-subscripts.U1D30,character,Superscripts & subscripts,Superscript Latin/Greek modifier letters,ᴰ,U+1D30,MODIFIER LETTER CAPITAL D,18.0.0,extended,,,,,no,yes,Modifier letter with <super> compatibility mapping; rendering varies.,UCD18
+superscripts-subscripts.U1D31,character,Superscripts & subscripts,Superscript Latin/Greek modifier letters,ᴱ,U+1D31,MODIFIER LETTER CAPITAL E,18.0.0,extended,,,,,no,yes,Modifier letter with <super> compatibility mapping; rendering varies.,UCD18
+superscripts-subscripts.U1D32,character,Superscripts & subscripts,Superscript Latin/Greek modifier letters,ᴲ,U+1D32,MODIFIER LETTER CAPITAL REVERSED E,18.0.0,extended,,,,,no,yes,Modifier letter with <super> compatibility mapping; rendering varies.,UCD18
+superscripts-subscripts.U1D33,character,Superscripts & subscripts,Superscript Latin/Greek modifier letters,ᴳ,U+1D33,MODIFIER LETTER CAPITAL G,18.0.0,extended,,,,,no,yes,Modifier letter with <super> compatibility mapping; rendering varies.,UCD18
+superscripts-subscripts.U1D34,character,Superscripts & subscripts,Superscript Latin/Greek modifier letters,ᴴ,U+1D34,MODIFIER LETTER CAPITAL H,18.0.0,standard,,,,,no,yes,Modifier letter with <super> compatibility mapping; rendering varies.,UCD18
+superscripts-subscripts.U1D35,character,Superscripts & subscripts,Superscript Latin/Greek modifier letters,ᴵ,U+1D35,MODIFIER LETTER CAPITAL I,18.0.0,extended,,,,,no,yes,Modifier letter with <super> compatibility mapping; rendering varies.,UCD18
+superscripts-subscripts.U1D36,character,Superscripts & subscripts,Superscript Latin/Greek modifier letters,ᴶ,U+1D36,MODIFIER LETTER CAPITAL J,18.0.0,extended,,,,,no,yes,Modifier letter with <super> compatibility mapping; rendering varies.,UCD18
+superscripts-subscripts.U1D37,character,Superscripts & subscripts,Superscript Latin/Greek modifier letters,ᴷ,U+1D37,MODIFIER LETTER CAPITAL K,18.0.0,extended,,,,,no,yes,Modifier letter with <super> compatibility mapping; rendering varies.,UCD18
+superscripts-subscripts.U1D38,character,Superscripts & subscripts,Superscript Latin/Greek modifier letters,ᴸ,U+1D38,MODIFIER LETTER CAPITAL L,18.0.0,extended,,,,,no,yes,Modifier letter with <super> compatibility mapping; rendering varies.,UCD18
+superscripts-subscripts.U1D39,character,Superscripts & subscripts,Superscript Latin/Greek modifier letters,ᴹ,U+1D39,MODIFIER LETTER CAPITAL M,18.0.0,extended,,,,,no,yes,Modifier letter with <super> compatibility mapping; rendering varies.,UCD18
+superscripts-subscripts.U1D3A,character,Superscripts & subscripts,Superscript Latin/Greek modifier letters,ᴺ,U+1D3A,MODIFIER LETTER CAPITAL N,18.0.0,extended,,,,,no,yes,Modifier letter with <super> compatibility mapping; rendering varies.,UCD18
+superscripts-subscripts.U1D3C,character,Superscripts & subscripts,Superscript Latin/Greek modifier letters,ᴼ,U+1D3C,MODIFIER LETTER CAPITAL O,18.0.0,extended,,,,,no,yes,Modifier letter with <super> compatibility mapping; rendering varies.,UCD18
+superscripts-subscripts.U1D3D,character,Superscripts & subscripts,Superscript Latin/Greek modifier letters,ᴽ,U+1D3D,MODIFIER LETTER CAPITAL OU,18.0.0,extended,,,,,no,yes,Modifier letter with <super> compatibility mapping; rendering varies.,UCD18
+superscripts-subscripts.U1D3E,character,Superscripts & subscripts,Superscript Latin/Greek modifier letters,ᴾ,U+1D3E,MODIFIER LETTER CAPITAL P,18.0.0,extended,,,,,no,yes,Modifier letter with <super> compatibility mapping; rendering varies.,UCD18
+superscripts-subscripts.U1D3F,character,Superscripts & subscripts,Superscript Latin/Greek modifier letters,ᴿ,U+1D3F,MODIFIER LETTER CAPITAL R,18.0.0,extended,,,,,no,yes,Modifier letter with <super> compatibility mapping; rendering varies.,UCD18
+superscripts-subscripts.U1D40,character,Superscripts & subscripts,Superscript Latin/Greek modifier letters,ᵀ,U+1D40,MODIFIER LETTER CAPITAL T,18.0.0,mvp,,,,,no,yes,MODIFIER LETTER CAPITAL T; widely used for matrix transpose Aᵀ.,UCD18
+superscripts-subscripts.U1D41,character,Superscripts & subscripts,Superscript Latin/Greek modifier letters,ᵁ,U+1D41,MODIFIER LETTER CAPITAL U,18.0.0,extended,,,,,no,yes,Modifier letter with <super> compatibility mapping; rendering varies.,UCD18
+superscripts-subscripts.U1D42,character,Superscripts & subscripts,Superscript Latin/Greek modifier letters,ᵂ,U+1D42,MODIFIER LETTER CAPITAL W,18.0.0,extended,,,,,no,yes,Modifier letter with <super> compatibility mapping; rendering varies.,UCD18
+superscripts-subscripts.U1D43,character,Superscripts & subscripts,Superscript Latin/Greek modifier letters,ᵃ,U+1D43,MODIFIER LETTER SMALL A,18.0.0,extended,,,,,no,yes,Modifier letter with <super> compatibility mapping; rendering varies.,UCD18
+superscripts-subscripts.U1D44,character,Superscripts & subscripts,Superscript Latin/Greek modifier letters,ᵄ,U+1D44,MODIFIER LETTER SMALL TURNED A,18.0.0,extended,,,,,no,yes,Modifier letter with <super> compatibility mapping; rendering varies.,UCD18
+superscripts-subscripts.U1D45,character,Superscripts & subscripts,Superscript Latin/Greek modifier letters,ᵅ,U+1D45,MODIFIER LETTER SMALL ALPHA,18.0.0,extended,,,,,no,yes,Modifier letter with <super> compatibility mapping; rendering varies.,UCD18
+superscripts-subscripts.U1D46,character,Superscripts & subscripts,Superscript Latin/Greek modifier letters,ᵆ,U+1D46,MODIFIER LETTER SMALL TURNED AE,18.0.0,extended,,,,,yes,yes,Modifier letter with <super> compatibility mapping; rendering varies.,UCD18
+superscripts-subscripts.U1D47,character,Superscripts & subscripts,Superscript Latin/Greek modifier letters,ᵇ,U+1D47,MODIFIER LETTER SMALL B,18.0.0,extended,,,,,no,yes,Modifier letter with <super> compatibility mapping; rendering varies.,UCD18
+superscripts-subscripts.U1D48,character,Superscripts & subscripts,Superscript Latin/Greek modifier letters,ᵈ,U+1D48,MODIFIER LETTER SMALL D,18.0.0,extended,,,,,no,yes,Modifier letter with <super> compatibility mapping; rendering varies.,UCD18
+superscripts-subscripts.U1D49,character,Superscripts & subscripts,Superscript Latin/Greek modifier letters,ᵉ,U+1D49,MODIFIER LETTER SMALL E,18.0.0,extended,,,,,no,yes,Modifier letter with <super> compatibility mapping; rendering varies.,UCD18
+superscripts-subscripts.U1D4A,character,Superscripts & subscripts,Superscript Latin/Greek modifier letters,ᵊ,U+1D4A,MODIFIER LETTER SMALL SCHWA,18.0.0,extended,,,,,no,yes,Modifier letter with <super> compatibility mapping; rendering varies.,UCD18
+superscripts-subscripts.U1D4B,character,Superscripts & subscripts,Superscript Latin/Greek modifier letters,ᵋ,U+1D4B,MODIFIER LETTER SMALL OPEN E,18.0.0,extended,,,,,no,yes,Modifier letter with <super> compatibility mapping; rendering varies.,UCD18
+superscripts-subscripts.U1D4C,character,Superscripts & subscripts,Superscript Latin/Greek modifier letters,ᵌ,U+1D4C,MODIFIER LETTER SMALL TURNED OPEN E,18.0.0,extended,,,,,no,yes,Modifier letter with <super> compatibility mapping; rendering varies.,UCD18
+superscripts-subscripts.U1D4D,character,Superscripts & subscripts,Superscript Latin/Greek modifier letters,ᵍ,U+1D4D,MODIFIER LETTER SMALL G,18.0.0,extended,,,,,no,yes,Modifier letter with <super> compatibility mapping; rendering varies.,UCD18
+superscripts-subscripts.U1D4F,character,Superscripts & subscripts,Superscript Latin/Greek modifier letters,ᵏ,U+1D4F,MODIFIER LETTER SMALL K,18.0.0,extended,,,,,no,yes,Modifier letter with <super> compatibility mapping; rendering varies.,UCD18
+superscripts-subscripts.U1D50,character,Superscripts & subscripts,Superscript Latin/Greek modifier letters,ᵐ,U+1D50,MODIFIER LETTER SMALL M,18.0.0,extended,,,,,no,yes,Modifier letter with <super> compatibility mapping; rendering varies.,UCD18
+superscripts-subscripts.U1D51,character,Superscripts & subscripts,Superscript Latin/Greek modifier letters,ᵑ,U+1D51,MODIFIER LETTER SMALL ENG,18.0.0,extended,,,,,no,yes,Modifier letter with <super> compatibility mapping; rendering varies.,UCD18
+superscripts-subscripts.U1D52,character,Superscripts & subscripts,Superscript Latin/Greek modifier letters,ᵒ,U+1D52,MODIFIER LETTER SMALL O,18.0.0,extended,,,,,no,yes,Modifier letter with <super> compatibility mapping; rendering varies.,UCD18
+superscripts-subscripts.U1D53,character,Superscripts & subscripts,Superscript Latin/Greek modifier letters,ᵓ,U+1D53,MODIFIER LETTER SMALL OPEN O,18.0.0,extended,,,,,no,yes,Modifier letter with <super> compatibility mapping; rendering varies.,UCD18
+superscripts-subscripts.U1D54,character,Superscripts & subscripts,Superscript Latin/Greek modifier letters,ᵔ,U+1D54,MODIFIER LETTER SMALL TOP HALF O,18.0.0,extended,,,,,no,yes,Modifier letter with <super> compatibility mapping; rendering varies.,UCD18
+superscripts-subscripts.U1D55,character,Superscripts & subscripts,Superscript Latin/Greek modifier letters,ᵕ,U+1D55,MODIFIER LETTER SMALL BOTTOM HALF O,18.0.0,extended,,,,,no,yes,Modifier letter with <super> compatibility mapping; rendering varies.,UCD18
+superscripts-subscripts.U1D56,character,Superscripts & subscripts,Superscript Latin/Greek modifier letters,ᵖ,U+1D56,MODIFIER LETTER SMALL P,18.0.0,extended,,,,,no,yes,Modifier letter with <super> compatibility mapping; rendering varies.,UCD18
+superscripts-subscripts.U1D57,character,Superscripts & subscripts,Superscript Latin/Greek modifier letters,ᵗ,U+1D57,MODIFIER LETTER SMALL T,18.0.0,extended,,,,,no,yes,Modifier letter with <super> compatibility mapping; rendering varies.,UCD18
+superscripts-subscripts.U1D58,character,Superscripts & subscripts,Superscript Latin/Greek modifier letters,ᵘ,U+1D58,MODIFIER LETTER SMALL U,18.0.0,extended,,,,,no,yes,Modifier letter with <super> compatibility mapping; rendering varies.,UCD18
+superscripts-subscripts.U1D59,character,Superscripts & subscripts,Superscript Latin/Greek modifier letters,ᵙ,U+1D59,MODIFIER LETTER SMALL SIDEWAYS U,18.0.0,extended,,,,,no,yes,Modifier letter with <super> compatibility mapping; rendering varies.,UCD18
+superscripts-subscripts.U1D5A,character,Superscripts & subscripts,Superscript Latin/Greek modifier letters,ᵚ,U+1D5A,MODIFIER LETTER SMALL TURNED M,18.0.0,extended,,,,,no,yes,Modifier letter with <super> compatibility mapping; rendering varies.,UCD18
+superscripts-subscripts.U1D5B,character,Superscripts & subscripts,Superscript Latin/Greek modifier letters,ᵛ,U+1D5B,MODIFIER LETTER SMALL V,18.0.0,extended,,,,,no,yes,Modifier letter with <super> compatibility mapping; rendering varies.,UCD18
+superscripts-subscripts.U1D5C,character,Superscripts & subscripts,Superscript Latin/Greek modifier letters,ᵜ,U+1D5C,MODIFIER LETTER SMALL AIN,18.0.0,extended,,,,,no,yes,Modifier letter with <super> compatibility mapping; rendering varies.,UCD18
+superscripts-subscripts.U1D5D,character,Superscripts & subscripts,Superscript Latin/Greek modifier letters,ᵝ,U+1D5D,MODIFIER LETTER SMALL BETA,18.0.0,extended,,,,,no,yes,Modifier letter with <super> compatibility mapping; rendering varies.,UCD18
+superscripts-subscripts.U1D5E,character,Superscripts & subscripts,Superscript Latin/Greek modifier letters,ᵞ,U+1D5E,MODIFIER LETTER SMALL GREEK GAMMA,18.0.0,extended,,,,,no,yes,Modifier letter with <super> compatibility mapping; rendering varies.,UCD18
+superscripts-subscripts.U1D5F,character,Superscripts & subscripts,Superscript Latin/Greek modifier letters,ᵟ,U+1D5F,MODIFIER LETTER SMALL DELTA,18.0.0,extended,,,,,no,yes,Modifier letter with <super> compatibility mapping; rendering varies.,UCD18
+superscripts-subscripts.U1D60,character,Superscripts & subscripts,Superscript Latin/Greek modifier letters,ᵠ,U+1D60,MODIFIER LETTER SMALL GREEK PHI,18.0.0,extended,,,,,no,yes,Modifier letter with <super> compatibility mapping; rendering varies.,UCD18
+superscripts-subscripts.U1D61,character,Superscripts & subscripts,Superscript Latin/Greek modifier letters,ᵡ,U+1D61,MODIFIER LETTER SMALL CHI,18.0.0,extended,,,,,no,yes,Modifier letter with <super> compatibility mapping; rendering varies.,UCD18
+linear-algebra.U2020,character,Linear algebra,Dagger / adjoint,†,U+2020,DAGGER,18.0.0,mvp,\dag,\dagger,,,yes,yes,"DAGGER; Hermitian adjoint, conjugate transpose, or footnote mark.",UCD18;KATEX_SYMBOLS
+linear-algebra.U2021,character,Linear algebra,Dagger / adjoint,‡,U+2021,DOUBLE DAGGER,18.0.0,extended,\ddag,\ddagger,,,yes,yes,DOUBLE DAGGER.,UCD18;KATEX_SYMBOLS
+linear-algebra.U2A2F,character,Linear algebra,Products and sums,⨯,U+2A2F,VECTOR OR CROSS PRODUCT,18.0.0,standard,,,infix,,yes,no,VECTOR OR CROSS PRODUCT; × U+00D7 is the usual school glyph.,UCD18;MATHML_CORE_DICT
+summations-products.U2A00,character,Summations & products,Supplemental large operators,⨀,U+2A00,N-ARY CIRCLED DOT OPERATOR,18.0.0,extended,\bigodot,,prefix,symmetric largeop movablelimits,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+summations-products.U2A01,character,Summations & products,Supplemental large operators,⨁,U+2A01,N-ARY CIRCLED PLUS OPERATOR,18.0.0,extended,\bigoplus,,prefix,symmetric largeop movablelimits,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+summations-products.U2A02,character,Summations & products,Supplemental large operators,⨂,U+2A02,N-ARY CIRCLED TIMES OPERATOR,18.0.0,extended,\bigotimes,,prefix,symmetric largeop movablelimits,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+summations-products.U2A03,character,Summations & products,Supplemental large operators,⨃,U+2A03,N-ARY UNION OPERATOR WITH DOT,18.0.0,extended,,,prefix,symmetric largeop movablelimits,yes,no,,UCD18;MATHML_CORE_DICT
+summations-products.U2A04,character,Summations & products,Supplemental large operators,⨄,U+2A04,N-ARY UNION OPERATOR WITH PLUS,18.0.0,extended,\biguplus,,prefix,symmetric largeop movablelimits,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+summations-products.U2A05,character,Summations & products,Supplemental large operators,⨅,U+2A05,N-ARY SQUARE INTERSECTION OPERATOR,18.0.0,extended,,,prefix,symmetric largeop movablelimits,yes,no,,UCD18;MATHML_CORE_DICT
+summations-products.U2A06,character,Summations & products,Supplemental large operators,⨆,U+2A06,N-ARY SQUARE UNION OPERATOR,18.0.0,extended,\bigsqcup,,prefix,symmetric largeop movablelimits,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+logic.U2A07,character,Logic,Supplemental logic and proof operators,⨇,U+2A07,TWO LOGICAL AND OPERATOR,18.0.0,extended,,,prefix,symmetric largeop movablelimits,yes,no,,UCD18;MATHML_CORE_DICT
+logic.U2A08,character,Logic,Supplemental logic and proof operators,⨈,U+2A08,TWO LOGICAL OR OPERATOR,18.0.0,extended,,,prefix,symmetric largeop movablelimits,yes,no,,UCD18;MATHML_CORE_DICT
+summations-products.U2A09,character,Summations & products,Supplemental large operators,⨉,U+2A09,N-ARY TIMES OPERATOR,18.0.0,extended,,,prefix,symmetric largeop movablelimits,yes,no,,UCD18;MATHML_CORE_DICT
+operators.U2A0A,character,Operators,Supplemental operator variants,⨊,U+2A0A,MODULO TWO SUM,18.0.0,extended,,,prefix,symmetric largeop movablelimits,yes,no,,UCD18;MATHML_CORE_DICT
+integrals.U2A0B,character,Integrals,Supplemental integral operators,⨋,U+2A0B,SUMMATION WITH INTEGRAL,18.0.0,extended,,,prefix,symmetric largeop,yes,no,,UCD18;MATHML_CORE_DICT
+integrals.U2A0C,character,Integrals,Supplemental integral operators,⨌,U+2A0C,QUADRUPLE INTEGRAL OPERATOR,18.0.0,extended,,,prefix,symmetric largeop,yes,no,,UCD18;MATHML_CORE_DICT
+integrals.U2A0D,character,Integrals,Supplemental integral operators,⨍,U+2A0D,FINITE PART INTEGRAL,18.0.0,extended,,,prefix,symmetric largeop,yes,no,,UCD18;MATHML_CORE_DICT
+integrals.U2A0E,character,Integrals,Supplemental integral operators,⨎,U+2A0E,INTEGRAL WITH DOUBLE STROKE,18.0.0,extended,,,prefix,symmetric largeop,yes,no,,UCD18;MATHML_CORE_DICT
+integrals.U2A0F,character,Integrals,Supplemental integral operators,⨏,U+2A0F,INTEGRAL AVERAGE WITH SLASH,18.0.0,extended,,,prefix,symmetric largeop,yes,no,,UCD18;MATHML_CORE_DICT
+operators.U2A10,character,Operators,Supplemental operator variants,⨐,U+2A10,CIRCULATION FUNCTION,18.0.0,extended,,,prefix,symmetric largeop,yes,no,,UCD18;MATHML_CORE_DICT
+integrals.U2A11,character,Integrals,Supplemental integral operators,⨑,U+2A11,ANTICLOCKWISE INTEGRATION,18.0.0,extended,,,prefix,symmetric largeop,yes,no,,UCD18;MATHML_CORE_DICT
+integrals.U2A12,character,Integrals,Supplemental integral operators,⨒,U+2A12,LINE INTEGRATION WITH RECTANGULAR PATH AROUND POLE,18.0.0,extended,,,prefix,symmetric largeop,yes,no,,UCD18;MATHML_CORE_DICT
+integrals.U2A13,character,Integrals,Supplemental integral operators,⨓,U+2A13,LINE INTEGRATION WITH SEMICIRCULAR PATH AROUND POLE,18.0.0,extended,,,prefix,symmetric largeop,yes,no,,UCD18;MATHML_CORE_DICT
+integrals.U2A14,character,Integrals,Supplemental integral operators,⨔,U+2A14,LINE INTEGRATION NOT INCLUDING THE POLE,18.0.0,extended,,,prefix,symmetric largeop,yes,no,,UCD18;MATHML_CORE_DICT
+integrals.U2A15,character,Integrals,Supplemental integral operators,⨕,U+2A15,INTEGRAL AROUND A POINT OPERATOR,18.0.0,extended,,,prefix,symmetric largeop,yes,no,,UCD18;MATHML_CORE_DICT
+integrals.U2A16,character,Integrals,Supplemental integral operators,⨖,U+2A16,QUATERNION INTEGRAL OPERATOR,18.0.0,extended,,,prefix,symmetric largeop,yes,no,,UCD18;MATHML_CORE_DICT
+integrals.U2A17,character,Integrals,Supplemental integral operators,⨗,U+2A17,INTEGRAL WITH LEFTWARDS ARROW WITH HOOK,18.0.0,extended,,,prefix,symmetric largeop,yes,no,,UCD18;MATHML_CORE_DICT
+integrals.U2A18,character,Integrals,Supplemental integral operators,⨘,U+2A18,INTEGRAL WITH TIMES SIGN,18.0.0,extended,,,prefix,symmetric largeop,yes,no,,UCD18;MATHML_CORE_DICT
+integrals.U2A19,character,Integrals,Supplemental integral operators,⨙,U+2A19,INTEGRAL WITH INTERSECTION,18.0.0,extended,,,prefix,symmetric largeop,yes,no,,UCD18;MATHML_CORE_DICT
+integrals.U2A1A,character,Integrals,Supplemental integral operators,⨚,U+2A1A,INTEGRAL WITH UNION,18.0.0,extended,,,prefix,symmetric largeop,yes,no,,UCD18;MATHML_CORE_DICT
+integrals.U2A1B,character,Integrals,Supplemental integral operators,⨛,U+2A1B,INTEGRAL WITH OVERBAR,18.0.0,extended,,,prefix,symmetric largeop,yes,no,,UCD18;MATHML_CORE_DICT
+integrals.U2A1C,character,Integrals,Supplemental integral operators,⨜,U+2A1C,INTEGRAL WITH UNDERBAR,18.0.0,extended,,,prefix,symmetric largeop,yes,no,,UCD18;MATHML_CORE_DICT
+operators.U2A1D,character,Operators,Supplemental operator variants,⨝,U+2A1D,JOIN,18.0.0,extended,,,infix prefix,symmetric largeop movablelimits,yes,no,,UCD18;MATHML_CORE_DICT
+geometry.U2A1E,character,Geometry,Supplemental geometry symbols,⨞,U+2A1E,LARGE LEFT TRIANGLE OPERATOR,18.0.0,extended,,,infix prefix,symmetric largeop movablelimits,yes,no,,UCD18;MATHML_CORE_DICT
+operators.U2A1F,character,Operators,Supplemental operator variants,⨟,U+2A1F,Z NOTATION SCHEMA COMPOSITION,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+operators.U2A20,character,Operators,Supplemental operator variants,⨠,U+2A20,Z NOTATION SCHEMA PIPING,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+operators.U2A21,character,Operators,Supplemental operator variants,⨡,U+2A21,Z NOTATION SCHEMA PROJECTION,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+operators.U2A22,character,Operators,Supplemental operator variants,⨢,U+2A22,PLUS SIGN WITH SMALL CIRCLE ABOVE,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+operators.U2A23,character,Operators,Supplemental operator variants,⨣,U+2A23,PLUS SIGN WITH CIRCUMFLEX ACCENT ABOVE,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+operators.U2A24,character,Operators,Supplemental operator variants,⨤,U+2A24,PLUS SIGN WITH TILDE ABOVE,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+operators.U2A25,character,Operators,Supplemental operator variants,⨥,U+2A25,PLUS SIGN WITH DOT BELOW,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+operators.U2A26,character,Operators,Supplemental operator variants,⨦,U+2A26,PLUS SIGN WITH TILDE BELOW,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+operators.U2A27,character,Operators,Supplemental operator variants,⨧,U+2A27,PLUS SIGN WITH SUBSCRIPT TWO,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+geometry.U2A28,character,Geometry,Supplemental geometry symbols,⨨,U+2A28,PLUS SIGN WITH BLACK TRIANGLE,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+operators.U2A29,character,Operators,Supplemental operator variants,⨩,U+2A29,MINUS SIGN WITH COMMA ABOVE,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+operators.U2A2A,character,Operators,Supplemental operator variants,⨪,U+2A2A,MINUS SIGN WITH DOT BELOW,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+operators.U2A2B,character,Operators,Supplemental operator variants,⨫,U+2A2B,MINUS SIGN WITH FALLING DOTS,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+operators.U2A2C,character,Operators,Supplemental operator variants,⨬,U+2A2C,MINUS SIGN WITH RISING DOTS,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+operators.U2A2D,character,Operators,Supplemental operator variants,⨭,U+2A2D,PLUS SIGN IN LEFT HALF CIRCLE,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+operators.U2A2E,character,Operators,Supplemental operator variants,⨮,U+2A2E,PLUS SIGN IN RIGHT HALF CIRCLE,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+operators.U2A30,character,Operators,Supplemental operator variants,⨰,U+2A30,MULTIPLICATION SIGN WITH DOT ABOVE,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+operators.U2A31,character,Operators,Supplemental operator variants,⨱,U+2A31,MULTIPLICATION SIGN WITH UNDERBAR,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+summations-products.U2A32,character,Summations & products,Supplemental large operators,⨲,U+2A32,SEMIDIRECT PRODUCT WITH BOTTOM CLOSED,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+summations-products.U2A33,character,Summations & products,Supplemental large operators,⨳,U+2A33,SMASH PRODUCT,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+operators.U2A34,character,Operators,Supplemental operator variants,⨴,U+2A34,MULTIPLICATION SIGN IN LEFT HALF CIRCLE,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+operators.U2A35,character,Operators,Supplemental operator variants,⨵,U+2A35,MULTIPLICATION SIGN IN RIGHT HALF CIRCLE,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+operators.U2A36,character,Operators,Supplemental operator variants,⨶,U+2A36,CIRCLED MULTIPLICATION SIGN WITH CIRCUMFLEX ACCENT,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+operators.U2A37,character,Operators,Supplemental operator variants,⨷,U+2A37,MULTIPLICATION SIGN IN DOUBLE CIRCLE,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+operators.U2A38,character,Operators,Supplemental operator variants,⨸,U+2A38,CIRCLED DIVISION SIGN,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+geometry.U2A39,character,Geometry,Supplemental geometry symbols,⨹,U+2A39,PLUS SIGN IN TRIANGLE,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+geometry.U2A3A,character,Geometry,Supplemental geometry symbols,⨺,U+2A3A,MINUS SIGN IN TRIANGLE,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+geometry.U2A3B,character,Geometry,Supplemental geometry symbols,⨻,U+2A3B,MULTIPLICATION SIGN IN TRIANGLE,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+summations-products.U2A3C,character,Summations & products,Supplemental large operators,⨼,U+2A3C,INTERIOR PRODUCT,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+summations-products.U2A3D,character,Summations & products,Supplemental large operators,⨽,U+2A3D,RIGHTHAND INTERIOR PRODUCT,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+relations.U2A3E,character,Relations,Supplemental relation variants,⨾,U+2A3E,Z NOTATION RELATIONAL COMPOSITION,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+summations-products.U2A3F,character,Summations & products,Supplemental large operators,⨿,U+2A3F,AMALGAMATION OR COPRODUCT,18.0.0,extended,\amalg,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+set-theory.U2A40,character,Set theory,Supplemental set-relation variants,⩀,U+2A40,INTERSECTION WITH DOT,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+set-theory.U2A41,character,Set theory,Supplemental set-relation variants,⩁,U+2A41,UNION WITH MINUS SIGN,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+set-theory.U2A42,character,Set theory,Supplemental set-relation variants,⩂,U+2A42,UNION WITH OVERBAR,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+set-theory.U2A43,character,Set theory,Supplemental set-relation variants,⩃,U+2A43,INTERSECTION WITH OVERBAR,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+set-theory.U2A44,character,Set theory,Supplemental set-relation variants,⩄,U+2A44,INTERSECTION WITH LOGICAL AND,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+set-theory.U2A45,character,Set theory,Supplemental set-relation variants,⩅,U+2A45,UNION WITH LOGICAL OR,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+set-theory.U2A46,character,Set theory,Supplemental set-relation variants,⩆,U+2A46,UNION ABOVE INTERSECTION,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+set-theory.U2A47,character,Set theory,Supplemental set-relation variants,⩇,U+2A47,INTERSECTION ABOVE UNION,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+set-theory.U2A48,character,Set theory,Supplemental set-relation variants,⩈,U+2A48,UNION ABOVE BAR ABOVE INTERSECTION,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+set-theory.U2A49,character,Set theory,Supplemental set-relation variants,⩉,U+2A49,INTERSECTION ABOVE BAR ABOVE UNION,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+set-theory.U2A4A,character,Set theory,Supplemental set-relation variants,⩊,U+2A4A,UNION BESIDE AND JOINED WITH UNION,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+set-theory.U2A4B,character,Set theory,Supplemental set-relation variants,⩋,U+2A4B,INTERSECTION BESIDE AND JOINED WITH INTERSECTION,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+set-theory.U2A4C,character,Set theory,Supplemental set-relation variants,⩌,U+2A4C,CLOSED UNION WITH SERIFS,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+set-theory.U2A4D,character,Set theory,Supplemental set-relation variants,⩍,U+2A4D,CLOSED INTERSECTION WITH SERIFS,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+set-theory.U2A4E,character,Set theory,Supplemental set-relation variants,⩎,U+2A4E,DOUBLE SQUARE INTERSECTION,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+set-theory.U2A4F,character,Set theory,Supplemental set-relation variants,⩏,U+2A4F,DOUBLE SQUARE UNION,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+summations-products.U2A50,character,Summations & products,Supplemental large operators,⩐,U+2A50,CLOSED UNION WITH SERIFS AND SMASH PRODUCT,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+logic.U2A51,character,Logic,Supplemental logic and proof operators,⩑,U+2A51,LOGICAL AND WITH DOT ABOVE,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+logic.U2A52,character,Logic,Supplemental logic and proof operators,⩒,U+2A52,LOGICAL OR WITH DOT ABOVE,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+logic.U2A53,character,Logic,Supplemental logic and proof operators,⩓,U+2A53,DOUBLE LOGICAL AND,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+logic.U2A54,character,Logic,Supplemental logic and proof operators,⩔,U+2A54,DOUBLE LOGICAL OR,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+logic.U2A55,character,Logic,Supplemental logic and proof operators,⩕,U+2A55,TWO INTERSECTING LOGICAL AND,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+logic.U2A56,character,Logic,Supplemental logic and proof operators,⩖,U+2A56,TWO INTERSECTING LOGICAL OR,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+logic.U2A57,character,Logic,Supplemental logic and proof operators,⩗,U+2A57,SLOPING LARGE OR,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+logic.U2A58,character,Logic,Supplemental logic and proof operators,⩘,U+2A58,SLOPING LARGE AND,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+logic.U2A59,character,Logic,Supplemental logic and proof operators,⩙,U+2A59,LOGICAL OR OVERLAPPING LOGICAL AND,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+logic.U2A5A,character,Logic,Supplemental logic and proof operators,⩚,U+2A5A,LOGICAL AND WITH MIDDLE STEM,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+logic.U2A5B,character,Logic,Supplemental logic and proof operators,⩛,U+2A5B,LOGICAL OR WITH MIDDLE STEM,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+logic.U2A5C,character,Logic,Supplemental logic and proof operators,⩜,U+2A5C,LOGICAL AND WITH HORIZONTAL DASH,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+logic.U2A5D,character,Logic,Supplemental logic and proof operators,⩝,U+2A5D,LOGICAL OR WITH HORIZONTAL DASH,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+logic.U2A5E,character,Logic,Supplemental logic and proof operators,⩞,U+2A5E,LOGICAL AND WITH DOUBLE OVERBAR,18.0.0,extended,\doublebarwedge,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+logic.U2A5F,character,Logic,Supplemental logic and proof operators,⩟,U+2A5F,LOGICAL AND WITH UNDERBAR,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+logic.U2A60,character,Logic,Supplemental logic and proof operators,⩠,U+2A60,LOGICAL AND WITH DOUBLE UNDERBAR,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+operators.U2A61,character,Operators,Supplemental operator variants,⩡,U+2A61,SMALL VEE WITH UNDERBAR,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+logic.U2A62,character,Logic,Supplemental logic and proof operators,⩢,U+2A62,LOGICAL OR WITH DOUBLE OVERBAR,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+logic.U2A63,character,Logic,Supplemental logic and proof operators,⩣,U+2A63,LOGICAL OR WITH DOUBLE UNDERBAR,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+operators.U2A64,character,Operators,Supplemental operator variants,⩤,U+2A64,Z NOTATION DOMAIN ANTIRESTRICTION,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+operators.U2A65,character,Operators,Supplemental operator variants,⩥,U+2A65,Z NOTATION RANGE ANTIRESTRICTION,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+relations.U2A66,character,Relations,Supplemental relation variants,⩦,U+2A66,EQUALS SIGN WITH DOT BELOW,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+relations.U2A67,character,Relations,Supplemental relation variants,⩧,U+2A67,IDENTICAL WITH DOT ABOVE,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+operators.U2A68,character,Operators,Supplemental operator variants,⩨,U+2A68,TRIPLE HORIZONTAL BAR WITH DOUBLE VERTICAL STROKE,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+operators.U2A69,character,Operators,Supplemental operator variants,⩩,U+2A69,TRIPLE HORIZONTAL BAR WITH TRIPLE VERTICAL STROKE,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+operators.U2A6A,character,Operators,Supplemental operator variants,⩪,U+2A6A,TILDE OPERATOR WITH DOT ABOVE,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+operators.U2A6B,character,Operators,Supplemental operator variants,⩫,U+2A6B,TILDE OPERATOR WITH RISING DOTS,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+relations.U2A6C,character,Relations,Supplemental relation variants,⩬,U+2A6C,SIMILAR MINUS SIMILAR,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+relations.U2A6D,character,Relations,Supplemental relation variants,⩭,U+2A6D,CONGRUENT WITH DOT ABOVE,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+relations.U2A6E,character,Relations,Supplemental relation variants,⩮,U+2A6E,EQUALS WITH ASTERISK,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+relations.U2A6F,character,Relations,Supplemental relation variants,⩯,U+2A6F,ALMOST EQUAL TO WITH CIRCUMFLEX ACCENT,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+logic.U2A70,character,Logic,Supplemental logic and proof operators,⩰,U+2A70,APPROXIMATELY EQUAL OR EQUAL TO,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+relations.U2A71,character,Relations,Supplemental relation variants,⩱,U+2A71,EQUALS SIGN ABOVE PLUS SIGN,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+relations.U2A72,character,Relations,Supplemental relation variants,⩲,U+2A72,PLUS SIGN ABOVE EQUALS SIGN,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+relations.U2A73,character,Relations,Supplemental relation variants,⩳,U+2A73,EQUALS SIGN ABOVE TILDE OPERATOR,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+operators.U2A74,character,Operators,Supplemental operator variants,⩴,U+2A74,DOUBLE COLON EQUAL,18.0.0,extended,\Coloneqq,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U2A75,character,Relations,Supplemental relation variants,⩵,U+2A75,TWO CONSECUTIVE EQUALS SIGNS,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+relations.U2A76,character,Relations,Supplemental relation variants,⩶,U+2A76,THREE CONSECUTIVE EQUALS SIGNS,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+logic.U2A77,character,Logic,Supplemental logic and proof operators,⩷,U+2A77,EQUALS SIGN WITH TWO DOTS ABOVE AND TWO DOTS BELOW,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+relations.U2A78,character,Relations,Supplemental relation variants,⩸,U+2A78,EQUIVALENT WITH FOUR DOTS ABOVE,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+relations.U2A79,character,Relations,Supplemental relation variants,⩹,U+2A79,LESS-THAN WITH CIRCLE INSIDE,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+relations.U2A7A,character,Relations,Supplemental relation variants,⩺,U+2A7A,GREATER-THAN WITH CIRCLE INSIDE,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+relations.U2A7B,character,Relations,Supplemental relation variants,⩻,U+2A7B,LESS-THAN WITH QUESTION MARK ABOVE,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+relations.U2A7C,character,Relations,Supplemental relation variants,⩼,U+2A7C,GREATER-THAN WITH QUESTION MARK ABOVE,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+logic.U2A7D,character,Logic,Supplemental logic and proof operators,⩽,U+2A7D,LESS-THAN OR SLANTED EQUAL TO,18.0.0,extended,\leqslant,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+logic.U2A7E,character,Logic,Supplemental logic and proof operators,⩾,U+2A7E,GREATER-THAN OR SLANTED EQUAL TO,18.0.0,extended,\geqslant,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+logic.U2A7F,character,Logic,Supplemental logic and proof operators,⩿,U+2A7F,LESS-THAN OR SLANTED EQUAL TO WITH DOT INSIDE,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+logic.U2A80,character,Logic,Supplemental logic and proof operators,⪀,U+2A80,GREATER-THAN OR SLANTED EQUAL TO WITH DOT INSIDE,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+logic.U2A81,character,Logic,Supplemental logic and proof operators,⪁,U+2A81,LESS-THAN OR SLANTED EQUAL TO WITH DOT ABOVE,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+logic.U2A82,character,Logic,Supplemental logic and proof operators,⪂,U+2A82,GREATER-THAN OR SLANTED EQUAL TO WITH DOT ABOVE,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+logic.U2A83,character,Logic,Supplemental logic and proof operators,⪃,U+2A83,LESS-THAN OR SLANTED EQUAL TO WITH DOT ABOVE RIGHT,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+logic.U2A84,character,Logic,Supplemental logic and proof operators,⪄,U+2A84,GREATER-THAN OR SLANTED EQUAL TO WITH DOT ABOVE LEFT,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+logic.U2A85,character,Logic,Supplemental logic and proof operators,⪅,U+2A85,LESS-THAN OR APPROXIMATE,18.0.0,extended,\lessapprox,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+logic.U2A86,character,Logic,Supplemental logic and proof operators,⪆,U+2A86,GREATER-THAN OR APPROXIMATE,18.0.0,extended,\gtrapprox,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+logic.U2A87,character,Logic,Supplemental logic and proof operators,⪇,U+2A87,LESS-THAN AND SINGLE-LINE NOT EQUAL TO,18.0.0,extended,\lneq,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+logic.U2A88,character,Logic,Supplemental logic and proof operators,⪈,U+2A88,GREATER-THAN AND SINGLE-LINE NOT EQUAL TO,18.0.0,extended,\gneq,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+logic.U2A89,character,Logic,Supplemental logic and proof operators,⪉,U+2A89,LESS-THAN AND NOT APPROXIMATE,18.0.0,extended,\lnapprox,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+logic.U2A8A,character,Logic,Supplemental logic and proof operators,⪊,U+2A8A,GREATER-THAN AND NOT APPROXIMATE,18.0.0,extended,\gnapprox,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U2A8B,character,Relations,Supplemental relation variants,⪋,U+2A8B,LESS-THAN ABOVE DOUBLE-LINE EQUAL ABOVE GREATER-THAN,18.0.0,extended,\lesseqqgtr,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U2A8C,character,Relations,Supplemental relation variants,⪌,U+2A8C,GREATER-THAN ABOVE DOUBLE-LINE EQUAL ABOVE LESS-THAN,18.0.0,extended,\gtreqqless,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+logic.U2A8D,character,Logic,Supplemental logic and proof operators,⪍,U+2A8D,LESS-THAN ABOVE SIMILAR OR EQUAL,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+logic.U2A8E,character,Logic,Supplemental logic and proof operators,⪎,U+2A8E,GREATER-THAN ABOVE SIMILAR OR EQUAL,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+relations.U2A8F,character,Relations,Supplemental relation variants,⪏,U+2A8F,LESS-THAN ABOVE SIMILAR ABOVE GREATER-THAN,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+relations.U2A90,character,Relations,Supplemental relation variants,⪐,U+2A90,GREATER-THAN ABOVE SIMILAR ABOVE LESS-THAN,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+relations.U2A91,character,Relations,Supplemental relation variants,⪑,U+2A91,LESS-THAN ABOVE GREATER-THAN ABOVE DOUBLE-LINE EQUAL,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+relations.U2A92,character,Relations,Supplemental relation variants,⪒,U+2A92,GREATER-THAN ABOVE LESS-THAN ABOVE DOUBLE-LINE EQUAL,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+relations.U2A93,character,Relations,Supplemental relation variants,⪓,U+2A93,LESS-THAN ABOVE SLANTED EQUAL ABOVE GREATER-THAN ABOVE SLANTED EQUAL,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+relations.U2A94,character,Relations,Supplemental relation variants,⪔,U+2A94,GREATER-THAN ABOVE SLANTED EQUAL ABOVE LESS-THAN ABOVE SLANTED EQUAL,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+logic.U2A95,character,Logic,Supplemental logic and proof operators,⪕,U+2A95,SLANTED EQUAL TO OR LESS-THAN,18.0.0,extended,\eqslantless,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+logic.U2A96,character,Logic,Supplemental logic and proof operators,⪖,U+2A96,SLANTED EQUAL TO OR GREATER-THAN,18.0.0,extended,\eqslantgtr,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+logic.U2A97,character,Logic,Supplemental logic and proof operators,⪗,U+2A97,SLANTED EQUAL TO OR LESS-THAN WITH DOT INSIDE,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+logic.U2A98,character,Logic,Supplemental logic and proof operators,⪘,U+2A98,SLANTED EQUAL TO OR GREATER-THAN WITH DOT INSIDE,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+logic.U2A99,character,Logic,Supplemental logic and proof operators,⪙,U+2A99,DOUBLE-LINE EQUAL TO OR LESS-THAN,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+logic.U2A9A,character,Logic,Supplemental logic and proof operators,⪚,U+2A9A,DOUBLE-LINE EQUAL TO OR GREATER-THAN,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+logic.U2A9B,character,Logic,Supplemental logic and proof operators,⪛,U+2A9B,DOUBLE-LINE SLANTED EQUAL TO OR LESS-THAN,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+logic.U2A9C,character,Logic,Supplemental logic and proof operators,⪜,U+2A9C,DOUBLE-LINE SLANTED EQUAL TO OR GREATER-THAN,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+logic.U2A9D,character,Logic,Supplemental logic and proof operators,⪝,U+2A9D,SIMILAR OR LESS-THAN,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+logic.U2A9E,character,Logic,Supplemental logic and proof operators,⪞,U+2A9E,SIMILAR OR GREATER-THAN,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+relations.U2A9F,character,Relations,Supplemental relation variants,⪟,U+2A9F,SIMILAR ABOVE LESS-THAN ABOVE EQUALS SIGN,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+relations.U2AA0,character,Relations,Supplemental relation variants,⪠,U+2AA0,SIMILAR ABOVE GREATER-THAN ABOVE EQUALS SIGN,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+relations.U2AA1,character,Relations,Supplemental relation variants,⪡,U+2AA1,DOUBLE NESTED LESS-THAN,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+relations.U2AA2,character,Relations,Supplemental relation variants,⪢,U+2AA2,DOUBLE NESTED GREATER-THAN,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+relations.U2AA3,character,Relations,Supplemental relation variants,⪣,U+2AA3,DOUBLE NESTED LESS-THAN WITH UNDERBAR,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+relations.U2AA4,character,Relations,Supplemental relation variants,⪤,U+2AA4,GREATER-THAN OVERLAPPING LESS-THAN,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+relations.U2AA5,character,Relations,Supplemental relation variants,⪥,U+2AA5,GREATER-THAN BESIDE LESS-THAN,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+set-theory.U2AA6,character,Set theory,Supplemental set-relation variants,⪦,U+2AA6,LESS-THAN CLOSED BY CURVE,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+set-theory.U2AA7,character,Set theory,Supplemental set-relation variants,⪧,U+2AA7,GREATER-THAN CLOSED BY CURVE,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+set-theory.U2AA8,character,Set theory,Supplemental set-relation variants,⪨,U+2AA8,LESS-THAN CLOSED BY CURVE ABOVE SLANTED EQUAL,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+set-theory.U2AA9,character,Set theory,Supplemental set-relation variants,⪩,U+2AA9,GREATER-THAN CLOSED BY CURVE ABOVE SLANTED EQUAL,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+operators.U2AAA,character,Operators,Supplemental operator variants,⪪,U+2AAA,SMALLER THAN,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+operators.U2AAB,character,Operators,Supplemental operator variants,⪫,U+2AAB,LARGER THAN,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+logic.U2AAC,character,Logic,Supplemental logic and proof operators,⪬,U+2AAC,SMALLER THAN OR EQUAL TO,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+logic.U2AAD,character,Logic,Supplemental logic and proof operators,⪭,U+2AAD,LARGER THAN OR EQUAL TO,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+relations.U2AAE,character,Relations,Supplemental relation variants,⪮,U+2AAE,EQUALS SIGN WITH BUMPY ABOVE,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+relations.U2AAF,character,Relations,Supplemental relation variants,⪯,U+2AAF,PRECEDES ABOVE SINGLE-LINE EQUALS SIGN,18.0.0,extended,\preceq,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U2AB0,character,Relations,Supplemental relation variants,⪰,U+2AB0,SUCCEEDS ABOVE SINGLE-LINE EQUALS SIGN,18.0.0,extended,\succeq,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+logic.U2AB1,character,Logic,Supplemental logic and proof operators,⪱,U+2AB1,PRECEDES ABOVE SINGLE-LINE NOT EQUAL TO,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+logic.U2AB2,character,Logic,Supplemental logic and proof operators,⪲,U+2AB2,SUCCEEDS ABOVE SINGLE-LINE NOT EQUAL TO,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+relations.U2AB3,character,Relations,Supplemental relation variants,⪳,U+2AB3,PRECEDES ABOVE EQUALS SIGN,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+relations.U2AB4,character,Relations,Supplemental relation variants,⪴,U+2AB4,SUCCEEDS ABOVE EQUALS SIGN,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+logic.U2AB5,character,Logic,Supplemental logic and proof operators,⪵,U+2AB5,PRECEDES ABOVE NOT EQUAL TO,18.0.0,extended,\precneqq,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+logic.U2AB6,character,Logic,Supplemental logic and proof operators,⪶,U+2AB6,SUCCEEDS ABOVE NOT EQUAL TO,18.0.0,extended,\succneqq,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U2AB7,character,Relations,Supplemental relation variants,⪷,U+2AB7,PRECEDES ABOVE ALMOST EQUAL TO,18.0.0,extended,\precapprox,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U2AB8,character,Relations,Supplemental relation variants,⪸,U+2AB8,SUCCEEDS ABOVE ALMOST EQUAL TO,18.0.0,extended,\succapprox,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+logic.U2AB9,character,Logic,Supplemental logic and proof operators,⪹,U+2AB9,PRECEDES ABOVE NOT ALMOST EQUAL TO,18.0.0,extended,\precnapprox,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+logic.U2ABA,character,Logic,Supplemental logic and proof operators,⪺,U+2ABA,SUCCEEDS ABOVE NOT ALMOST EQUAL TO,18.0.0,extended,\succnapprox,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+relations.U2ABB,character,Relations,Supplemental relation variants,⪻,U+2ABB,DOUBLE PRECEDES,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+relations.U2ABC,character,Relations,Supplemental relation variants,⪼,U+2ABC,DOUBLE SUCCEEDS,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+set-theory.U2ABD,character,Set theory,Supplemental set-relation variants,⪽,U+2ABD,SUBSET WITH DOT,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+set-theory.U2ABE,character,Set theory,Supplemental set-relation variants,⪾,U+2ABE,SUPERSET WITH DOT,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+set-theory.U2ABF,character,Set theory,Supplemental set-relation variants,⪿,U+2ABF,SUBSET WITH PLUS SIGN BELOW,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+set-theory.U2AC0,character,Set theory,Supplemental set-relation variants,⫀,U+2AC0,SUPERSET WITH PLUS SIGN BELOW,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+set-theory.U2AC1,character,Set theory,Supplemental set-relation variants,⫁,U+2AC1,SUBSET WITH MULTIPLICATION SIGN BELOW,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+set-theory.U2AC2,character,Set theory,Supplemental set-relation variants,⫂,U+2AC2,SUPERSET WITH MULTIPLICATION SIGN BELOW,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+set-theory.U2AC3,character,Set theory,Supplemental set-relation variants,⫃,U+2AC3,SUBSET OF OR EQUAL TO WITH DOT ABOVE,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+set-theory.U2AC4,character,Set theory,Supplemental set-relation variants,⫄,U+2AC4,SUPERSET OF OR EQUAL TO WITH DOT ABOVE,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+set-theory.U2AC5,character,Set theory,Supplemental set-relation variants,⫅,U+2AC5,SUBSET OF ABOVE EQUALS SIGN,18.0.0,extended,\subseteqq,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+set-theory.U2AC6,character,Set theory,Supplemental set-relation variants,⫆,U+2AC6,SUPERSET OF ABOVE EQUALS SIGN,18.0.0,extended,\supseteqq,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+set-theory.U2AC7,character,Set theory,Supplemental set-relation variants,⫇,U+2AC7,SUBSET OF ABOVE TILDE OPERATOR,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+set-theory.U2AC8,character,Set theory,Supplemental set-relation variants,⫈,U+2AC8,SUPERSET OF ABOVE TILDE OPERATOR,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+set-theory.U2AC9,character,Set theory,Supplemental set-relation variants,⫉,U+2AC9,SUBSET OF ABOVE ALMOST EQUAL TO,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+set-theory.U2ACA,character,Set theory,Supplemental set-relation variants,⫊,U+2ACA,SUPERSET OF ABOVE ALMOST EQUAL TO,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+set-theory.U2ACB,character,Set theory,Supplemental set-relation variants,⫋,U+2ACB,SUBSET OF ABOVE NOT EQUAL TO,18.0.0,extended,\subsetneqq,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+set-theory.U2ACC,character,Set theory,Supplemental set-relation variants,⫌,U+2ACC,SUPERSET OF ABOVE NOT EQUAL TO,18.0.0,extended,\supsetneqq,,infix,,yes,no,,UCD18;KATEX_SYMBOLS;MATHML_CORE_DICT
+set-theory.U2ACD,character,Set theory,Supplemental set-relation variants,⫍,U+2ACD,SQUARE LEFT OPEN BOX OPERATOR,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+set-theory.U2ACE,character,Set theory,Supplemental set-relation variants,⫎,U+2ACE,SQUARE RIGHT OPEN BOX OPERATOR,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+set-theory.U2ACF,character,Set theory,Supplemental set-relation variants,⫏,U+2ACF,CLOSED SUBSET,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+set-theory.U2AD0,character,Set theory,Supplemental set-relation variants,⫐,U+2AD0,CLOSED SUPERSET,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+set-theory.U2AD1,character,Set theory,Supplemental set-relation variants,⫑,U+2AD1,CLOSED SUBSET OR EQUAL TO,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+set-theory.U2AD2,character,Set theory,Supplemental set-relation variants,⫒,U+2AD2,CLOSED SUPERSET OR EQUAL TO,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+set-theory.U2AD3,character,Set theory,Supplemental set-relation variants,⫓,U+2AD3,SUBSET ABOVE SUPERSET,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+set-theory.U2AD4,character,Set theory,Supplemental set-relation variants,⫔,U+2AD4,SUPERSET ABOVE SUBSET,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+set-theory.U2AD5,character,Set theory,Supplemental set-relation variants,⫕,U+2AD5,SUBSET ABOVE SUBSET,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+set-theory.U2AD6,character,Set theory,Supplemental set-relation variants,⫖,U+2AD6,SUPERSET ABOVE SUPERSET,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+set-theory.U2AD7,character,Set theory,Supplemental set-relation variants,⫗,U+2AD7,SUPERSET BESIDE SUBSET,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+set-theory.U2AD8,character,Set theory,Supplemental set-relation variants,⫘,U+2AD8,SUPERSET BESIDE AND JOINED BY DASH WITH SUBSET,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+set-theory.U2AD9,character,Set theory,Supplemental set-relation variants,⫙,U+2AD9,ELEMENT OF OPENING DOWNWARDS,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+set-theory.U2ADA,character,Set theory,Supplemental set-relation variants,⫚,U+2ADA,PITCHFORK WITH TEE TOP,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+set-theory.U2ADB,character,Set theory,Supplemental set-relation variants,⫛,U+2ADB,TRANSVERSAL INTERSECTION,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+operators.U2ADC,character,Operators,Supplemental operator variants,⫝̸,U+2ADC,FORKING,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+operators.U2ADD,character,Operators,Supplemental operator variants,⫝,U+2ADD,NONFORKING,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+logic.U2ADE,character,Logic,Supplemental logic and proof operators,⫞,U+2ADE,SHORT LEFT TACK,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+logic.U2ADF,character,Logic,Supplemental logic and proof operators,⫟,U+2ADF,SHORT DOWN TACK,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+logic.U2AE0,character,Logic,Supplemental logic and proof operators,⫠,U+2AE0,SHORT UP TACK,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+operators.U2AE1,character,Operators,Supplemental operator variants,⫡,U+2AE1,PERPENDICULAR WITH S,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+logic.U2AE2,character,Logic,Supplemental logic and proof operators,⫢,U+2AE2,VERTICAL BAR TRIPLE RIGHT TURNSTILE,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+logic.U2AE3,character,Logic,Supplemental logic and proof operators,⫣,U+2AE3,DOUBLE VERTICAL BAR LEFT TURNSTILE,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+logic.U2AE4,character,Logic,Supplemental logic and proof operators,⫤,U+2AE4,VERTICAL BAR DOUBLE LEFT TURNSTILE,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+logic.U2AE5,character,Logic,Supplemental logic and proof operators,⫥,U+2AE5,DOUBLE VERTICAL BAR DOUBLE LEFT TURNSTILE,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+operators.U2AE6,character,Operators,Supplemental operator variants,⫦,U+2AE6,LONG DASH FROM LEFT MEMBER OF DOUBLE VERTICAL,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+logic.U2AE7,character,Logic,Supplemental logic and proof operators,⫧,U+2AE7,SHORT DOWN TACK WITH OVERBAR,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+logic.U2AE8,character,Logic,Supplemental logic and proof operators,⫨,U+2AE8,SHORT UP TACK WITH UNDERBAR,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+logic.U2AE9,character,Logic,Supplemental logic and proof operators,⫩,U+2AE9,SHORT UP TACK ABOVE SHORT DOWN TACK,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+logic.U2AEA,character,Logic,Supplemental logic and proof operators,⫪,U+2AEA,DOUBLE DOWN TACK,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+logic.U2AEB,character,Logic,Supplemental logic and proof operators,⫫,U+2AEB,DOUBLE UP TACK,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+logic.U2AEC,character,Logic,Supplemental logic and proof operators,⫬,U+2AEC,DOUBLE STROKE NOT SIGN,18.0.0,extended,,,prefix,,yes,no,,UCD18;MATHML_CORE_DICT
+logic.U2AED,character,Logic,Supplemental logic and proof operators,⫭,U+2AED,REVERSED DOUBLE STROKE NOT SIGN,18.0.0,extended,,,prefix,,yes,no,,UCD18;MATHML_CORE_DICT
+logic.U2AEE,character,Logic,Supplemental logic and proof operators,⫮,U+2AEE,DOES NOT DIVIDE WITH REVERSED NEGATION SLASH,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+operators.U2AEF,character,Operators,Supplemental operator variants,⫯,U+2AEF,VERTICAL LINE WITH CIRCLE ABOVE,18.0.0,extended,,,,,yes,no,,UCD18
+operators.U2AF0,character,Operators,Supplemental operator variants,⫰,U+2AF0,VERTICAL LINE WITH CIRCLE BELOW,18.0.0,extended,,,,,yes,no,,UCD18
+logic.U2AF1,character,Logic,Supplemental logic and proof operators,⫱,U+2AF1,DOWN TACK WITH CIRCLE BELOW,18.0.0,extended,,,,,yes,no,,UCD18
+operators.U2AF2,character,Operators,Supplemental operator variants,⫲,U+2AF2,PARALLEL WITH HORIZONTAL STROKE,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+operators.U2AF3,character,Operators,Supplemental operator variants,⫳,U+2AF3,PARALLEL WITH TILDE OPERATOR,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+relations.U2AF4,character,Relations,Supplemental relation variants,⫴,U+2AF4,TRIPLE VERTICAL BAR BINARY RELATION,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+operators.U2AF5,character,Operators,Supplemental operator variants,⫵,U+2AF5,TRIPLE VERTICAL BAR WITH HORIZONTAL STROKE,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+operators.U2AF6,character,Operators,Supplemental operator variants,⫶,U+2AF6,TRIPLE COLON OPERATOR,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+relations.U2AF7,character,Relations,Supplemental relation variants,⫷,U+2AF7,TRIPLE NESTED LESS-THAN,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+relations.U2AF8,character,Relations,Supplemental relation variants,⫸,U+2AF8,TRIPLE NESTED GREATER-THAN,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+logic.U2AF9,character,Logic,Supplemental logic and proof operators,⫹,U+2AF9,DOUBLE-LINE SLANTED LESS-THAN OR EQUAL TO,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+logic.U2AFA,character,Logic,Supplemental logic and proof operators,⫺,U+2AFA,DOUBLE-LINE SLANTED GREATER-THAN OR EQUAL TO,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+relations.U2AFB,character,Relations,Supplemental relation variants,⫻,U+2AFB,TRIPLE SOLIDUS BINARY RELATION,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+operators.U2AFC,character,Operators,Supplemental operator variants,⫼,U+2AFC,LARGE TRIPLE VERTICAL BAR OPERATOR,18.0.0,extended,,,prefix,symmetric largeop movablelimits,yes,no,,UCD18;MATHML_CORE_DICT
+operators.U2AFD,character,Operators,Supplemental operator variants,⫽,U+2AFD,DOUBLE SOLIDUS OPERATOR,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+operators.U2AFE,character,Operators,Supplemental operator variants,⫾,U+2AFE,WHITE VERTICAL BAR,18.0.0,extended,,,infix,,yes,no,,UCD18;MATHML_CORE_DICT
+summations-products.U2AFF,character,Summations & products,Supplemental large operators,⫿,U+2AFF,N-ARY WHITE VERTICAL BAR,18.0.0,extended,,,prefix,symmetric largeop movablelimits,yes,no,,UCD18;MATHML_CORE_DICT
+const.c,token,Physics — constants,Common constants and symbols,c,U+0063,speed of light in vacuum,,mvp,,,,,n/a,n/a,Exact; SI defining constant.,UCD18;NIST_CODATA_2022
+const.G,token,Physics — constants,Common constants and symbols,G,U+0047,Newtonian constant of gravitation,,mvp,,,,,n/a,n/a,,UCD18;NIST_CODATA_2022
+const.h,token,Physics — constants,Common constants and symbols,h,U+0068,Planck constant,,mvp,,,,,n/a,n/a,Exact; SI defining constant.,UCD18;NIST_CODATA_2022
+const.hbar,token,Physics — constants,Common constants and symbols,ℏ,U+210F,reduced Planck constant,,mvp,,,,,n/a,n/a,U+210F; NIST prints h-bar.,UCD18;NIST_CODATA_2022
+const.e,token,Physics — constants,Common constants and symbols,e,U+0065,elementary charge,,mvp,,,,,n/a,n/a,Exact; SI defining constant.,UCD18;NIST_CODATA_2022
+const.alpha,token,Physics — constants,Common constants and symbols,α,U+03B1,fine-structure constant,,mvp,,,,,n/a,n/a,,UCD18;NIST_CODATA_2022
+const.eps0,token,Physics — constants,Common constants and symbols,ε₀,U+03B5 U+2080,vacuum electric permittivity,,mvp,,,,,n/a,n/a,Plain Unicode ε + subscript ₀.,UCD18;NIST_CODATA_2022
+const.mu0,token,Physics — constants,Common constants and symbols,μ₀,U+03BC U+2080,vacuum magnetic permeability,,mvp,,,,,n/a,n/a,Plain Unicode μ + subscript ₀.,UCD18;NIST_CODATA_2022
+const.kB,token,Physics — constants,Common constants and symbols,k_B,U+006B U+005F U+0042,Boltzmann constant,,mvp,,,,,n/a,n/a,ASCII fallback k_B: Unicode has no subscript capital B.,UCD18;NIST_CODATA_2022
+const.NA,token,Physics — constants,Common constants and symbols,N_A,U+004E U+005F U+0041,Avogadro constant,,mvp,,,,,n/a,n/a,ASCII fallback N_A: Unicode has no subscript capital A.,UCD18;NIST_CODATA_2022
+const.R,token,Physics — constants,Common constants and symbols,R,U+0052,molar gas constant,,mvp,,,,,n/a,n/a,,UCD18;NIST_CODATA_2022
+const.me,token,Physics — constants,Common constants and symbols,mₑ,U+006D U+2091,electron mass,,mvp,,,,,n/a,n/a,m + U+2091 subscript e.,UCD18;NIST_CODATA_2022
+const.mp,token,Physics — constants,Common constants and symbols,mₚ,U+006D U+209A,proton mass,,mvp,,,,,n/a,n/a,m + U+209A subscript p.,UCD18;NIST_CODATA_2022
+const.a0,token,Physics — constants,Common constants and symbols,a₀,U+0061 U+2080,Bohr radius,,mvp,,,,,n/a,n/a,a + subscript ₀.,UCD18;NIST_CODATA_2022
+const.mn,token,Physics — constants,Common constants and symbols,mₙ,U+006D U+2099,neutron mass,,standard,,,,,n/a,n/a,m + U+2099 subscript n.,UCD18;NIST_CODATA_2022
+const.F,token,Physics — constants,Common constants and symbols,F,U+0046,Faraday constant,,standard,,,,,n/a,n/a,,UCD18;NIST_CODATA_2022
+const.sigma,token,Physics — constants,Common constants and symbols,σ,U+03C3,Stefan–Boltzmann constant,,standard,,,,,n/a,n/a,,UCD18;NIST_CODATA_2022
+const.Rinf,token,Physics — constants,Common constants and symbols,R∞,U+0052 U+221E,Rydberg constant,,standard,,,,,n/a,n/a,ASCII baseline infinity is the conventional linear form; LaTeX: R_\infty.,UCD18;NIST_CODATA_2022
+const.muB,token,Physics — constants,Common constants and symbols,μ_B,U+03BC U+005F U+0042,Bohr magneton,,standard,,,,,n/a,n/a,ASCII fallback: Unicode has no subscript capital B.,UCD18;NIST_CODATA_2022
+const.muN,token,Physics — constants,Common constants and symbols,μ_N,U+03BC U+005F U+004E,nuclear magneton,,standard,,,,,n/a,n/a,ASCII fallback: Unicode has no subscript capital N.,UCD18;NIST_CODATA_2022
+const.Phi0,token,Physics — constants,Common constants and symbols,Φ₀,U+03A6 U+2080,magnetic flux quantum,,standard,,,,,n/a,n/a,,UCD18;NIST_CODATA_2022
+const.invalpha,token,Physics — constants,Common constants and symbols,α⁻¹,U+03B1 U+207B U+00B9,inverse fine-structure constant,,standard,,,,,n/a,n/a,α + superscript minus + superscript one.,UCD18;NIST_CODATA_2022
+const.mAlpha,token,Physics — constants,Common constants and symbols,m_α,U+006D U+005F U+03B1,alpha particle mass,,extended,,,,,n/a,n/a,ASCII fallback; Unicode has no subscript Greek alpha.,UCD18;NIST_CODATA_2022
+const.Kcd,token,Physics — constants,Common constants and symbols,K_cd,U+004B U+005F U+0063 U+0064,luminous efficacy of monochromatic radiation of frequency 540 THz,,extended,,,,,n/a,n/a,ASCII fallback for subscript cd.,UCD18;NIST_CODATA_2022
+prefix.quetta,token,Physics — units,SI prefixes (BIPM Table 7),Q,U+0051,quetta prefix,,extended,,,,,n/a,n/a,"SI prefix quetta, factor 10^30.",UCD18;BIPM_SI_2026
+prefix.ronna,token,Physics — units,SI prefixes (BIPM Table 7),R,U+0052,ronna prefix,,extended,,,,,n/a,n/a,"SI prefix ronna, factor 10^27.",UCD18;BIPM_SI_2026
+prefix.yotta,token,Physics — units,SI prefixes (BIPM Table 7),Y,U+0059,yotta prefix,,standard,,,,,n/a,n/a,"SI prefix yotta, factor 10^24.",UCD18;BIPM_SI_2026
+prefix.zetta,token,Physics — units,SI prefixes (BIPM Table 7),Z,U+005A,zetta prefix,,extended,,,,,n/a,n/a,"SI prefix zetta, factor 10^21.",UCD18;BIPM_SI_2026
+prefix.exa,token,Physics — units,SI prefixes (BIPM Table 7),E,U+0045,exa prefix,,extended,,,,,n/a,n/a,"SI prefix exa, factor 10^18.",UCD18;BIPM_SI_2026
+prefix.peta,token,Physics — units,SI prefixes (BIPM Table 7),P,U+0050,peta prefix,,standard,,,,,n/a,n/a,"SI prefix peta, factor 10^15.",UCD18;BIPM_SI_2026
+prefix.tera,token,Physics — units,SI prefixes (BIPM Table 7),T,U+0054,tera prefix,,standard,,,,,n/a,n/a,"SI prefix tera, factor 10^12.",UCD18;BIPM_SI_2026
+prefix.giga,token,Physics — units,SI prefixes (BIPM Table 7),G,U+0047,giga prefix,,standard,,,,,n/a,n/a,"SI prefix giga, factor 10^9.",UCD18;BIPM_SI_2026
+prefix.mega,token,Physics — units,SI prefixes (BIPM Table 7),M,U+004D,mega prefix,,standard,,,,,n/a,n/a,"SI prefix mega, factor 10^6.",UCD18;BIPM_SI_2026
+prefix.kilo,token,Physics — units,SI prefixes (BIPM Table 7),k,U+006B,kilo prefix,,standard,,,,,n/a,n/a,"SI prefix kilo, factor 10^3.",UCD18;BIPM_SI_2026
+prefix.hecto,token,Physics — units,SI prefixes (BIPM Table 7),h,U+0068,hecto prefix,,standard,,,,,n/a,n/a,"SI prefix hecto, factor 10^2.",UCD18;BIPM_SI_2026
+prefix.deca,token,Physics — units,SI prefixes (BIPM Table 7),da,U+0064 U+0061,deca prefix,,standard,,,,,n/a,n/a,"SI prefix deca, factor 10^1.",UCD18;BIPM_SI_2026
+prefix.deci,token,Physics — units,SI prefixes (BIPM Table 7),d,U+0064,deci prefix,,standard,,,,,n/a,n/a,"SI prefix deci, factor 10^-1.",UCD18;BIPM_SI_2026
+prefix.centi,token,Physics — units,SI prefixes (BIPM Table 7),c,U+0063,centi prefix,,standard,,,,,n/a,n/a,"SI prefix centi, factor 10^-2.",UCD18;BIPM_SI_2026
+prefix.milli,token,Physics — units,SI prefixes (BIPM Table 7),m,U+006D,milli prefix,,standard,,,,,n/a,n/a,"SI prefix milli, factor 10^-3.",UCD18;BIPM_SI_2026
+prefix.micro,token,Physics — units,SI prefixes (BIPM Table 7),μ,U+03BC,micro prefix,,mvp,,,,,n/a,n/a,Use Greek μ U+03BC; MICRO SIGN U+00B5 is a compatibility duplicate.,UCD18;BIPM_SI_2026
+prefix.nano,token,Physics — units,SI prefixes (BIPM Table 7),n,U+006E,nano prefix,,standard,,,,,n/a,n/a,"SI prefix nano, factor 10^-9.",UCD18;BIPM_SI_2026
+prefix.pico,token,Physics — units,SI prefixes (BIPM Table 7),p,U+0070,pico prefix,,standard,,,,,n/a,n/a,"SI prefix pico, factor 10^-12.",UCD18;BIPM_SI_2026
+prefix.femto,token,Physics — units,SI prefixes (BIPM Table 7),f,U+0066,femto prefix,,standard,,,,,n/a,n/a,"SI prefix femto, factor 10^-15.",UCD18;BIPM_SI_2026
+prefix.atto,token,Physics — units,SI prefixes (BIPM Table 7),a,U+0061,atto prefix,,extended,,,,,n/a,n/a,"SI prefix atto, factor 10^-18.",UCD18;BIPM_SI_2026
+prefix.zepto,token,Physics — units,SI prefixes (BIPM Table 7),z,U+007A,zepto prefix,,extended,,,,,n/a,n/a,"SI prefix zepto, factor 10^-21.",UCD18;BIPM_SI_2026
+prefix.yocto,token,Physics — units,SI prefixes (BIPM Table 7),y,U+0079,yocto prefix,,extended,,,,,n/a,n/a,"SI prefix yocto, factor 10^-24.",UCD18;BIPM_SI_2026
+prefix.ronto,token,Physics — units,SI prefixes (BIPM Table 7),r,U+0072,ronto prefix,,extended,,,,,n/a,n/a,"SI prefix ronto, factor 10^-27.",UCD18;BIPM_SI_2026
+prefix.quecto,token,Physics — units,SI prefixes (BIPM Table 7),q,U+0071,quecto prefix,,extended,,,,,n/a,n/a,"SI prefix quecto, factor 10^-30.",UCD18;BIPM_SI_2026
+unit.second,token,Physics — units,SI base units (BIPM Table 2),s,U+0073,second (time),,standard,,,,,n/a,n/a,,UCD18;BIPM_SI_2026
+unit.metre,token,Physics — units,SI base units (BIPM Table 2),m,U+006D,metre (length),,standard,,,,,n/a,n/a,,UCD18;BIPM_SI_2026
+unit.kilogram,token,Physics — units,SI base units (BIPM Table 2),kg,U+006B U+0067,kilogram (mass),,standard,,,,,n/a,n/a,,UCD18;BIPM_SI_2026
+unit.ampere,token,Physics — units,SI base units (BIPM Table 2),A,U+0041,ampere (electric current),,standard,,,,,n/a,n/a,,UCD18;BIPM_SI_2026
+unit.kelvin,token,Physics — units,SI base units (BIPM Table 2),K,U+004B,kelvin (thermodynamic temperature),,standard,,,,,n/a,n/a,,UCD18;BIPM_SI_2026
+unit.mole,token,Physics — units,SI base units (BIPM Table 2),mol,U+006D U+006F U+006C,mole (amount of substance),,standard,,,,,n/a,n/a,,UCD18;BIPM_SI_2026
+unit.candela,token,Physics — units,SI base units (BIPM Table 2),cd,U+0063 U+0064,candela (luminous intensity),,standard,,,,,n/a,n/a,,UCD18;BIPM_SI_2026
+unit.radian,token,Physics — units,SI derived units with special names (BIPM Table 4),rad,U+0072 U+0061 U+0064,radian,,standard,,,,,n/a,n/a,,UCD18;BIPM_SI_2026
+unit.steradian,token,Physics — units,SI derived units with special names (BIPM Table 4),sr,U+0073 U+0072,steradian,,standard,,,,,n/a,n/a,,UCD18;BIPM_SI_2026
+unit.hertz,token,Physics — units,SI derived units with special names (BIPM Table 4),Hz,U+0048 U+007A,hertz,,mvp,,,,,n/a,n/a,,UCD18;BIPM_SI_2026
+unit.newton,token,Physics — units,SI derived units with special names (BIPM Table 4),N,U+004E,newton,,mvp,,,,,n/a,n/a,,UCD18;BIPM_SI_2026
+unit.pascal,token,Physics — units,SI derived units with special names (BIPM Table 4),Pa,U+0050 U+0061,pascal,,mvp,,,,,n/a,n/a,,UCD18;BIPM_SI_2026
+unit.joule,token,Physics — units,SI derived units with special names (BIPM Table 4),J,U+004A,joule,,mvp,,,,,n/a,n/a,,UCD18;BIPM_SI_2026
+unit.watt,token,Physics — units,SI derived units with special names (BIPM Table 4),W,U+0057,watt,,mvp,,,,,n/a,n/a,,UCD18;BIPM_SI_2026
+unit.coulomb,token,Physics — units,SI derived units with special names (BIPM Table 4),C,U+0043,coulomb,,standard,,,,,n/a,n/a,,UCD18;BIPM_SI_2026
+unit.volt,token,Physics — units,SI derived units with special names (BIPM Table 4),V,U+0056,volt,,mvp,,,,,n/a,n/a,,UCD18;BIPM_SI_2026
+unit.farad,token,Physics — units,SI derived units with special names (BIPM Table 4),F,U+0046,farad,,standard,,,,,n/a,n/a,,UCD18;BIPM_SI_2026
+unit.ohm,token,Physics — units,SI derived units with special names (BIPM Table 4),Ω,U+03A9,ohm,,mvp,,,,,n/a,n/a,Canonical Greek capital omega Ω U+03A9 (NFC of OHM SIGN U+2126).,UCD18;BIPM_SI_2026
+unit.siemens,token,Physics — units,SI derived units with special names (BIPM Table 4),S,U+0053,siemens,,standard,,,,,n/a,n/a,,UCD18;BIPM_SI_2026
+unit.weber,token,Physics — units,SI derived units with special names (BIPM Table 4),Wb,U+0057 U+0062,weber,,standard,,,,,n/a,n/a,,UCD18;BIPM_SI_2026
+unit.tesla,token,Physics — units,SI derived units with special names (BIPM Table 4),T,U+0054,tesla,,standard,,,,,n/a,n/a,,UCD18;BIPM_SI_2026
+unit.henry,token,Physics — units,SI derived units with special names (BIPM Table 4),H,U+0048,henry,,standard,,,,,n/a,n/a,,UCD18;BIPM_SI_2026
+unit.degree Celsius,token,Physics — units,SI derived units with special names (BIPM Table 4),°C,U+00B0 U+0043,degree Celsius,,mvp,,,,,n/a,n/a,Typographic sequence: degree sign + C; not the single ℃ compatibility glyph.,UCD18;BIPM_SI_2026
+unit.lumen,token,Physics — units,SI derived units with special names (BIPM Table 4),lm,U+006C U+006D,lumen,,standard,,,,,n/a,n/a,,UCD18;BIPM_SI_2026
+unit.lux,token,Physics — units,SI derived units with special names (BIPM Table 4),lx,U+006C U+0078,lux,,standard,,,,,n/a,n/a,,UCD18;BIPM_SI_2026
+unit.becquerel,token,Physics — units,SI derived units with special names (BIPM Table 4),Bq,U+0042 U+0071,becquerel,,standard,,,,,n/a,n/a,,UCD18;BIPM_SI_2026
+unit.gray,token,Physics — units,SI derived units with special names (BIPM Table 4),Gy,U+0047 U+0079,gray,,standard,,,,,n/a,n/a,,UCD18;BIPM_SI_2026
+unit.sievert,token,Physics — units,SI derived units with special names (BIPM Table 4),Sv,U+0053 U+0076,sievert,,standard,,,,,n/a,n/a,,UCD18;BIPM_SI_2026
+unit.katal,token,Physics — units,SI derived units with special names (BIPM Table 4),kat,U+006B U+0061 U+0074,katal,,standard,,,,,n/a,n/a,,UCD18;BIPM_SI_2026
+unit.nonsi.00,token,Physics — units,Accepted non-SI units (BIPM Table 8),min,U+006D U+0069 U+006E,minute,,standard,,,,,n/a,n/a,,UCD18;BIPM_SI_2026
+unit.nonsi.01,token,Physics — units,Accepted non-SI units (BIPM Table 8),h,U+0068,hour,,standard,,,,,n/a,n/a,,UCD18;BIPM_SI_2026
+unit.nonsi.02,token,Physics — units,Accepted non-SI units (BIPM Table 8),d,U+0064,day,,standard,,,,,n/a,n/a,,UCD18;BIPM_SI_2026
+unit.nonsi.03,token,Physics — units,Accepted non-SI units (BIPM Table 8),°,U+00B0,degree,,mvp,,,,,n/a,n/a,,UCD18;BIPM_SI_2026
+unit.nonsi.04,token,Physics — units,Accepted non-SI units (BIPM Table 8),′,U+2032,minute of arc,,standard,,,,,n/a,n/a,,UCD18;BIPM_SI_2026
+unit.nonsi.05,token,Physics — units,Accepted non-SI units (BIPM Table 8),″,U+2033,second of arc,,standard,,,,,n/a,n/a,,UCD18;BIPM_SI_2026
+unit.nonsi.06,token,Physics — units,Accepted non-SI units (BIPM Table 8),Å,U+00C5,angstrom,,mvp,,,,,n/a,n/a,U+00C5 LATIN CAPITAL LETTER A WITH RING ABOVE; U+212B ANGSTROM SIGN is canonically equivalent and not a separate key.,UCD18;BIPM_SI_2026
+unit.nonsi.07,token,Physics — units,Accepted non-SI units (BIPM Table 8),ha,U+0068 U+0061,hectare,,extended,,,,,n/a,n/a,Unicode plain-text symbol is a sequence.,UCD18;BIPM_SI_2026
+unit.nonsi.08,token,Physics — units,Accepted non-SI units (BIPM Table 8),a,U+0061,are,,extended,,,,,n/a,n/a,,UCD18;BIPM_SI_2026
+unit.nonsi.09,token,Physics — units,Accepted non-SI units (BIPM Table 8),b,U+0062,barn,,extended,,,,,n/a,n/a,,UCD18;BIPM_SI_2026
+unit.nonsi.10,token,Physics — units,Accepted non-SI units (BIPM Table 8),l,U+006C,litre (lowercase el),,extended,,,,,n/a,n/a,,UCD18;BIPM_SI_2026
+unit.nonsi.11,token,Physics — units,Accepted non-SI units (BIPM Table 8),L,U+004C,litre (capital L),,standard,,,,,n/a,n/a,,UCD18;BIPM_SI_2026
+unit.nonsi.12,token,Physics — units,Accepted non-SI units (BIPM Table 8),t,U+0074,tonne,,standard,,,,,n/a,n/a,,UCD18;BIPM_SI_2026
+unit.nonsi.13,token,Physics — units,Accepted non-SI units (BIPM Table 8),bar,U+0062 U+0061 U+0072,bar,,standard,,,,,n/a,n/a,,UCD18;BIPM_SI_2026
+unit.nonsi.14,token,Physics — units,Accepted non-SI units (BIPM Table 8),Da,U+0044 U+0061,dalton,,standard,,,,,n/a,n/a,,UCD18;BIPM_SI_2026
+unit.nonsi.15,token,Physics — units,Accepted non-SI units (BIPM Table 8),au,U+0061 U+0075,astronomical unit,,standard,,,,,n/a,n/a,,UCD18;BIPM_SI_2026
+unit.nonsi.16,token,Physics — units,Accepted non-SI units (BIPM Table 8),eV,U+0065 U+0056,electronvolt,,mvp,,,,,n/a,n/a,,UCD18;BIPM_SI_2026
+unit.nonsi.17,token,Physics — units,Accepted non-SI units (BIPM Table 8),Np,U+004E U+0070,neper,,extended,,,,,n/a,n/a,,UCD18;BIPM_SI_2026
+unit.nonsi.18,token,Physics — units,Accepted non-SI units (BIPM Table 8),B,U+0042,bel,,extended,,,,,n/a,n/a,,UCD18;BIPM_SI_2026
+unit.nonsi.19,token,Physics — units,Accepted non-SI units (BIPM Table 8),dB,U+0064 U+0042,decibel,,extended,,,,,n/a,n/a,,UCD18;BIPM_SI_2026
+unit.nonsi.20,token,Physics — units,Accepted non-SI units (BIPM Table 8),var,U+0076 U+0061 U+0072,var,,extended,,,,,n/a,n/a,,UCD18;BIPM_SI_2026
+unit.nonsi.21,token,Physics — units,Accepted non-SI units (BIPM Table 8),Gal,U+0047 U+0061 U+006C,gal,,extended,,,,,n/a,n/a,,UCD18;BIPM_SI_2026
+unit.nonsi.22,token,Physics — units,Accepted non-SI units (BIPM Table 8),u,U+0075,unified atomic mass unit,,standard,,,,,n/a,n/a,,UCD18;BIPM_SI_2026

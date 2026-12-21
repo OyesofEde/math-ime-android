@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ink">#142A32</color>
+    <color name="ink_soft">#203941</color>
+    <color name="paper">#F3EFE6</color>
+    <color name="accent">#E45635</color>
+    <color name="accent_dark">#B83B20</color>
+    <color name="teal">#126C64</color>
+    <color name="teal_soft">#D4E0D9</color>
+    <color name="key_surface">#FCFAF3</color>
+    <color name="keyboard_base">#D7D2C5</color>
+    <color name="muted">#52636A</color>
+    <color name="white">#FFFFFF</color>
+</resources>
