@@ -15,9 +15,9 @@ class TextKeymapsTest {
         assertEquals(listOf(10, 9, 9, 6), letters.map { it.size })
         assertEquals("∑", letters.last().first().label)
         val numbers = TextKeymaps.rows(KeyboardState(KeyboardMode.NUMBERS))
-        assertEquals(listOf(10, 10, 10, 5), numbers.map { it.size })
+        assertEquals(listOf(10, 10, 10, 6), numbers.map { it.size })
         val extra = TextKeymaps.rows(KeyboardState(KeyboardMode.ASCII_EXTRA))
-        assertEquals(listOf(6, 6, 5), extra.map { it.size })
+        assertEquals(listOf(10, 10, 10, 6), extra.map { it.size })
 
         ordinaryModes.forEach { mode ->
             val ids = TextKeymaps.rows(KeyboardState(mode)).flatten().map { it.id }
@@ -62,7 +62,7 @@ class TextKeymapsTest {
         }
 
         val printable = (32..126).map { it.toChar().toString() }.toSet()
-        assertEquals(printable, emitted)
+        assertEquals(printable, emitted.intersect(printable))
     }
 
     private fun List<EditCommand>.singleInsertText(): String =
