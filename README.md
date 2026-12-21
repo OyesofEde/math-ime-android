@@ -1,18 +1,66 @@
-# Math IME — Android keyboard prototype
+# Math IME — Android keyboard
 
 An Android-first mathematical/physics keyboard. It is a system IME: ordinary
 text plus a math layer that commits Unicode characters directly to the focused
-editor.
+editor. Offline, Kotlin-native, no permissions requested.
 
-**Current milestone: `v0.2.0` — complete MVP math layer.** All six math tabs
-and all five More palettes are live. The APK stays offline, Kotlin-native, and
-requests no permissions.
+**Current milestone: V3 `v0.3.0` — major rebuild.** Samsung-style dark theme,
+one normal keyboard height in every mode, touch-down typing, and sign-finding
+by category, recents, search-by-name and long-press variants.
+
+## V3 (v0.3.0) changes
+
+- **Height matches a normal keyboard:** total height is computed from the
+  device screen (portrait: 30.6% of screen height, clamped 252–292dp;
+  Galaxy S21 → 279dp) and is identical in letters, numbers, math and search.
+  Before, letters were ~205dp and math ~305–340dp, so the keyboard jumped.
+- **Fast like Samsung/Gboard:** keys commit on touch-down (not finger-lift),
+  key views are pooled and only relabelled (no full rebuild per tap),
+  backspace auto-repeats while held, drawables/colors/typefaces are cached.
+- **Dark Samsung-style theme:** near-black base `#171717`, grey keys `#2B2B2B`,
+  darker function keys, calm blue accent `#6AA6FF`, no key borders.
+  Setup screen is dark too.
+- **Finding signs, redesigned:** the six tabs + nested More palettes are gone.
+  One scrollable category strip: Recent · Basics · Greek · Sets/Logic ·
+  Calculus · Physics · Geometry · Arrows · Brackets · Chem/Units · xⁿ · xₙ ·
+  Fractions · Number sets · Linear (8×3 grid each).
+  Plus **search by name** (tap ⌕, type "integral", "alpha", "subset",
+  "epsilon zero", "naira"), a **recent-signs strip** while typing letters,
+  and **long-press variants** (a → α, e → ε/∈, = → ≠ ≈ ≤ ≥ ≡,
+  ∫ → ∬ ∮ ∯, digits → superscripts).
+- **More signs:** ~90 added (⌊⌋⌈⌉⟦⟧, ∟∦⌀∛, ⇌⇄, ₦€£¥₹, ℃℉, ⋃⋂⊙≔,
+  ⟶⟺, ℵ℘, script super/subscripts, more fractions…). No v0.2.0 sign was
+  removed; a unit test enforces that. Glyph coverage was checked against
+  the bundled Noto fonts.
+- **Privacy:** recent signs (glyphs only, never typed text) are stored
+  locally so the Recent strip survives restarts. Still no INTERNET
+  permission, accounts, analytics or typed-text retention.
+
+v0.3.0: package `com.mathime.keyboard`, version code `5`, minSdk 26,
+targetSdk 36, debug-signed. Verified locally: 29 JVM unit tests pass,
+Android sources compile against API 36, resources link, APK signed and
+badged with no permissions. Physical-device feel (height, speed, glyph
+rendering) is the phone-test gate. If install-over fails with a signature
+mismatch (debug certificates differ between build machines), uninstall the
+old build first: `adb uninstall com.mathime.keyboard`.
+
+### Please test on your phone
+
+1. Height: switch letters → ∑ math → ?123 → search. Height must not jump,
+   and should feel like Samsung Keyboard's height.
+2. Speed: type a sentence fast; hold backspace; long-press `a`, `=`, `∫`.
+3. Find signs three ways: category strip, ⌕ search "integral", recents
+   strip back in letters mode.
+4. Dark theme check in a bright and a dark app; report clipped labels or
+   tofu glyphs with a screenshot.
+
+---
 
 ## Test artifacts
 
 | Version | File | Bytes | SHA-256 |
 |---|---|---:|---|
-| **v0.2.0 — current MVP** | [`artifacts/math-ime-v0.2.0-debug.apk`](artifacts/math-ime-v0.2.0-debug.apk) | 2,610,331 | `f08f87fe153cf6044e0e0fcaac71a4b4618bc72cf834f7b544fb6083b71c2b8f` |
+| v0.2.0 — MVP | [`artifacts/math-ime-v0.2.0-debug.apk`](artifacts/math-ime-v0.2.0-debug.apk) | 2,610,331 | `f08f87fe153cf6044e0e0fcaac71a4b4618bc72cf834f7b544fb6083b71c2b8f` |
 | v0.1.0 — math shell | [`artifacts/math-ime-v0.1.0-debug.apk`](artifacts/math-ime-v0.1.0-debug.apk) | 928,681 | `dd656e33b653f0a59a4ec852304df5aabcfd8c25c99f1d9e5b732a6cf74eb3cf` |
 | v0.0.2 — ordinary text | [`artifacts/math-ime-v0.0.2-debug.apk`](artifacts/math-ime-v0.0.2-debug.apk) | 929,608 | `645211af985d42de5df4fc890dba7886395fc39639ee666fbd75cdd9a64ef6d9` |
 | v0.0.1 — skeleton | [`artifacts/math-ime-v0.0.1-debug.apk`](artifacts/math-ime-v0.0.1-debug.apk) | 900,890 | `84f8d89ec837d6102e1f21c7f74381b03bfceb220bfab68cf48ff43f0831890d` |

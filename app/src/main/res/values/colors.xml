@@ -1,14 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="ink">#142A32</color>
-    <color name="ink_soft">#203941</color>
-    <color name="paper">#F3EFE6</color>
-    <color name="accent">#E45635</color>
-    <color name="accent_dark">#B83B20</color>
-    <color name="teal">#126C64</color>
-    <color name="teal_soft">#D4E0D9</color>
-    <color name="key_surface">#FCFAF3</color>
-    <color name="keyboard_base">#D7D2C5</color>
-    <color name="muted">#52636A</color>
+    <!-- V3 Samsung-style dark palette -->
+    <color name="ink">#F2F2F2</color>
+    <color name="ink_soft">#2B2B2B</color>
+    <color name="paper">#171717</color>
+    <color name="accent">#6AA6FF</color>
+    <color name="accent_dark">#6AA6FF</color>
+    <color name="teal">#6AA6FF</color>
+    <color name="teal_soft">#222222</color>
+    <color name="key_surface">#2B2B2B</color>
+    <color name="keyboard_base">#171717</color>
+    <color name="muted">#9E9E9E</color>
     <color name="white">#FFFFFF</color>
+    <color name="card">#222222</color>
+    <color name="divider">#2A2A2A</color>
 </resources>
