@@ -29,9 +29,18 @@ jobs:
 
       - name: Install Android 16 platform and build tools
         run: |
-          echo "ANDROID_HOME=${ANDROID_HOME:-$ANDROID_SDK_ROOT}"
-          yes | sdkmanager --licenses > /dev/null || true
-          sdkmanager "platforms;android-36" "build-tools;36.0.0" "platform-tools"
+          SDK="${ANDROID_HOME:-$ANDROID_SDK_ROOT}"
+          echo "Android SDK root: $SDK"
+          TOOLS="$SDK/cmdline-tools/latest/bin"
+          if [ ! -x "$TOOLS/sdkmanager" ]; then
+            TOOLS="$(dirname "$(find "$SDK" -type f -name sdkmanager | head -n 1)")"
+          fi
+          echo "sdkmanager directory: $TOOLS"
+          test -x "$TOOLS/sdkmanager"
+          echo "$TOOLS" >> "$GITHUB_PATH"
+          export PATH="$TOOLS:$PATH"
+          yes | "$TOOLS/sdkmanager" --licenses > /dev/null || true
+          "$TOOLS/sdkmanager" "platforms;android-36" "build-tools;36.0.0" "platform-tools"
 
       - name: Regenerate math catalog from approved keymap
         run: python3 tools/generate_math_catalog.py
