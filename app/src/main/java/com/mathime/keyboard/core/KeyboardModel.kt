@@ -1,37 +1,40 @@
 package com.mathime.keyboard.core
 
-/** The ordinary-text modes available before the math workspace lands in v0.1.0. */
+/**
+ * V3 (v0.3.0) keyboard model.
+ *
+ * One fixed keyboard height in every mode; sign-finding is one level of
+ * categories plus recents, search-by-name and long-press variants. The old
+ * six-tab rail with nested "More" palettes is gone.
+ */
 enum class KeyboardMode {
     LETTERS,
     NUMBERS,
     ASCII_EXTRA,
-    MATH
+    MATH,
+    SEARCH
 }
 
-/** Top-level math pages in the approved six-tab rail. */
-enum class MathTab(val key: String) {
-    BASICS("basics"),
-    GREEK("greek"),
-    SETS_LOGIC("sets_logic"),
-    CALCULUS("calculus"),
-    PHYSICS("physics"),
-    MORE("more");
+/** One-level math categories, in strip order. No nesting. */
+enum class MathCategory(val key: String, val label: String) {
+    RECENT("recent", "Recent"),
+    BASICS("basics", "Basics"),
+    GREEK("greek", "Greek"),
+    SETS_LOGIC("sets_logic", "Sets/Logic"),
+    CALCULUS("calculus", "Calculus"),
+    PHYSICS("physics", "Physics"),
+    GEOMETRY("geometry", "Geometry"),
+    ARROWS("arrows", "Arrows"),
+    BRACKETS("brackets", "Brackets"),
+    CHEM_UNITS("chem_units", "Chem/Units"),
+    SUPERSCRIPTS("superscripts", "xⁿ"),
+    SUBSCRIPTS("subscripts", "xₙ"),
+    FRACTIONS("fractions", "Fractions"),
+    NUMBER_SETS("number_sets", "Number sets"),
+    LINEAR("linear", "Linear");
 
     companion object {
-        fun fromKey(key: String): MathTab? = entries.firstOrNull { it.key == key }
-    }
-}
-
-/** Palettes inside the More tab, in generated display order. */
-enum class MorePalette(val key: String) {
-    SUPERSCRIPTS("powers_super"),
-    SUBSCRIPTS("powers_sub"),
-    LINEAR("linear"),
-    FRACTIONS("fractions"),
-    NUMBER_SETS("number_sets");
-
-    companion object {
-        fun fromKey(key: String): MorePalette? = entries.firstOrNull { it.key == key }
+        fun fromKey(key: String): MathCategory? = entries.firstOrNull { it.key == key }
     }
 }
 
@@ -56,18 +59,24 @@ enum class KeyRole {
 
 /**
  * A key is data. The controller interprets [KeyAction]; the UI only paints
- * [label] and reports [id] back when the key is tapped.
+ * [label] and reports [id] back when the key is touched.
  */
 sealed interface KeyAction {
+    /** Ordinary text (letters, digits, ASCII punctuation). */
     data class Insert(val text: String, val letter: Boolean = false) : KeyAction
+
+    /** A math sign/token: inserts and is remembered in recents (glyph only). */
+    data class InsertSign(val text: String) : KeyAction
+
     data class SwitchMode(val target: KeyboardMode) : KeyAction
-    data class SwitchMathTab(val tab: MathTab) : KeyAction
-    data class SelectMorePalette(val palette: MorePalette) : KeyAction
+    data class SwitchCategory(val category: MathCategory) : KeyAction
     data object ToggleGreekCase : KeyAction
     data object Shift : KeyAction
     data object Backspace : KeyAction
     data object Space : KeyAction
     data object Return : KeyAction
+    data object OpenSearch : KeyAction
+    data object CloseSearch : KeyAction
 }
 
 data class KeyDef(
@@ -79,16 +88,30 @@ data class KeyDef(
     val contentDescription: String = label
 )
 
-/** All state kept by the keyboard. It contains no target-app text. */
+/**
+ * All state kept by the keyboard. It contains no target-app text.
+ * [recents] holds glyph strings only (never typed text), most recent first.
+ * [searchQuery] is text typed into the keyboard's own sign search; it is
+ * discarded when search closes and never contains editor text.
+ */
 data class KeyboardState(
     val mode: KeyboardMode = KeyboardMode.LETTERS,
     val shift: ShiftState = ShiftState.OFF,
-    val mathTab: MathTab = MathTab.BASICS,
+    val category: MathCategory = MathCategory.BASICS,
     val greekUpper: Boolean = false,
-    val morePalette: MorePalette = MorePalette.SUPERSCRIPTS
+    val recents: List<String> = emptyList(),
+    val searchQuery: String = ""
 ) {
     val lettersUppercase: Boolean
         get() = mode == KeyboardMode.LETTERS && shift != ShiftState.OFF
+
+    companion object {
+        const val MAX_RECENTS = 12
+
+        /** MRU insert: dedup, newest first, capped. Pure and testable. */
+        fun withRecent(recents: List<String>, sign: String): List<String> =
+            (listOf(sign) + recents.filter { it != sign }).take(MAX_RECENTS)
+    }
 }
 
 /** Actions Android editors can request for their Enter key. */
@@ -102,10 +125,7 @@ enum class EditorAction {
     CUSTOM
 }
 
-/**
- * The small, Android-independent part of EditorInfo needed for v0.0.2.
- * `enterAction == null` means Enter should insert a newline.
- */
+/** The small, Android-independent part of EditorInfo the keyboard needs. */
 data class EditorContext(
     val enterAction: EditorAction? = null,
     val customActionId: Int? = null
@@ -115,6 +135,10 @@ data class EditorContext(
 sealed interface EditCommand {
     data class InsertText(val text: String) : EditCommand
     data object Backspace : EditCommand
+
+    /** Long-press variant: replace the just-committed base sign. */
+    data class ReplacePrevious(val text: String, val expectedBase: String) : EditCommand
+
     data class PerformEditorAction(val action: EditorAction, val customActionId: Int? = null) : EditCommand
 }
 
@@ -127,3 +151,21 @@ data class Transition(
     val state: KeyboardState,
     val commands: List<EditCommand> = emptyList()
 )
+
+/**
+ * Fixed keyboard height, in dp, as a function of the screen. This is the
+ * single source for the height invariant: every mode uses the same total.
+ * Portrait matches a normal keyboard (~31% of screen height, clamped);
+ * S21 (914dp tall) -> 279dp. Landscape is shorter because the screen is.
+ */
+object KeyboardHeight {
+    fun totalDp(screenHeightDp: Int, landscape: Boolean): Int =
+        if (landscape) {
+            (screenHeightDp * 0.52f).toInt().coerceIn(196, 236)
+        } else {
+            (screenHeightDp * 0.306f).toInt().coerceIn(252, 292)
+        }
+
+    const val STRIP_DP = 38
+    const val ROW_COUNT = 4
+}
