@@ -17,6 +17,7 @@ class AndroidTextEditor(private val service: InputMethodService) : TextEditor {
         when (command) {
             is EditCommand.InsertText -> commitText(command.text)
             EditCommand.Backspace -> deleteBackward()
+            is EditCommand.ReplacePrevious -> replacePrevious(command.text, command.expectedBase)
             is EditCommand.PerformEditorAction -> performEditorAction(command)
         }
     }
@@ -24,6 +25,26 @@ class AndroidTextEditor(private val service: InputMethodService) : TextEditor {
     private fun commitText(text: String) {
         // newCursorPosition = 1 places the caret after the committed text.
         service.currentInputConnection?.commitText(text, 1)
+    }
+
+    private fun replacePrevious(text: String, expectedBase: String) {
+        val connection = service.currentInputConnection ?: return
+        // Long-press variant: the base sign was committed on touch-down.
+        // Only replace if the editor still shows exactly that base right
+        // before an empty selection; otherwise no-op rather than guess
+        // (cursor may have moved, or the field may refuse reads).
+        val selection = connection.getSelectedText(0)
+        if (!selection.isNullOrEmpty()) return
+        val before = connection.getTextBeforeCursor(expectedBase.length, 0) ?: return
+        if (before.toString() != expectedBase) return
+        connection.beginBatchEdit()
+        try {
+            if (connection.deleteSurroundingText(expectedBase.length, 0)) {
+                connection.commitText(text, 1)
+            }
+        } finally {
+            connection.endBatchEdit()
+        }
     }
 
     private fun deleteBackward() {
