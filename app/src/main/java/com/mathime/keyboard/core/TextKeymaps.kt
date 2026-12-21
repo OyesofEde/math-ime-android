@@ -1,9 +1,8 @@
 package com.mathime.keyboard.core
 
 /**
- * v0.0.2 ordinary-text key map. It follows the approved research key map for
- * letters and ASCII punctuation. Math tabs are added through generated
- * keymaps in v0.1.0/v0.2.0; they are deliberately absent here.
+ * Ordinary-text key maps (letters, numbers, ASCII extra) plus the search
+ * typing rows. Math pages live in [MathCatalog].
  */
 object TextKeymaps {
 
@@ -30,131 +29,72 @@ object TextKeymaps {
         contentDescription = description
     )
 
-    private val shiftKey = KeyDef(
-        id = "letters.shift",
-        label = "⇧",
-        action = KeyAction.Shift,
-        weight = 1.42f,
-        role = KeyRole.ACTION,
-        contentDescription = "Shift"
-    )
+    private val shiftKey = KeyDef("letters.shift", "⇧", KeyAction.Shift, 1.42f, KeyRole.ACTION, "Shift")
+    private val backspaceKey = KeyDef("letters.backspace", "⌫", KeyAction.Backspace, 1.42f, KeyRole.ACTION, "Backspace")
+    private val spaceKey = KeyDef("letters.space", "space", KeyAction.Space, 3.0f, KeyRole.INPUT, "Space")
+    private val returnKey = KeyDef("letters.return", "↵", KeyAction.Return, 1.12f, KeyRole.RETURN, "Return")
 
-    private val lettersBackspace = KeyDef(
-        id = "letters.backspace",
-        label = "⌫",
-        action = KeyAction.Backspace,
-        weight = 1.42f,
-        role = KeyRole.ACTION,
-        contentDescription = "Backspace"
-    )
-
-    private val lettersSpace = KeyDef(
-        id = "letters.space",
-        label = "space",
-        action = KeyAction.Space,
-        weight = 3.0f,
-        contentDescription = "Space"
-    )
-
-    private val lettersReturn = KeyDef(
-        id = "letters.return",
-        label = "↵",
-        action = KeyAction.Return,
-        weight = 1.12f,
-        role = KeyRole.RETURN,
-        contentDescription = "Return"
-    )
-
-    private val lettersRows: List<List<KeyDef>> = listOf(
+    private val letterRows: List<List<KeyDef>> = listOf(
         "qwertyuiop".map(::letter),
         "asdfghjkl".map(::letter),
-        listOf(shiftKey) + "zxcvbnm".map(::letter) + lettersBackspace,
+        listOf(shiftKey) + "zxcvbnm".map(::letter) + backspaceKey
+    )
+
+    private val lettersRows: List<List<KeyDef>> = letterRows + listOf(
         listOf(
-            KeyDef(
-                id = "letters.math",
-                label = "∑",
-                action = KeyAction.SwitchMode(KeyboardMode.MATH),
-                weight = 1.12f,
-                role = KeyRole.ACCENT,
-                contentDescription = "Math symbols"
-            ),
+            KeyDef("letters.math", "∑", KeyAction.SwitchMode(KeyboardMode.MATH), 1.12f, KeyRole.ACCENT, "Math signs"),
             modeKey("letters.numbers", "?123", KeyboardMode.NUMBERS, "Numbers and punctuation", 1.22f),
             charKey("letters", ",", "Comma"),
-            lettersSpace,
+            spaceKey,
             charKey("letters", ".", "Full stop"),
-            lettersReturn
+            returnKey
         )
     )
 
-    private val toExtraKey = KeyDef(
-        id = "numbers.extra",
-        label = "=\\<",
-        action = KeyAction.SwitchMode(KeyboardMode.ASCII_EXTRA),
-        role = KeyRole.ACTION,
-        contentDescription = "More ASCII punctuation"
+    /** Search typing: same letters, bottom row closes search / edits query. */
+    private val searchRows: List<List<KeyDef>> = letterRows + listOf(
+        listOf(
+            KeyDef("search.close", "←", KeyAction.CloseSearch, 1.12f, KeyRole.ACTION, "Close sign search"),
+            KeyDef("search.space", "space", KeyAction.Space, 3.0f, KeyRole.INPUT, "Space in search"),
+            KeyDef("search.backspace", "⌫", KeyAction.Backspace, 1.15f, KeyRole.ACTION, "Delete search letter"),
+            KeyDef("search.return", "↵", KeyAction.Return, 1.12f, KeyRole.RETURN, "Insert first result")
+        )
     )
 
     private val numbersRows: List<List<KeyDef>> = listOf(
         "1234567890".map { charKey("numbers", it.toString(), "Digit $it") },
         listOf("-", "/", ":", ";", "(", ")", "$", "&", "@", "\"").map { charKey("numbers", it) },
-        listOf(".", ",", "?", "!", "'", "#", "%", "+", "=", "*").map { charKey("numbers", it) }
+        listOf(".", ",", "?", "!", "'", "#", "%", "+", "=", "*").map { charKey("numbers", it) },
+        listOf(
+            modeKey("numbers.letters", "ABC", KeyboardMode.LETTERS, "Letters", 1.15f),
+            modeKey("numbers.extra", "=\\<", KeyboardMode.ASCII_EXTRA, "More ASCII punctuation", 1.15f),
+            KeyDef("numbers.math", "∑", KeyAction.SwitchMode(KeyboardMode.MATH), 1.0f, KeyRole.ACCENT, "Math signs"),
+            KeyDef("numbers.space", "space", KeyAction.Space, 2.4f, KeyRole.INPUT, "Space"),
+            KeyDef("numbers.backspace", "⌫", KeyAction.Backspace, 1.15f, KeyRole.ACTION, "Backspace"),
+            KeyDef("numbers.return", "↵", KeyAction.Return, 1.12f, KeyRole.RETURN, "Return")
+        )
     )
 
     private val extraRows: List<List<KeyDef>> = listOf(
-        listOf("~", "\\", "|", "<", ">", "^").map { charKey("extra", it) },
-        listOf("_", "[", "]", "{", "}", "`").map { charKey("extra", it) }
-    )
-
-    private val lettersModeKey = modeKey("extra.letters", "ABC", KeyboardMode.LETTERS, "Letters")
-
-    private val toNumbersKey = KeyDef(
-        id = "extra.numbers",
-        label = "?123",
-        action = KeyAction.SwitchMode(KeyboardMode.NUMBERS),
-        weight = 1.15f,
-        role = KeyRole.ACTION,
-        contentDescription = "Numbers and punctuation"
-    )
-
-    private fun bottomRow(prefix: String, first: KeyDef, second: KeyDef): List<KeyDef> = listOf(
-        first,
-        second,
-        KeyDef(
-            id = "$prefix.space",
-            label = "space",
-            action = KeyAction.Space,
-            weight = 3.0f,
-            contentDescription = "Space"
-        ),
-        KeyDef(
-            id = "$prefix.backspace",
-            label = "⌫",
-            action = KeyAction.Backspace,
-            weight = 1.15f,
-            role = KeyRole.ACTION,
-            contentDescription = "Backspace"
-        ),
-        KeyDef(
-            id = "$prefix.return",
-            label = "↵",
-            action = KeyAction.Return,
-            weight = 1.15f,
-            role = KeyRole.RETURN,
-            contentDescription = "Return"
+        listOf("~", "\\", "|", "<", ">", "^", "_", "[", "]", "{").map { charKey("extra", it) },
+        listOf("}", "`", "₦", "€", "£", "¥", "•", "…", "—", "–").map { charKey("extra", it) },
+        listOf("«", "»", "‹", "›", "“", "”", "‘", "’", "©", "®").map { charKey("extra", it) },
+        listOf(
+            modeKey("extra.letters", "ABC", KeyboardMode.LETTERS, "Letters", 1.15f),
+            modeKey("extra.numbers", "?123", KeyboardMode.NUMBERS, "Numbers", 1.15f),
+            KeyDef("extra.math", "∑", KeyAction.SwitchMode(KeyboardMode.MATH), 1.0f, KeyRole.ACCENT, "Math signs"),
+            KeyDef("extra.space", "space", KeyAction.Space, 2.4f, KeyRole.INPUT, "Space"),
+            KeyDef("extra.backspace", "⌫", KeyAction.Backspace, 1.15f, KeyRole.ACTION, "Backspace"),
+            KeyDef("extra.return", "↵", KeyAction.Return, 1.12f, KeyRole.RETURN, "Return")
         )
     )
 
-    /** Rows including the bottom action row, in display order. */
+    /** Exactly four rows in every ordinary/search mode (height invariant). */
     fun rows(state: KeyboardState): List<List<KeyDef>> = when (state.mode) {
         KeyboardMode.LETTERS -> lettersRows
-        KeyboardMode.NUMBERS -> numbersRows + listOf(
-            bottomRow("numbers", lettersModeKey, toExtraKey)
-        )
-        KeyboardMode.ASCII_EXTRA -> extraRows + listOf(
-            bottomRow("extra", lettersModeKey, toNumbersKey)
-        )
-        // Math mode is served by MathCatalog/GeneratedMathCatalog, not this
-        // ordinary-text table. Keeping this branch explicit makes the split clear.
+        KeyboardMode.NUMBERS -> numbersRows
+        KeyboardMode.ASCII_EXTRA -> extraRows
+        KeyboardMode.SEARCH -> searchRows
         KeyboardMode.MATH -> emptyList()
     }
 
