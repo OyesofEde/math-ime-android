@@ -10,12 +10,12 @@ import com.mathime.keyboard.core.KeyboardState
 import com.mathime.keyboard.ui.KeyboardRootView
 
 /**
- * Android IME shell, V3.
+ * Android IME shell, V4 (v0.4.0).
  *
- * Keeps only transient UI state plus the recent-signs list. Recents are glyph
- * strings only (never typed text), stored locally in SharedPreferences so
- * the strip survives restarts. Nothing is logged, cached beyond that, or
- * sent over a network; the app has no INTERNET permission.
+ * Persists locally only: recent sign glyphs, favorite sign glyphs, and
+ * personal English word usage counts for word suggestion. Nothing is
+ * learned or recorded in password/incognito/no-learning fields. No
+ * INTERNET permission, no analytics, no typed editor text retained.
  */
 class MathImeService : InputMethodService(), KeyboardRootView.KeyEventListener {
 
@@ -25,12 +25,29 @@ class MathImeService : InputMethodService(), KeyboardRootView.KeyEventListener {
     private var state: KeyboardState = controller.initialState()
     private var editorContext: EditorContext = EditorContext()
     private var savedRecents: List<String> = emptyList()
+    private var savedFavorites: List<String> = emptyList()
+    private var savedPersonal: Map<String, Int> = emptyMap()
 
     override fun onCreate() {
         super.onCreate()
         textEditor = AndroidTextEditor(this)
-        savedRecents = loadRecents()
-        state = controller.initialState(savedRecents)
+        // Load prefs + warm fonts off the main thread (first-show budget).
+        Thread {
+            val recents = loadList(KEY_RECENTS)
+            val favorites = loadList(KEY_FAVORITES)
+            val personal = loadPersonal()
+            runCatching {
+                resources.getFont(com.mathime.keyboard.R.font.noto_sans_variable)
+                resources.getFont(com.mathime.keyboard.R.font.noto_sans_math_regular)
+            }
+            android.os.Handler(mainLooper).post {
+                savedRecents = recents
+                savedFavorites = favorites
+                savedPersonal = personal
+                state = controller.initialState(recents, favorites, personal, editorContext)
+                keyboardView?.render(state)
+            }
+        }.start()
     }
 
     override fun onCreateInputView(): View {
@@ -42,20 +59,26 @@ class MathImeService : InputMethodService(), KeyboardRootView.KeyEventListener {
         return view
     }
 
+    override fun onEvaluateFullscreenMode(): Boolean = false
+
     override fun onStartInputView(info: EditorInfo, restarting: Boolean) {
         super.onStartInputView(info, restarting)
-        // Only the Enter behavior is needed. Reset local mode/Shift for the
-        // newly focused editor; recents carry over, no target text is read.
         editorContext = EditorInfoMapper.map(info)
-        state = controller.initialState(savedRecents)
+        state = controller.initialState(savedRecents, savedFavorites, savedPersonal, editorContext)
         keyboardView?.render(state)
     }
 
     override fun onFinishInputView(finishingInput: Boolean) {
-        state = controller.initialState(savedRecents)
+        keyboardView?.cancelTimers()
+        state = controller.initialState(savedRecents, savedFavorites, savedPersonal, editorContext)
         editorContext = EditorContext()
         keyboardView?.render(state)
         super.onFinishInputView(finishingInput)
+    }
+
+    override fun onWindowHidden() {
+        keyboardView?.cancelTimers()
+        super.onWindowHidden()
     }
 
     override fun onKey(keyId: String) {
@@ -68,37 +91,64 @@ class MathImeService : InputMethodService(), KeyboardRootView.KeyEventListener {
         applyTransition(transition.state, transition.commands)
     }
 
+    override fun onToggleFavorite(sign: String) {
+        val transition = controller.handleToggleFavorite(state, sign)
+        applyTransition(transition.state, transition.commands)
+    }
+
     private fun applyTransition(
         next: KeyboardState,
         commands: List<com.mathime.keyboard.core.EditCommand>
     ) {
         state = next
-        if (next.recents != savedRecents) {
-            savedRecents = next.recents
-            saveRecents(savedRecents)
+        if (!next.privateMode) {
+            if (next.recents != savedRecents) {
+                savedRecents = next.recents
+                saveList(KEY_RECENTS, savedRecents)
+            }
+            if (next.favorites != savedFavorites) {
+                savedFavorites = next.favorites
+                saveList(KEY_FAVORITES, savedFavorites)
+            }
+            if (next.personalWords != savedPersonal) {
+                savedPersonal = next.personalWords
+                savePersonal(savedPersonal)
+            }
         }
         keyboardView?.render(state)
         commands.forEach(textEditor::execute)
     }
 
-    private fun loadRecents(): List<String> {
-        val raw = getSharedPreferences(PREFS, Context.MODE_PRIVATE)
-            .getString(KEY_RECENTS, null) ?: return emptyList()
+    private fun prefs() = getSharedPreferences(PREFS, Context.MODE_PRIVATE)
+
+    private fun loadList(key: String): List<String> {
+        val raw = prefs().getString(key, null) ?: return emptyList()
         return raw.split(SEPARATOR).filter { it.isNotEmpty() }
-            .take(KeyboardState.MAX_RECENTS)
     }
 
-    private fun saveRecents(recents: List<String>) {
-        getSharedPreferences(PREFS, Context.MODE_PRIVATE)
-            .edit()
-            .putString(KEY_RECENTS, recents.joinToString(SEPARATOR))
-            .apply()
+    private fun saveList(key: String, values: List<String>) {
+        prefs().edit().putString(key, values.joinToString(SEPARATOR)).apply()
+    }
+
+    private fun loadPersonal(): Map<String, Int> {
+        val raw = prefs().getString(KEY_PERSONAL, null) ?: return emptyMap()
+        return raw.split(SEPARATOR).mapNotNull { entry ->
+            val parts = entry.split("=")
+            val count = parts.getOrNull(1)?.toIntOrNull() ?: return@mapNotNull null
+            parts[0] to count
+        }.toMap()
+    }
+
+    private fun savePersonal(words: Map<String, Int>) {
+        val raw = words.entries.joinToString(SEPARATOR) { "${it.key}=${it.value}" }
+        prefs().edit().putString(KEY_PERSONAL, raw).apply()
     }
 
     private companion object {
         const val PREFS = "math_ime"
         const val KEY_RECENTS = "recent_signs"
-        // Unit separator: glyphs/tokens never contain it.
+        const val KEY_FAVORITES = "favorite_signs"
+        const val KEY_PERSONAL = "personal_words"
         const val SEPARATOR = "\u001F"
     }
 }
