@@ -5,9 +5,9 @@
     <string name="subtype_en_us">English (US) · Math IME</string>
 
     <!-- Setup screen -->
-    <string name="setup_eyebrow">MATH IME · ANDROID KEYBOARD · V3 · v0.3.0</string>
+    <string name="setup_eyebrow">MATH IME · ANDROID KEYBOARD · V4 · v0.4.0</string>
     <string name="setup_title">The whole math\nworkbench is here.</string>
-    <string name="setup_intro">V3 is a major rebuild: Samsung-style dark theme, one normal keyboard height in every mode, touch-down typing, and signs you can find by category, recents, search or long-press. No network permission.</string>
+    <string name="setup_intro">V4 adds English word suggestions (words only, on-device), faster diff rendering, slide-to-correct typing, favorites and adaptive spacing. Samsung-style dark, one normal height, no network permission.</string>
     <string name="setup_steps_heading">ENABLE IT IN THREE STEPS</string>
     <string name="setup_step_1_number">1</string>
     <string name="setup_step_1_title">Open keyboard settings</string>
@@ -20,11 +20,13 @@
     <string name="setup_step_3_body">Type an ordinary sentence, then tap ∑. Swipe the category strip, tap ⌕ and search “integral”, or long-press a letter: a gives α. Try λ, ε₀, k_B, ℝ, ∮, x² and ½.</string>
     <string name="open_keyboard_settings">Open keyboard settings</string>
     <string name="choose_keyboard">Choose keyboard</string>
+    <string name="clear_learned">Clear learned words</string>
+    <string name="clear_learned_done">Learned words cleared</string>
     <string name="open_settings_unavailable">Could not open keyboard settings on this device. Open Settings manually and look for Languages &amp; input or On-screen keyboard.</string>
     <string name="choose_keyboard_unavailable">Could not open the keyboard picker. Open any text field and use the keyboard switcher in the navigation bar.</string>
     <string name="setup_included_heading">IN THIS BUILD</string>
-    <string name="setup_included_body">✓ Fast ordinary typing: touch-down commit, backspace hold-repeat, long-press variants\n✓ One-level categories: Basics · Greek · Sets/Logic · Calculus · Physics · Geometry · Arrows · Brackets · Chem/Units · xⁿ · xₙ · Fractions · Number sets · Linear\n✓ Find signs by search name, recent signs strip, or long-press (a → α, = → ≠ ≈ ≤ ≥)\n✓ Dark Samsung-style theme · same height as a normal keyboard on your device\n✓ Noto fonts bundled · no INTERNET permission · recent signs (glyphs only) stay on this phone</string>
+    <string name="setup_included_body">✓ Fast ordinary typing: commit on release with slide correction, backspace hold-repeat, long-press variants\n✓ One-level categories: Basics · Greek · Sets/Logic · Calculus · Physics · Geometry · Arrows · Brackets · Chem/Units · xⁿ · xₙ · Fractions · Number sets · Linear\n✓ Find signs by search name, recent signs strip, or long-press (a → α, = → ≠ ≈ ≤ ≥)\n✓ Dark Samsung-style theme · same height as a normal keyboard on your device\n✓ Noto fonts bundled · no INTERNET permission · recent/favorite signs and learned English words stay on this phone; nothing learned in password fields</string>
     <string name="setup_next_heading">PRIVACY, PLAINLY</string>
-    <string name="setup_next_body">This keyboard stores only your recent math signs (the glyphs themselves) on the phone, so the Recent strip works. It never stores what you type, has no accounts, no analytics and no INTERNET permission.</string>
+    <string name="setup_next_body">This keyboard stores recent/favorite math signs and counts of English words you accept from suggestions, on the phone only. Nothing is learned in password or incognito fields. No accounts, no analytics, no INTERNET permission. Clear learned words above anytime.</string>
     <string name="setup_footer">Prototype · Unicode 18.0.0 inventory ready · Android API 26+</string>
 </resources>
