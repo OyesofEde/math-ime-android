@@ -18,7 +18,7 @@ class KeyboardControllerTest {
         assertEquals(ShiftState.OFF, initial.shift)
         val result = press(initial, "letters.q")
         assertEquals(listOf<EditCommand>(EditCommand.InsertText("q")), result.commands)
-        assertEquals(initial, result.state)
+        assertEquals(initial.copy(currentWord = "q"), result.state)
     }
 
     @Test
@@ -168,12 +168,12 @@ class KeyboardControllerTest {
     }
 
     @Test
-    fun `keyboard state never contains typed text`() {
+    fun `keyboard state holds only current word for suggestions`() {
         var state = initial
         "hello".forEach { ch ->
             val result = press(state, "letters.$ch")
             state = result.state
         }
-        assertEquals(KeyboardState(), state)
+        assertEquals(KeyboardState(currentWord = "hello"), state)
     }
 }
