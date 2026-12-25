@@ -23,7 +23,8 @@ class MathV3Test {
         assertEquals(196, KeyboardHeight.totalDp(320, landscape = true))
         assertEquals(236, KeyboardHeight.totalDp(600, landscape = true))
         // Structure is mode-independent: strip + 4 rows everywhere.
-        assertEquals(38, KeyboardHeight.STRIP_DP)
+        assertEquals(40, KeyboardHeight.STRIP_DP)
+        assertEquals(32, KeyboardHeight.stripDp(landscape = true))
         assertEquals(4, KeyboardHeight.ROW_COUNT)
         for (mode in KeyboardMode.entries) {
             val state = KeyboardState(mode = mode)
@@ -41,9 +42,9 @@ class MathV3Test {
         val labels = MathCatalog.categoryKeys().map { it.label }
         assertEquals(
             listOf(
-                "Recent", "Basics", "Greek", "Sets/Logic", "Calculus", "Physics",
-                "Geometry", "Arrows", "Brackets", "Chem/Units", "xⁿ", "xₙ",
-                "Fractions", "Number sets", "Linear"
+                "Recent", "★ Favorites", "± Basics", "π Greek", "∈ Sets/Logic",
+                "∫ Calculus", "ℏ Physics", "∠ Geometry", "→ Arrows", "⟨⟩ Brackets",
+                "⇌ Chem/Units", "xⁿ", "xₙ", "Fractions", "ℝ Number sets", "⊗ Linear"
             ),
             labels
         )
@@ -61,7 +62,7 @@ class MathV3Test {
     @Test
     fun `every sign key inserts exactly its label and joins recents`() {
         for (category in MathCategory.entries) {
-            if (category == MathCategory.RECENT) continue
+            if (category == MathCategory.RECENT || category == MathCategory.FAVORITES) continue
             val state = mathState(category)
             for (row in MathCatalog.symbolRows(state)) {
                 for (key in row) {
@@ -165,9 +166,9 @@ class MathV3Test {
     fun `long press variants replace base and reject unknown variants`() {
         val state = KeyboardState()
         val t = controller.handleVariant(state, "a", "α")
-        val cmd = t.commands.single() as EditCommand.ReplacePrevious
+        // v0.4 commit-on-UP: base never committed, variant inserts directly.
+        val cmd = t.commands.single() as EditCommand.InsertText
         assertEquals("α", cmd.text)
-        assertEquals("a", cmd.expectedBase)
         assertEquals("α", t.state.recents.first())
         val bad = controller.handleVariant(state, "a", "not-a-variant")
         assertTrue(bad.commands.isEmpty())
