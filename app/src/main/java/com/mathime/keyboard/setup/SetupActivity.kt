@@ -31,6 +31,11 @@ class SetupActivity : Activity() {
         findViewById<Button>(R.id.chooseKeyboard).setOnClickListener {
             chooseKeyboard()
         }
+        findViewById<Button>(R.id.clearLearned).setOnClickListener {
+            getSharedPreferences("math_ime", MODE_PRIVATE).edit()
+                .remove("personal_words").apply()
+            showToast(R.string.clear_learned_done)
+        }
     }
 
     private fun applySystemBarInsets(root: View) {
