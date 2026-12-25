@@ -10,14 +10,16 @@ object TextKeymaps {
         id = "letters.$ch",
         label = ch.toString(),
         action = KeyAction.Insert(ch.toString(), letter = true),
-        contentDescription = "Letter $ch"
+        contentDescription = "Letter $ch",
+        hasVariants = true
     )
 
     private fun charKey(prefix: String, value: String, description: String = value) = KeyDef(
         id = "$prefix.${value.ifBlank { "blank" }}",
         label = value,
         action = KeyAction.Insert(value),
-        contentDescription = description
+        contentDescription = description,
+        hasVariants = MathCatalog.variantsFor(value).isNotEmpty()
     )
 
     private fun modeKey(id: String, label: String, target: KeyboardMode, description: String, weight: Float = 1f) = KeyDef(
@@ -90,7 +92,19 @@ object TextKeymaps {
     )
 
     /** Exactly four rows in every ordinary/search mode (height invariant). */
-    fun rows(state: KeyboardState): List<List<KeyDef>> = when (state.mode) {
+    fun rows(state: KeyboardState): List<List<KeyDef>> {
+        val base = baseRows(state)
+        if (state.enterLabel == "↵" || state.mode == KeyboardMode.SEARCH) return base
+        return base.map { row ->
+            row.map { key ->
+                if (key.action == KeyAction.Return) {
+                    key.copy(label = state.enterLabel, contentDescription = state.enterLabel)
+                } else key
+            }
+        }
+    }
+
+    private fun baseRows(state: KeyboardState): List<List<KeyDef>> = when (state.mode) {
         KeyboardMode.LETTERS -> lettersRows
         KeyboardMode.NUMBERS -> numbersRows
         KeyboardMode.ASCII_EXTRA -> extraRows
