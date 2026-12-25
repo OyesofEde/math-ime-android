@@ -12,10 +12,11 @@ object EditorInfoMapper {
 
     fun map(info: EditorInfo): EditorContext {
         val options = info.imeOptions
+        val privateMode = isPrivate(info)
         // Multiline editors set this flag: Enter must remain a newline even if
         // an action was also suggested by the editor.
         if ((options and EditorInfo.IME_FLAG_NO_ENTER_ACTION) != 0) {
-            return EditorContext()
+            return EditorContext(privateMode = privateMode)
         }
         val masked = options and EditorInfo.IME_MASK_ACTION
         val action = when (masked) {
@@ -29,9 +30,38 @@ object EditorInfoMapper {
             EditorInfo.IME_ACTION_PREVIOUS -> EditorAction.PREVIOUS
             else -> if (info.actionId != 0) EditorAction.CUSTOM else null
         }
+        val label = info.actionLabel?.toString()?.takeIf { it.isNotBlank() } ?: when (action) {
+            EditorAction.GO -> "Go"
+            EditorAction.SEARCH -> "Search"
+            EditorAction.SEND -> "Send"
+            EditorAction.NEXT -> "Next"
+            EditorAction.DONE -> "Done"
+            EditorAction.PREVIOUS -> "Prev"
+            else -> "↵"
+        }
         return EditorContext(
             enterAction = action,
-            customActionId = if (action == EditorAction.CUSTOM) info.actionId else null
+            customActionId = if (action == EditorAction.CUSTOM) info.actionId else null,
+            privateMode = privateMode,
+            enterLabel = label
         )
+    }
+
+    /** Password / incognito / no-personalized-learning: learn nothing. */
+    private fun isPrivate(info: EditorInfo): Boolean {
+        if ((info.imeOptions and EditorInfo.IME_FLAG_NO_PERSONALIZED_LEARNING) != 0) return true
+        val type = info.inputType
+        val cls = type and android.text.InputType.TYPE_MASK_CLASS
+        val variation = type and android.text.InputType.TYPE_MASK_VARIATION
+        return when (cls) {
+            android.text.InputType.TYPE_CLASS_TEXT -> variation in intArrayOf(
+                android.text.InputType.TYPE_TEXT_VARIATION_PASSWORD,
+                android.text.InputType.TYPE_TEXT_VARIATION_VISIBLE_PASSWORD,
+                android.text.InputType.TYPE_TEXT_VARIATION_WEB_PASSWORD
+            )
+            android.text.InputType.TYPE_CLASS_NUMBER ->
+                variation == android.text.InputType.TYPE_NUMBER_VARIATION_PASSWORD
+            else -> false
+        }
     }
 }
