@@ -14,10 +14,20 @@ import com.mathime.keyboard.core.TextEditor
 class AndroidTextEditor(private val service: InputMethodService) : TextEditor {
 
     override fun execute(command: EditCommand) {
+        try {
+            executeInner(command)
+        } catch (e: RuntimeException) {
+            // Editor died mid-call (RemoteException surfaces wrapped); never
+            // crash the IME for a dead editor.
+        }
+    }
+
+    private fun executeInner(command: EditCommand) {
         when (command) {
             is EditCommand.InsertText -> commitText(command.text)
             EditCommand.Backspace -> deleteBackward()
             is EditCommand.ReplacePrevious -> replacePrevious(command.text, command.expectedBase)
+            is EditCommand.ReplaceWord -> replaceWord(command.text, command.deleteCount)
             is EditCommand.PerformEditorAction -> performEditorAction(command)
         }
     }
@@ -25,6 +35,15 @@ class AndroidTextEditor(private val service: InputMethodService) : TextEditor {
     private fun commitText(text: String) {
         // newCursorPosition = 1 places the caret after the committed text.
         service.currentInputConnection?.commitText(text, 1)
+    }
+
+    private fun replaceWord(text: String, deleteCount: Int) {
+        val connection = service.currentInputConnection ?: return
+        if (deleteCount > 0) {
+            val deleted = connection.deleteSurroundingTextInCodePoints(deleteCount, 0)
+            if (!deleted) connection.deleteSurroundingText(deleteCount, 0)
+        }
+        connection.commitText(text, 1)
     }
 
     private fun replacePrevious(text: String, expectedBase: String) {
