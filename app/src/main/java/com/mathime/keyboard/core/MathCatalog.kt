@@ -105,6 +105,7 @@ object MathCatalog {
         if (state.mode != KeyboardMode.MATH) return emptyList()
         val grid: List<List<String>> = when (state.category) {
             MathCategory.RECENT -> state.recents.chunked(COLUMNS)
+            MathCategory.FAVORITES -> state.favorites.chunked(COLUMNS)
             MathCategory.GREEK -> if (state.greekUpper) greekUpper else greekLower
             else -> pages[state.category].orEmpty()
         }
@@ -115,7 +116,8 @@ object MathCatalog {
                     id = "math.${state.category.key}.$rowIndex.$colIndex",
                     label = value,
                     action = KeyAction.InsertSign(value),
-                    contentDescription = "Insert ${nameOf(value)}"
+                    contentDescription = "Insert ${nameOf(value)}",
+                    hasVariants = variantsFor(value).isNotEmpty()
                 )
             }
         }
@@ -143,10 +145,19 @@ object MathCatalog {
     }
 
     /** Category chip keys for the strip, in display order. */
+    private val categoryGlyphs = mapOf(
+        MathCategory.BASICS to "±", MathCategory.GREEK to "π",
+        MathCategory.SETS_LOGIC to "∈", MathCategory.CALCULUS to "∫",
+        MathCategory.PHYSICS to "ℏ", MathCategory.GEOMETRY to "∠",
+        MathCategory.ARROWS to "→", MathCategory.BRACKETS to "⟨⟩",
+        MathCategory.CHEM_UNITS to "⇌", MathCategory.NUMBER_SETS to "ℝ",
+        MathCategory.LINEAR to "⊗"
+    )
+
     fun categoryKeys(): List<KeyDef> = MathCategory.entries.map { category ->
         KeyDef(
             id = "cat.${category.key}",
-            label = category.label,
+            label = categoryGlyphs[category]?.let { "$it ${category.label}" } ?: category.label,
             action = KeyAction.SwitchCategory(category),
             role = KeyRole.ACTION,
             contentDescription = "Show ${category.label} signs"
@@ -171,18 +182,18 @@ object MathCatalog {
         fun n(text: String, name: String, vararg aliases: String) {
             put(text, name to aliases.toList())
         }
-        n("+", "plus"); n("−", "minus", "subtract"); n("×", "times", "multiply", "cross")
+        n("+", "plus"); n("−", "minus", "subtract"); n("×", "times", "multiply", "cross", "x")
         n("÷", "divide", "division"); n("±", "plus minus", "plus or minus"); n("∓", "minus plus")
         n("·", "dot", "middle dot", "middot"); n("=", "equals", "equal")
-        n("≠", "not equal", "not equals", "neq"); n("≈", "approximately", "approx", "almost equal")
-        n("≤", "less than or equal", "leq"); n("≥", "greater than or equal", "geq")
+        n("≠", "not equal", "not equals", "neq", "!="); n("≈", "approximately", "approx", "almost equal", "~=")
+        n("≤", "less than or equal", "leq", "<="); n("≥", "greater than or equal", "geq", ">=")
         n("∝", "proportional", "propto"); n("≪", "much less", "ll"); n("≫", "much greater", "gg")
         n("≡", "identical", "equivalent", "equiv", "congruent mod"); n("≅", "congruent", "cong")
         n("∼", "similar", "tilde", "sim", "distributed"); n("∞", "infinity", "infinite", "infty")
         n("√", "square root", "sqrt", "root"); n("∛", "cube root"); n("∜", "fourth root")
         n("°", "degree", "degrees"); n("%", "percent"); n("‰", "per mille", "permille")
         n("⁄", "fraction slash")
-        n("∈", "in", "element", "belongs", "member"); n("∉", "not in", "not element")
+        n("∈", "in", "element", "belongs", "member"); n("∉", "not in", "not element", "notin")
         n("∋", "contains", "ni"); n("∌", "does not contain"); n("∅", "empty set", "null set", "emptyset")
         n("∖", "set minus", "difference"); n("∩", "intersection", "cap"); n("∪", "union", "cup")
         n("⊂", "subset", "proper subset"); n("⊃", "superset"); n("⊆", "subset or equal", "subseteq")
@@ -190,7 +201,7 @@ object MathCatalog {
         n("⋃", "big union", "n-ary union"); n("⋂", "big intersection", "n-ary intersection")
         n("¬", "not", "negation"); n("∀", "for all", "forall"); n("∃", "exists", "there exists")
         n("∄", "not exists"); n("∧", "and", "wedge", "logical and"); n("∨", "or", "vee", "logical or")
-        n("∴", "therefore"); n("∵", "because"); n("⇒", "implies", "implication")
+        n("∴", "therefore"); n("∵", "because"); n("⇒", "implies", "implication", "=>")
         n("⇔", "if and only if", "iff", "equivalent arrow"); n("⇐", "implied by")
         n("∂", "partial", "partial derivative", "del"); n("∇", "nabla", "gradient", "del operator")
         n("∆", "delta increment", "laplacian", "change"); n("′", "prime", "derivative")
@@ -216,7 +227,7 @@ object MathCatalog {
         n("◯", "circle"); n("□", "square", "box", "qed box"); n("⌒", "arc")
         n("⌓", "segment"); n("⌀", "diameter"); n("∶", "ratio"); n("∷", "proportion")
         n("✓", "check", "tick"); n("★", "star")
-        n("→", "right arrow", "to", "maps"); n("←", "left arrow"); n("↑", "up arrow")
+        n("→", "right arrow", "to", "maps", "->"); n("←", "left arrow", "<-"); n("↑", "up arrow")
         n("↓", "down arrow"); n("↔", "left right arrow"); n("↕", "up down arrow")
         n("↦", "maps to", "mapsto"); n("⟶", "long right arrow"); n("⟵", "long left arrow")
         n("⟷", "long left right arrow"); n("⟹", "long implies"); n("⟺", "long iff")
@@ -286,7 +297,7 @@ object MathCatalog {
      * then substring. Empty query returns recents-friendly basics.
      */
     fun search(query: String, limit: Int = 24): List<Sign> {
-        val q = query.trim().lowercase()
+        val q = query.trim().lowercase().removePrefix("\\")
         if (q.isEmpty()) return emptyList()
         fun score(sign: Sign): Int {
             val fields = listOf(sign.name) + sign.aliases
