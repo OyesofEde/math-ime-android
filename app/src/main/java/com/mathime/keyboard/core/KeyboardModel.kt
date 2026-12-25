@@ -1,7 +1,7 @@
 package com.mathime.keyboard.core
 
 /**
- * V3 (v0.3.0) keyboard model.
+ * V4 (v0.4.0) keyboard model.
  *
  * One fixed keyboard height in every mode; sign-finding is one level of
  * categories plus recents, search-by-name and long-press variants. The old
@@ -18,6 +18,7 @@ enum class KeyboardMode {
 /** One-level math categories, in strip order. No nesting. */
 enum class MathCategory(val key: String, val label: String) {
     RECENT("recent", "Recent"),
+    FAVORITES("favorites", "★ Favorites"),
     BASICS("basics", "Basics"),
     GREEK("greek", "Greek"),
     SETS_LOGIC("sets_logic", "Sets/Logic"),
@@ -85,7 +86,8 @@ data class KeyDef(
     val action: KeyAction,
     val weight: Float = 1f,
     val role: KeyRole = KeyRole.INPUT,
-    val contentDescription: String = label
+    val contentDescription: String = label,
+    val hasVariants: Boolean = false
 )
 
 /**
@@ -100,13 +102,22 @@ data class KeyboardState(
     val category: MathCategory = MathCategory.BASICS,
     val greekUpper: Boolean = false,
     val recents: List<String> = emptyList(),
-    val searchQuery: String = ""
+    val searchQuery: String = "",
+    val favorites: List<String> = emptyList(),
+    /** Word being typed with this keyboard (letters only); never read from editor. */
+    val currentWord: String = "",
+    /** Personal word usage counts, learned locally; empty in private fields. */
+    val personalWords: Map<String, Int> = emptyMap(),
+    val privateMode: Boolean = false,
+    val enterLabel: String = "↵"
 ) {
     val lettersUppercase: Boolean
         get() = mode == KeyboardMode.LETTERS && shift != ShiftState.OFF
 
     companion object {
         const val MAX_RECENTS = 12
+        const val MAX_FAVORITES = 8
+        const val MAX_PERSONAL_WORDS = 200
 
         /** MRU insert: dedup, newest first, capped. Pure and testable. */
         fun withRecent(recents: List<String>, sign: String): List<String> =
@@ -128,7 +139,9 @@ enum class EditorAction {
 /** The small, Android-independent part of EditorInfo the keyboard needs. */
 data class EditorContext(
     val enterAction: EditorAction? = null,
-    val customActionId: Int? = null
+    val customActionId: Int? = null,
+    val privateMode: Boolean = false,
+    val enterLabel: String = "↵"
 )
 
 /** Commands are the only way this keyboard can affect a target editor. */
@@ -138,6 +151,9 @@ sealed interface EditCommand {
 
     /** Long-press variant: replace the just-committed base sign. */
     data class ReplacePrevious(val text: String, val expectedBase: String) : EditCommand
+
+    /** Word suggestion: delete [deleteCount] code points, insert [text]. */
+    data class ReplaceWord(val text: String, val deleteCount: Int) : EditCommand
 
     data class PerformEditorAction(val action: EditorAction, val customActionId: Int? = null) : EditCommand
 }
@@ -166,6 +182,23 @@ object KeyboardHeight {
             (screenHeightDp * 0.306f).toInt().coerceIn(252, 292)
         }
 
-    const val STRIP_DP = 38
+    const val STRIP_DP = 40
+    const val STRIP_LANDSCAPE_DP = 32
     const val ROW_COUNT = 4
+    const val MAX_CONTENT_WIDTH_DP = 620
+
+    fun stripDp(landscape: Boolean): Int = if (landscape) STRIP_LANDSCAPE_DP else STRIP_DP
+
+    /** Adaptive horizontal key gap by available width (Luna+Savant). */
+    fun gapDp(widthDp: Int): Int = when {
+        widthDp < 360 -> 2
+        widthDp < 412 -> 3
+        else -> 4
+    }
+
+    fun sidePaddingDp(widthDp: Int): Int = when {
+        widthDp < 360 -> 2
+        widthDp < 412 -> 4
+        else -> 5
+    }
 }
