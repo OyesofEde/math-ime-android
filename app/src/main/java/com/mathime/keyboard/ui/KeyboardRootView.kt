@@ -4,7 +4,9 @@ import android.content.Context
 import android.graphics.Color
 import android.graphics.Typeface
 import android.graphics.drawable.GradientDrawable
+import android.graphics.drawable.LayerDrawable
 import android.graphics.drawable.StateListDrawable
+import android.os.Build
 import android.os.Handler
 import android.os.Looper
 import android.util.AttributeSet
@@ -13,6 +15,7 @@ import android.view.Gravity
 import android.view.HapticFeedbackConstants
 import android.view.MotionEvent
 import android.view.View
+import android.view.ViewConfiguration
 import android.widget.HorizontalScrollView
 import android.widget.LinearLayout
 import android.widget.PopupWindow
@@ -27,15 +30,16 @@ import com.mathime.keyboard.core.KeyboardState
 import com.mathime.keyboard.core.MathCatalog
 import com.mathime.keyboard.core.ShiftState
 import com.mathime.keyboard.core.TextKeymaps
+import com.mathime.keyboard.core.WordEngine
 import java.util.Locale
 
 /**
- * V3 keyboard view: Samsung-style dark theme, one fixed height in every mode,
- * touch-down commit, pooled key views (bind-only render, no rebuilds),
- * backspace auto-repeat and long-press variant trays.
- *
- * It paints an immutable [KeyboardState] and reports semantic key ids.
- * It never calls InputConnection and never stores target text.
+ * V4 keyboard view. Samsung-style dark, one fixed height, pooled views with
+ * diff-only binding, feedback on touch-DOWN + commit on UP with slide-to-
+ * adjacent correction (ACTION_CANCEL never commits), backspace on DOWN with
+ * accelerating repeat, prebuilt long-press variant tray, adaptive spacing,
+ * word-suggestion strip in letters mode, favorites pinning by long-press.
+ * Never calls InputConnection; never stores target text.
  */
 class KeyboardRootView @JvmOverloads constructor(
     context: Context,
@@ -45,17 +49,17 @@ class KeyboardRootView @JvmOverloads constructor(
     interface KeyEventListener {
         fun onKey(keyId: String)
         fun onVariant(baseText: String, variantText: String)
+        fun onToggleFavorite(sign: String)
     }
 
     var keyEventListener: KeyEventListener? = null
 
-    // Samsung One UI dark look-alike palette (worker spec, calm, no strokes).
     private object Palette {
         val BG = Color.parseColor("#171717")
         val KEY = Color.parseColor("#2B2B2B")
-        val KEY_PRESSED = Color.parseColor("#3A3A3A")
+        val KEY_PRESSED = Color.parseColor("#484848")
         val FUNCTION = Color.parseColor("#222222")
-        val FUNCTION_PRESSED = Color.parseColor("#303030")
+        val FUNCTION_PRESSED = Color.parseColor("#383838")
         val CHIP_OFF = Color.parseColor("#1F1F1F")
         val CHIP_ON = Color.parseColor("#343434")
         val ACCENT = Color.parseColor("#6AA6FF")
@@ -66,16 +70,16 @@ class KeyboardRootView @JvmOverloads constructor(
     }
 
     private val density = resources.displayMetrics.density
+    private val touchSlop = ViewConfiguration.get(context).scaledTouchSlop
     private val bodyTypeface: Typeface by lazy { resources.getFont(R.font.noto_sans_variable) }
     private val mathTypeface: Typeface by lazy { resources.getFont(R.font.noto_sans_math_regular) }
     private val handler = Handler(Looper.getMainLooper())
 
-    // Cached drawables: created once, shared by every pooled key.
     private val keyBg by lazy { stateBg(Palette.KEY, Palette.KEY_PRESSED, 8) }
     private val functionBg by lazy { stateBg(Palette.FUNCTION, Palette.FUNCTION_PRESSED, 8) }
     private val returnBg by lazy { stateBg(Palette.RETURN_BG, Palette.RETURN_PRESSED, 8) }
-    private val chipOffBg by lazy { stateBg(Palette.CHIP_OFF, Palette.CHIP_ON, 14) }
-    private val chipOnBg by lazy { stateBg(Palette.CHIP_ON, Palette.KEY_PRESSED, 14) }
+    private val chipOffBg by lazy { stateBg(Palette.CHIP_OFF, Palette.CHIP_ON, 16) }
+    private val chipOnBg by lazy { stateBg(Palette.CHIP_ON, Palette.KEY_PRESSED, 16) }
     private val trayBg by lazy {
         GradientDrawable().apply {
             setColor(Color.parseColor("#242424"))
@@ -84,9 +88,10 @@ class KeyboardRootView @JvmOverloads constructor(
     }
 
     private var renderedState: KeyboardState? = null
-    private var variantPopup: PopupWindow? = null
+    private var gapPx = dp(3)
+    private var landscape = false
 
-    // Pooled structure, built once: strip + 4 rows x up to 10 keys.
+    private val strip: LinearLayout
     private val stripScroll = HorizontalScrollView(context).apply {
         isHorizontalScrollBarEnabled = false
         overScrollMode = OVER_SCROLL_NEVER
@@ -96,16 +101,40 @@ class KeyboardRootView @JvmOverloads constructor(
     private val chipPool = ArrayList<TextView>()
     private val rowViews = ArrayList<LinearLayout>()
     private val keyPool = ArrayList<ArrayList<TextView>>()
+    private val boundSignature = HashMap<View, String>()
+
+    // Prebuilt variant tray (bind only on long-press).
+    private val trayCells = ArrayList<TextView>()
+    private val tray: LinearLayout
+    private val variantPopup: PopupWindow
+    private var trayBaseText: String = ""
+
+    private data class KeyBinding(val key: KeyDef, val displayText: String)
+
+    private class Pending(
+        var view: TextView,
+        var binding: KeyBinding?,
+        val isChip: Boolean,
+        var downX: Float,
+        var downY: Float,
+        var longPressed: Boolean = false,
+        var repeat: Runnable? = null,
+        var variantTimer: Runnable? = null
+    )
+
+    private val pending = HashMap<Int, Pending>()
+    private var lastTouchUpMs = 0L
 
     init {
         orientation = VERTICAL
+        layoutDirection = LAYOUT_DIRECTION_LTR
+        textDirection = TEXT_DIRECTION_LTR
         setBackgroundColor(Palette.BG)
         setPadding(dp(4), dp(4), dp(4), dp(6))
         isFocusable = false
         isFocusableInTouchMode = false
 
-        // Strip: [search/close button][scrollable chips]
-        val strip = LinearLayout(context).apply {
+        strip = LinearLayout(context).apply {
             orientation = HORIZONTAL
             layoutParams = LayoutParams(LayoutParams.MATCH_PARENT, dp(KeyboardHeight.STRIP_DP))
             gravity = Gravity.CENTER_VERTICAL
@@ -124,7 +153,7 @@ class KeyboardRootView @JvmOverloads constructor(
             stripRow.addView(chip)
         }
 
-        repeat(KeyboardHeight.ROW_COUNT) { rowIndex ->
+        repeat(KeyboardHeight.ROW_COUNT) {
             val row = LinearLayout(context).apply {
                 orientation = HORIZONTAL
                 layoutParams = LayoutParams(LayoutParams.MATCH_PARENT, 0, 1f).apply {
@@ -141,16 +170,49 @@ class KeyboardRootView @JvmOverloads constructor(
             rowViews += row
             addView(row)
         }
+
+        tray = LinearLayout(context).apply {
+            orientation = HORIZONTAL
+            background = trayBg
+            setPadding(dp(4), dp(4), dp(4), dp(4))
+        }
+        repeat(8) {
+            val cell = TextView(context).apply {
+                gravity = Gravity.CENTER
+                includeFontPadding = false
+                setTextColor(Palette.TEXT)
+                background = keyBg
+                layoutParams = LayoutParams(dp(48), dp(52)).apply { marginEnd = dp(4) }
+                setOnClickListener {
+                    val variant = text.toString()
+                    dismissVariants()
+                    keyEventListener?.onVariant(trayBaseText, variant)
+                }
+            }
+            trayCells += cell
+            tray.addView(cell)
+        }
+        variantPopup = PopupWindow(
+            tray, LayoutParams.WRAP_CONTENT, LayoutParams.WRAP_CONTENT, false
+        ).apply {
+            isOutsideTouchable = true
+            inputMethodMode = PopupWindow.INPUT_METHOD_NOT_NEEDED
+            elevation = dp(8).toFloat()
+        }
     }
 
-    /** Fixed total height: same in letters, numbers, math and search. */
+    override fun onAttachedToWindow() {
+        super.onAttachedToWindow()
+        if (Build.VERSION.SDK_INT >= 35) {
+            runCatching { setRequestedFrameRate(display?.refreshRate ?: 60f) }
+        }
+    }
+
     override fun onMeasure(widthMeasureSpec: Int, heightMeasureSpec: Int) {
         val metrics = resources.displayMetrics
         val screenHeightDp = (metrics.heightPixels / density).toInt()
-        val landscape = metrics.widthPixels > metrics.heightPixels
+        landscape = metrics.widthPixels > metrics.heightPixels
         var totalPx = dp(KeyboardHeight.totalDp(screenHeightDp, landscape))
-        // Never exceed the window the system actually gave us (split-screen,
-        // multi-window): honour a bounded parent spec.
         val parentMode = MeasureSpec.getMode(heightMeasureSpec)
         val parentSize = MeasureSpec.getSize(heightMeasureSpec)
         if (parentMode != MeasureSpec.UNSPECIFIED && parentSize in 1 until totalPx) {
@@ -160,13 +222,35 @@ class KeyboardRootView @JvmOverloads constructor(
         super.onMeasure(widthMeasureSpec, heightSpec)
     }
 
+    override fun onSizeChanged(w: Int, h: Int, oldw: Int, oldh: Int) {
+        super.onSizeChanged(w, h, oldw, oldh)
+        if (w <= 0) return
+        val widthDp = (w / density).toInt()
+        gapPx = dp(KeyboardHeight.gapDp(widthDp))
+        // Tablet/foldable: cap content at 620dp, centered via side padding.
+        val capPad = maxOf(0, (widthDp - KeyboardHeight.MAX_CONTENT_WIDTH_DP) / 2)
+        val side = dp(KeyboardHeight.sidePaddingDp(widthDp) + capPad)
+        setPadding(side, dp(4), side, dp(6))
+        strip.layoutParams = LayoutParams(
+            LayoutParams.MATCH_PARENT, dp(KeyboardHeight.stripDp(landscape))
+        )
+        boundSignature.clear()
+        renderedState?.let { val s = it; renderedState = null; render(s) }
+    }
+
     override fun onDetachedFromWindow() {
-        handler.removeCallbacksAndMessages(null)
-        dismissVariants()
+        cancelTimers()
         super.onDetachedFromWindow()
     }
 
-    /** Bind-only render: pooled views are relabelled, never rebuilt. */
+    fun cancelTimers() {
+        handler.removeCallbacksAndMessages(null)
+        pending.values.forEach { it.view.isPressed = false }
+        pending.clear()
+        dismissVariants()
+    }
+
+    /** Diff-only render: unchanged pooled views are not rebound. */
     fun render(state: KeyboardState) {
         if (state == renderedState) return
         val previous = renderedState
@@ -183,46 +267,69 @@ class KeyboardRootView @JvmOverloads constructor(
                 val view = pool[c]
                 val key = rowKeys.getOrNull(c)
                 if (key == null) {
-                    view.visibility = GONE
+                    if (view.visibility != GONE) view.visibility = GONE
                 } else {
-                    view.visibility = VISIBLE
+                    if (view.visibility != VISIBLE) view.visibility = VISIBLE
                     bindKey(view, key, state, c == rowKeys.lastIndex)
                 }
             }
         }
     }
 
+    private data class Chip(
+        val id: String, val label: String, val selected: Boolean,
+        val desc: String, val textSp: Float, val pinSign: String? = null
+    )
+
     private fun renderStrip(state: KeyboardState, previous: KeyboardState?) {
-        // Search button: magnifier normally, back arrow inside search.
         val inSearch = state.mode == KeyboardMode.SEARCH
         searchButton.text = if (inSearch) "←" else "⌕"
         searchButton.contentDescription = if (inSearch) "Close sign search" else "Search signs by name"
         searchButton.tag = if (inSearch) "strip.closeSearch" else "strip.search"
 
-        data class Chip(val id: String, val label: String, val selected: Boolean, val desc: String)
         val chips: List<Chip> = when (state.mode) {
             KeyboardMode.MATH -> MathCatalog.categoryKeys().map { key ->
                 val category = (key.action as KeyAction.SwitchCategory).category
-                Chip(key.id, key.label, category == state.category, key.contentDescription)
+                Chip(key.id, key.label, category == state.category, key.contentDescription, 13f)
             }
             KeyboardMode.SEARCH -> {
                 val queryChip = Chip(
                     "strip.query",
                     if (state.searchQuery.isEmpty()) "type a sign name…" else "⌕ ${state.searchQuery}",
-                    true,
-                    "Search query ${state.searchQuery}"
+                    true, "Search query ${state.searchQuery}", 13f
                 )
                 val results = MathCatalog.search(state.searchQuery).mapIndexed { index, sign ->
-                    Chip("search.$index", sign.text, false, "Insert ${sign.name}")
+                    Chip("search.$index", sign.text, false, "Insert ${sign.name}", 19f)
                 }
                 listOf(queryChip) + results
             }
+            KeyboardMode.LETTERS -> {
+                val out = ArrayList<Chip>()
+                // Word suggestions first (English words only).
+                WordEngine.suggest(state.currentWord, state.personalWords, state.privateMode)
+                    .forEachIndexed { index, word ->
+                        out += Chip("suggest.$index", word, index == 0, "Use word $word", 15f)
+                    }
+                state.favorites.forEachIndexed { index, sign ->
+                    out += Chip("fav.$index", "★$sign", false,
+                        "Insert favorite ${MathCatalog.nameOf(sign)}. Long-press to unpin", 16f, sign)
+                }
+                state.recents.forEachIndexed { index, sign ->
+                    out += Chip("recent.$index", sign, false,
+                        "Insert ${MathCatalog.nameOf(sign)}. Long-press to pin", 18f, sign)
+                }
+                if (out.isEmpty()) {
+                    out += Chip("cat.basics", "∑  math signs", false, "Open math signs", 13f)
+                }
+                out
+            }
             else -> {
                 if (state.recents.isEmpty()) {
-                    listOf(Chip("cat.basics", "∑  math signs", false, "Open math signs"))
+                    listOf(Chip("cat.basics", "∑  math signs", false, "Open math signs", 13f))
                 } else {
                     state.recents.mapIndexed { index, sign ->
-                        Chip("recent.$index", sign, false, "Insert ${MathCatalog.nameOf(sign)}")
+                        Chip("recent.$index", sign, false,
+                            "Insert ${MathCatalog.nameOf(sign)}. Long-press to pin", 18f, sign)
                     }
                 }
             }
@@ -232,33 +339,30 @@ class KeyboardRootView @JvmOverloads constructor(
             val view = chipPool[i]
             val chip = chips.getOrNull(i)
             if (chip == null) {
-                view.visibility = GONE
-            } else {
-                view.visibility = VISIBLE
-                view.text = chip.label
-                view.tag = chip.id
-                view.contentDescription = chip.desc
-                view.background = if (chip.selected) chipOnBg else chipOffBg
-                view.setTextColor(
-                    when {
-                        chip.selected && state.mode == KeyboardMode.MATH -> Palette.ACCENT
-                        chip.selected -> Palette.TEXT
-                        state.mode == KeyboardMode.MATH -> Palette.TEXT_SECONDARY
-                        else -> Palette.TEXT
-                    }
-                )
-                view.setTextSize(
-                    TypedValue.COMPLEX_UNIT_SP,
-                    when {
-                        state.mode == KeyboardMode.SEARCH && i > 0 -> 19f
-                        state.mode != KeyboardMode.MATH && state.mode != KeyboardMode.SEARCH -> 18f
-                        else -> 13f
-                    }
-                )
+                if (view.visibility != GONE) view.visibility = GONE
+                continue
             }
+            if (view.visibility != VISIBLE) view.visibility = VISIBLE
+            val signature = chip.id + "|" + chip.label + "|" + chip.selected + "|" + chip.textSp
+            if (boundSignature[view] == signature) continue
+            boundSignature[view] = signature
+            view.text = chip.label
+            view.tag = chip.id
+            view.setTag(R.id.chip_pin_sign, chip.pinSign)
+            view.contentDescription = chip.desc + if (chip.selected) ", selected" else ""
+            view.isSelected = chip.selected
+            view.background = if (chip.selected) chipOnBg else chipOffBg
+            view.setTextColor(
+                when {
+                    chip.selected && state.mode == KeyboardMode.MATH -> Palette.ACCENT
+                    chip.selected -> Palette.TEXT
+                    state.mode == KeyboardMode.MATH -> Palette.TEXT_SECONDARY
+                    else -> Palette.TEXT
+                }
+            )
+            view.setTextSize(TypedValue.COMPLEX_UNIT_SP, chip.textSp)
         }
 
-        // Keep the selected category visible without animating every render.
         if (state.mode == KeyboardMode.MATH && previous?.category != state.category) {
             val index = chips.indexOfFirst { it.selected }
             if (index >= 0) {
@@ -282,6 +386,11 @@ class KeyboardRootView @JvmOverloads constructor(
         val isCase = key.action == KeyAction.ToggleGreekCase
         val shiftActive = isShift && state.shift != ShiftState.OFF
         val caseActive = isCase && state.greekUpper
+        val signature = key.id + "|" + displayText + "|" + key.role + "|" + key.weight +
+            "|" + isLast + "|" + shiftActive + "|" + caseActive + "|" + key.hasVariants +
+            "|" + gapPx
+        if (boundSignature[view] == signature) return
+        boundSignature[view] = signature
 
         view.text = displayText
         view.tag = KeyBinding(key, displayText)
@@ -306,12 +415,23 @@ class KeyboardRootView @JvmOverloads constructor(
                 else -> Palette.TEXT
             }
         )
-        view.layoutParams = LinearLayout.LayoutParams(0, LayoutParams.MATCH_PARENT, key.weight).apply {
-            marginEnd = if (isLast) 0 else dp(4)
+        view.foreground = if (key.hasVariants) variantDot() else null
+        view.layoutParams = LayoutParams(0, LayoutParams.MATCH_PARENT, key.weight).apply {
+            marginEnd = if (isLast) 0 else gapPx
         }
     }
 
-    private data class KeyBinding(val key: KeyDef, val displayText: String)
+    private fun variantDot(): LayerDrawable {
+        val dot = GradientDrawable().apply {
+            shape = GradientDrawable.OVAL
+            setColor(Palette.TEXT_SECONDARY)
+            setSize(dp(4), dp(4))
+        }
+        return LayerDrawable(arrayOf(dot)).apply {
+            setLayerGravity(0, Gravity.TOP or Gravity.END)
+            setLayerInset(0, 0, dp(5), dp(5), 0)
+        }
+    }
 
     private fun makeKey(): TextView {
         val view = TextView(context).apply {
@@ -319,7 +439,6 @@ class KeyboardRootView @JvmOverloads constructor(
             includeFontPadding = false
             isClickable = true
             isFocusable = true
-            isLongClickable = false
             background = keyBg
             setTextColor(Palette.TEXT)
         }
@@ -333,12 +452,12 @@ class KeyboardRootView @JvmOverloads constructor(
             includeFontPadding = false
             isClickable = true
             isFocusable = true
-            setPadding(dp(12), 0, dp(12), 0)
+            setPadding(dp(11), 0, dp(11), 0)
             background = chipOffBg
             setTextColor(Palette.TEXT)
-            layoutParams = LinearLayout.LayoutParams(
-                LayoutParams.WRAP_CONTENT, dp(34)
-            ).apply { marginEnd = dp(4) }
+            layoutParams = LayoutParams(LayoutParams.WRAP_CONTENT, dp(32)).apply {
+                marginEnd = dp(4)
+            }
         }
         attachTouch(view, isChip = true)
         return view
@@ -354,81 +473,159 @@ class KeyboardRootView @JvmOverloads constructor(
             setTextSize(TypedValue.COMPLEX_UNIT_SP, 20f)
             setTextColor(Palette.TEXT_SECONDARY)
             background = chipOffBg
-            layoutParams = LinearLayout.LayoutParams(dp(40), dp(34)).apply { marginEnd = dp(4) }
+            layoutParams = LayoutParams(dp(44), dp(32)).apply { marginEnd = dp(4) }
         }
         attachTouch(view, isChip = true)
         return view
     }
 
     /**
-     * Touch-down commit: the key fires the moment the finger lands, like
-     * Samsung/Gboard. Backspace repeats while held. Holding a key with
-     * variants opens the variant tray; the base is already committed and
-     * choosing a variant replaces it.
+     * Feedback DOWN, commit UP (Luna/Samsung semantics), slide-to-adjacent
+     * correction across the visual gap (continuous hit regions), cancel
+     * never commits, backspace commits DOWN and accelerates, long-press
+     * opens the prebuilt variant tray without committing the base.
+     * Per-pointer state for multi-touch.
      */
     private fun attachTouch(view: TextView, isChip: Boolean) {
-        var repeatRunnable: Runnable? = null
-        var variantRunnable: Runnable? = null
-        var lastTouchFireMs = 0L
-
-        fun cancelTimers() {
-            repeatRunnable?.let { handler.removeCallbacks(it) }
-            variantRunnable?.let { handler.removeCallbacks(it) }
-            repeatRunnable = null
-            variantRunnable = null
-        }
-
         view.setOnTouchListener { v, event ->
+            val pointerId = event.getPointerId(event.actionIndex)
             when (event.actionMasked) {
-                MotionEvent.ACTION_DOWN -> {
+                MotionEvent.ACTION_DOWN, MotionEvent.ACTION_POINTER_DOWN -> {
+                    val p = Pending(
+                        v as TextView,
+                        if (isChip) null else v.tag as? KeyBinding,
+                        isChip, event.rawX, event.rawY
+                    )
+                    pending[pointerId] = p
                     v.isPressed = true
                     v.performHapticFeedback(HapticFeedbackConstants.KEYBOARD_TAP)
-                    lastTouchFireMs = System.currentTimeMillis()
-                    if (isChip) {
-                        (v.tag as? String)?.let { id ->
-                            if (id != "strip.query") keyEventListener?.onKey(id)
-                        }
-                    } else {
-                        val binding = v.tag as? KeyBinding
-                        if (binding != null) {
-                            keyEventListener?.onKey(binding.key.id)
-                            if (binding.key.action == KeyAction.Backspace) {
-                                val repeat = object : Runnable {
-                                    override fun run() {
-                                        keyEventListener?.onKey(binding.key.id)
-                                        handler.postDelayed(this, REPEAT_INTERVAL_MS)
-                                    }
+                    if (!isChip && p.binding?.key?.action == KeyAction.Backspace) {
+                        keyEventListener?.onKey(p.binding!!.key.id)
+                        scheduleRepeat(pointerId, p, System.currentTimeMillis())
+                    }
+                    scheduleLongPress(pointerId, p)
+                    true
+                }
+                MotionEvent.ACTION_MOVE -> {
+                    val p = pending[pointerId] ?: return@setOnTouchListener true
+                    if (!p.isChip && !p.longPressed) slideToAdjacent(p, event.rawX, event.rawY)
+                    true
+                }
+                MotionEvent.ACTION_UP, MotionEvent.ACTION_POINTER_UP -> {
+                    val p = pending.remove(pointerId)
+                    lastTouchUpMs = System.currentTimeMillis()
+                    if (p != null) {
+                        cancelPendingTimers(p)
+                        p.view.isPressed = false
+                        val moved = kotlin.math.abs(event.rawX - p.downX) > touchSlop * 3 ||
+                            kotlin.math.abs(event.rawY - p.downY) > touchSlop * 3
+                        if (!p.longPressed && !(p.isChip && moved)) {
+                            if (p.isChip) {
+                                (p.view.tag as? String)?.let { id ->
+                                    if (id != "strip.query") keyEventListener?.onKey(id)
                                 }
-                                repeatRunnable = repeat
-                                handler.postDelayed(repeat, REPEAT_DELAY_MS)
-                            }
-                            val variants = variantsForBinding(binding)
-                            if (variants.isNotEmpty()) {
-                                val show = Runnable { showVariants(v, binding.displayText, variants) }
-                                variantRunnable = show
-                                handler.postDelayed(show, LONG_PRESS_MS)
+                            } else if (p.binding?.key?.action != KeyAction.Backspace) {
+                                p.binding?.let { keyEventListener?.onKey(it.key.id) }
                             }
                         }
                     }
                     true
                 }
-                MotionEvent.ACTION_UP, MotionEvent.ACTION_CANCEL -> {
-                    v.isPressed = false
-                    cancelTimers()
+                MotionEvent.ACTION_CANCEL -> {
+                    val p = pending.remove(pointerId)
+                    if (p != null) {
+                        cancelPendingTimers(p)
+                        p.view.isPressed = false
+                    }
                     true
                 }
                 else -> false
             }
         }
-        // Accessibility (TalkBack) activation arrives as a click, not a touch.
         view.setOnClickListener { v ->
-            if (System.currentTimeMillis() - lastTouchFireMs < 300) return@setOnClickListener
+            if (System.currentTimeMillis() - lastTouchUpMs < 300) return@setOnClickListener
             if (isChip) {
                 (v.tag as? String)?.let { id ->
                     if (id != "strip.query") keyEventListener?.onKey(id)
                 }
             } else {
                 (v.tag as? KeyBinding)?.let { keyEventListener?.onKey(it.key.id) }
+            }
+        }
+    }
+
+    private fun cancelPendingTimers(p: Pending) {
+        p.repeat?.let { handler.removeCallbacks(it) }
+        p.variantTimer?.let { handler.removeCallbacks(it) }
+        p.repeat = null
+        p.variantTimer = null
+    }
+
+    private fun scheduleRepeat(pointerId: Int, p: Pending, startMs: Long) {
+        val repeat = object : Runnable {
+            override fun run() {
+                if (pending[pointerId] !== p) return
+                p.binding?.let { keyEventListener?.onKey(it.key.id) }
+                val elapsed = System.currentTimeMillis() - startMs
+                val interval = when {
+                    elapsed < 1500 -> 55L
+                    elapsed < 3000 -> 40L
+                    else -> 32L
+                }
+                handler.postDelayed(this, interval)
+            }
+        }
+        p.repeat = repeat
+        handler.postDelayed(repeat, REPEAT_DELAY_MS)
+    }
+
+    private fun scheduleLongPress(pointerId: Int, p: Pending) {
+        val timer = Runnable {
+            if (pending[pointerId] !== p) return@Runnable
+            if (p.isChip) {
+                val sign = p.view.getTag(R.id.chip_pin_sign) as? String
+                if (sign != null) {
+                    p.longPressed = true
+                    p.view.performHapticFeedback(HapticFeedbackConstants.LONG_PRESS)
+                    keyEventListener?.onToggleFavorite(sign)
+                }
+            } else {
+                val binding = p.binding ?: return@Runnable
+                val variants = variantsForBinding(binding)
+                if (variants.isNotEmpty()) {
+                    p.longPressed = true
+                    showVariants(p.view, binding.displayText, variants)
+                }
+            }
+        }
+        p.variantTimer = timer
+        handler.postDelayed(timer, LONG_PRESS_MS)
+    }
+
+    /** Continuous hit region: gaps belong half to each neighbour. */
+    private fun slideToAdjacent(p: Pending, rawX: Float, rawY: Float) {
+        val row = p.view.parent as? LinearLayout ?: return
+        val loc = IntArray(2)
+        row.getLocationOnScreen(loc)
+        val x = rawX - loc[0]
+        val y = rawY - loc[1]
+        if (y < -dp(10) || y > row.height + dp(10)) return
+        for (i in 0 until row.childCount) {
+            val child = row.getChildAt(i) as? TextView ?: continue
+            if (child.visibility != VISIBLE) continue
+            val left = child.left - gapPx / 2
+            val right = child.right + gapPx / 2
+            if (x >= left && x < right && child !== p.view) {
+                val binding = child.tag as? KeyBinding ?: return
+                p.view.isPressed = false
+                cancelPendingTimers(p)
+                p.view = child
+                p.binding = binding
+                child.isPressed = true
+                child.performHapticFeedback(HapticFeedbackConstants.KEYBOARD_TAP)
+                val pointerId = pending.entries.firstOrNull { it.value === p }?.key ?: return
+                scheduleLongPress(pointerId, p)
+                return
             }
         }
     }
@@ -443,62 +640,40 @@ class KeyboardRootView @JvmOverloads constructor(
     }
 
     private fun showVariants(anchor: View, baseText: String, variants: List<String>) {
-        dismissVariants()
         anchor.performHapticFeedback(HapticFeedbackConstants.LONG_PRESS)
-        val tray = LinearLayout(context).apply {
-            orientation = HORIZONTAL
-            background = trayBg
-            setPadding(dp(4), dp(4), dp(4), dp(4))
-        }
-        val popup = PopupWindow(
-            tray,
-            LayoutParams.WRAP_CONTENT,
-            LayoutParams.WRAP_CONTENT,
-            false
-        ).apply {
-            isOutsideTouchable = true
-            inputMethodMode = PopupWindow.INPUT_METHOD_NOT_NEEDED
-            elevation = dp(8).toFloat()
-        }
-        variants.forEach { variant ->
-            val cell = TextView(context).apply {
-                gravity = Gravity.CENTER
-                includeFontPadding = false
-                text = variant
-                contentDescription = "Insert ${MathCatalog.nameOf(variant)}"
-                typeface = typefaceFor(variant, true)
-                setTextSize(TypedValue.COMPLEX_UNIT_SP, if (variant.length == 1) 22f else 15f)
-                setTextColor(Palette.TEXT)
-                background = keyBg
-                layoutParams = LinearLayout.LayoutParams(dp(46), dp(50)).apply {
-                    marginEnd = dp(4)
-                }
-                setOnClickListener {
-                    popup.dismiss()
-                    keyEventListener?.onVariant(baseText, variant)
-                }
+        trayBaseText = baseText
+        for (i in trayCells.indices) {
+            val cell = trayCells[i]
+            val variant = variants.getOrNull(i)
+            if (variant == null) {
+                cell.visibility = GONE
+            } else {
+                cell.visibility = VISIBLE
+                cell.text = variant
+                cell.contentDescription = "Insert ${MathCatalog.nameOf(variant)}"
+                cell.typeface = typefaceFor(variant, true)
+                cell.setTextSize(TypedValue.COMPLEX_UNIT_SP, if (variant.length == 1) 22f else 15f)
+                (cell.layoutParams as LayoutParams).marginEnd =
+                    if (i == variants.lastIndex) 0 else dp(4)
             }
-            tray.addView(cell)
         }
-        variantPopup = popup
-        // Show above the anchor key, clamped by the window manager.
         tray.measure(
             MeasureSpec.makeMeasureSpec(0, MeasureSpec.UNSPECIFIED),
             MeasureSpec.makeMeasureSpec(0, MeasureSpec.UNSPECIFIED)
         )
         val x = anchor.left - (tray.measuredWidth - anchor.width) / 2
-        popup.showAsDropDown(anchor, x - anchor.left, -(anchor.height + tray.measuredHeight + dp(6)))
+        if (variantPopup.isShowing) variantPopup.dismiss()
+        variantPopup.showAsDropDown(anchor, x - anchor.left, -(anchor.height + tray.measuredHeight + dp(6)))
     }
 
     private fun dismissVariants() {
-        variantPopup?.dismiss()
-        variantPopup = null
+        if (variantPopup.isShowing) variantPopup.dismiss()
     }
 
     private fun textSizeFor(key: KeyDef, displayText: String, state: KeyboardState): Float = when {
         key.action == KeyAction.Shift -> 20f
         key.action == KeyAction.Backspace -> 20f
-        key.action == KeyAction.Return -> 21f
+        key.action == KeyAction.Return -> if (displayText.length > 1) 14f else 21f
         key.label == "space" -> 11f
         key.action == KeyAction.ToggleGreekCase -> 15f
         state.mode == KeyboardMode.MATH -> when {
@@ -521,26 +696,20 @@ class KeyboardRootView @JvmOverloads constructor(
         }
     }
 
-    /**
-     * Bundled Noto fonts: Noto Sans Math draws mathematical symbols; Noto
-     * Sans draws prose, tokens, scripts and fractions. Coverage of every
-     * catalog glyph in at least one bundled font was verified offline.
-     */
     private fun typefaceFor(text: String, mathStyle: Boolean): Typeface {
         if (!mathStyle || text.length != 1) return bodyTypeface
         val cp = text[0].code
-        val isMathSymbol = cp in 0x0370..0x03FF || // Greek
-            cp in 0x2190..0x2BFF ||               // arrows, operators, shapes
-            cp in 0x2100..0x214F ||               // letterlike
-            cp in 0x27C0..0x27EF                  // misc math (⟂ ⟦ ⟶ …)
+        val isMathSymbol = cp in 0x0370..0x03FF ||
+            cp in 0x2190..0x2BFF ||
+            cp in 0x2100..0x214F ||
+            cp in 0x27C0..0x27EF
         return if (isMathSymbol) mathTypeface else bodyTypeface
     }
 
     private fun dp(value: Int): Int = (value * density + 0.5f).toInt()
 
     private companion object {
-        const val REPEAT_DELAY_MS = 400L
-        const val REPEAT_INTERVAL_MS = 50L
+        const val REPEAT_DELAY_MS = 350L
         const val LONG_PRESS_MS = 350L
     }
 }
