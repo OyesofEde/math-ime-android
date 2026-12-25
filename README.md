@@ -4,9 +4,44 @@ An Android-first mathematical/physics keyboard. It is a system IME: ordinary
 text plus a math layer that commits Unicode characters directly to the focused
 editor. Offline, Kotlin-native, no permissions requested.
 
-**Current milestone: V3 `v0.3.0` — major rebuild.** Samsung-style dark theme,
-one normal keyboard height in every mode, touch-down typing, and sign-finding
-by category, recents, search-by-name and long-press variants.
+**Current milestone: V4 `v0.4.0`.** English word suggestions (words only),
+Luna+Savant review tweaks implemented, Samsung-style dark theme, one normal
+keyboard height in every mode, sign-finding by category, favorites, recents,
+search-by-name and long-press variants.
+
+## V4 (v0.4.0) changes
+
+- **Word suggestion (English words only, no math-sign prediction):** embedded
+  ~7,000-word frequency dictionary (first20hours/google-10000-english
+  no-swears list, MIT compilation, filtered; plus contractions, school/math
+  vocabulary, Nigerian English words/names). Prefix index + bounded
+  edit-distance correction (`teh` → `the`, `dont` → `don't`, QWERTY-neighbour
+  weighting) + personal usage boost learned on-device. Top 3 in the strip
+  while typing letters; tap replaces the current word + space. Never learns
+  or suggests in password/incognito/no-learning fields. Clear learned words
+  in the setup screen. No next-word prediction, no auto-correct.
+- **Responsiveness (Luna+Savant reviews):** diff-only render (unchanged keys
+  never rebound, no setText in press path), feedback on touch-down + commit
+  on release with slide-to-adjacent correction across gaps (continuous hit
+  regions), ACTION_CANCEL never commits, per-pointer multi-touch, prebuilt
+  variant tray (48dp cells, base not pre-committed), backspace 350ms then
+  55→40→32ms accelerating repeat, frame-rate hint on API 35+, fonts/prefs
+  warmed off the main thread.
+- **Spacing anti-slop:** strip 40dp portrait / 32dp landscape, adaptive key
+  gaps by width (2dp narrow, 3dp 360–411, 4dp ≥412), pill chips (16dp
+  radius, 32dp), stronger pressed state `#484848`, content capped at 620dp
+  centered on tablets/foldables, variant corner dot on long-press keys,
+  category chips labelled with glyph + name.
+- **Favorites:** pin up to 8 signs (long-press a recent/favorite chip),
+  ★ Favorites category + strip chips.
+- **Correctness/privacy:** code-point-safe deletion, selection-aware replace,
+  editor Enter label (Search/Send/Next…), fullscreen extract mode off, LTR
+  pinned, search aliases (`->`, `!=`, `<=`, `sqrt`, `\alpha`), spoken names
+  for signs, R8 + resource shrinking in release build type.
+- v0.4.0: version code `6`, 42 JVM unit tests pass, APK debug-signed, no
+  permissions. Phone-test checklist: word suggestions while typing (teh,
+  dont, integral, jollof), slide correction, long-press variants/favorites,
+  backspace hold, password field shows no suggestions, height/speed feel.
 
 ## V3 (v0.3.0) changes
 
